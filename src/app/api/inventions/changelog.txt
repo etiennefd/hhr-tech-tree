@@ -1,5 +1,7 @@
 28 November 2026
 - Added tech: Flash freezing, 1924
+- Added connection: Vapor-compression refrigeration system --> Flash freezing
+- Added connection: Cardboard --> Flash freezing
 
 27 November 2026
 - Added tech: Deep reinforcement learning, 2013
