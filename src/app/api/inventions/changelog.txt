@@ -1,3 +1,6 @@
+29 November 2026
+- Added tech: Rotary snowplow, 1884
+
 28 November 2026
 - Added tech: Flash freezing, 1924
 - Added connection: Vapor-compression refrigeration system --> Flash freezing
