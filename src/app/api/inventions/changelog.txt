@@ -1,4 +1,5 @@
 29 November 2026
+- Added tech: Snowblower, 1925
 - Added tech: Rotary snowplow, 1884
 
 28 November 2026
