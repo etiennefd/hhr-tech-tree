@@ -1,4 +1,5 @@
 30 November 2026
+- Added tech: Snowplow, 1774
 - Added connection: Rotary snowplow --> Snowblower
 - Added connection: Combine harvester --> Snowblower
 - Added connection: Internal combustion engine --> Snowblower
