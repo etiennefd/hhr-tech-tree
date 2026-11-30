@@ -3,6 +3,8 @@
 - Added connection: Combine harvester --> Snowblower
 - Added connection: Internal combustion engine --> Snowblower
 - Added connection: Automobile --> Snowblower
+- Added connection: Rail transport --> Rotary snowplow
+- Added connection: High-pressure steam engine --> Rotary snowplow
 
 29 November 2026
 - Added tech: Snowblower, 1925
