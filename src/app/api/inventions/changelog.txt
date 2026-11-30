@@ -1,3 +1,9 @@
+30 November 2026
+- Added connection: Rotary snowplow --> Snowblower
+- Added connection: Combine harvester --> Snowblower
+- Added connection: Internal combustion engine --> Snowblower
+- Added connection: Automobile --> Snowblower
+
 29 November 2026
 - Added tech: Snowblower, 1925
 - Added tech: Rotary snowplow, 1884
