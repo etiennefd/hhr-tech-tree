@@ -3,6 +3,8 @@
 - Added connection: Moldboard plow --> Snowplow
 - Added connection: Snowplow --> Rotary snowplow
 - Added connection: Snowplow --> Snowblower
+- Added connection: Moldboard plow --> Steel plow
+- Added connection: Crucible steel (modern) --> Steel plow
 
 30 November 2026
 - Added tech: Snowplow, 1774
