@@ -1,5 +1,9 @@
 2 December 2026
 - Added tech: Spray paint gun, 1907
+- Added connection: Air compressor --> Spray paint gun
+- Added connection: Cambered skis --> Snow cannon
+- Added connection: Spray paint gun --> Snow cannon
+- Added connection: Oil paint --> Spray paint gun
 
 1 December 2026
 - Added tech: Snow cannon, 1950
