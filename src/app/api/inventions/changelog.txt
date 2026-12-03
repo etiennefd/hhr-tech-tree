@@ -1,3 +1,7 @@
+3 December 2026
+- Added tech: Freeze drying, 1890
+- Added independent invention: Freeze drying, 1909
+
 2 December 2026
 - Added tech: Spray paint gun, 1907
 - Added connection: Air compressor --> Spray paint gun
