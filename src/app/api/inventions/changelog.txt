@@ -3,6 +3,11 @@
 - Added tech: Freezing mixture, 1589
 - Added connection: Vacuum pump --> Freeze drying
 - Added connection: Microtome --> Freeze drying
+- Added connection: Saltpeter --> Freezing mixture
+- Added connection: Freezing mixture --> Fahrenheit scale
+- Added connection: Freezing mixture --> Ice cream
+- Added connection: Crystallized sugar --> Ice cream
+- Added connection: Freezing mixture --> Freeze drying
 
 4 December 2026
 - Added tech: Heparin, 1935
