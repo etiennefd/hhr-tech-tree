@@ -1,5 +1,6 @@
 5 December 2026
 - Added tech: Ice cream, 1665
+- Added tech: Freezing mixture, 1589
 - Added connection: Vacuum pump --> Freeze drying
 - Added connection: Microtome --> Freeze drying
 
