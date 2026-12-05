@@ -1,3 +1,7 @@
+5 December 2026
+- Added connection: Vacuum pump --> Freeze drying
+- Added connection: Microtome --> Freeze drying
+
 4 December 2026
 - Added tech: Heparin, 1935
 - Added connection: Domestication of cattle --> Heparin
