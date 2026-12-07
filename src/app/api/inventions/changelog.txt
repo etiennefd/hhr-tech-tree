@@ -1,5 +1,6 @@
 6 December 2026
 - Added connection: Charge-coupled device --> Active-pixel sensor
+- Added connection: Parachute --> Mars lander
 
 5 December 2026
 - Added tech: Ice cream, 1665
