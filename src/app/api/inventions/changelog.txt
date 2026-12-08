@@ -5,6 +5,7 @@
 - Added connection: Ice house --> Ice-making machine
 - Added connection: Ice house --> Domestic refrigerator
 - Added connection: Wine and viticulture --> Ice house
+- Added independent invention: Fish farming, 1120
 
 7 December 2026
 - Added connection: Injection molding --> Compact disc
