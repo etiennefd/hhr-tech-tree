@@ -1,5 +1,10 @@
 8 December 2026
 - Added tech: Ice house, 1770 BCE
+- Added connection: Ice house --> Freezing mixture
+- Added connection: Ice house --> Yakhchāl
+- Added connection: Ice house --> Ice-making machine
+- Added connection: Ice house --> Domestic refrigerator
+- Added connection: Wine and viticulture --> Ice house
 
 7 December 2026
 - Added connection: Injection molding --> Compact disc
