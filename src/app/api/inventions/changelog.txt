@@ -1,5 +1,7 @@
 10 December 2026
 - Added tech: Tunnel, 1500 BCE
+- Added connection: Corbel arch --> Tunnel
+- Added connection: Defensive wall --> Tunnel
 
 9 December 2026
 - Added connection: Syringe --> Insulin pump
