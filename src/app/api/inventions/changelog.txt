@@ -1,3 +1,9 @@
+11 December 2026
+- Added connection: Tunnel --> Qanat
+- Added connection: Tunnel --> Tunnelling shield
+- Added connection: Tunnel --> Tunnel boring machine
+- Added connection: Tunnel --> Rapid transit
+
 10 December 2026
 - Added tech: Tunnel, 1500 BCE
 - Added connection: Corbel arch --> Tunnel
