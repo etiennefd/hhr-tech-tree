@@ -1,3 +1,6 @@
+13 December 2026
+- Added connection: Coal tar --> Catalytic cracking
+
 12 December 2026
 - Added connection: Photomask projection aligner --> Deep ultraviolet lithography
 - Added connection: Dynamic random-access memory --> Deep ultraviolet lithography
@@ -2237,7 +2240,7 @@
 - Added connection: Enzyme extraction --> High-fructose corn syrup
 - Added connection: Domestication of maize --> High-fructose corn syrup
 - Added connection: Catalysis --> Catalytic hydrogenation
-- Added connection: Catalysis --> Fluid catalytic cracking
+- Added connection: Catalysis --> Catalytic cracking
 - Added connection: Catalysis --> Ziegler–Natta catalyst
 - Added connection: Oxygen --> Catalysis
 - Added connection: Domestication of cattle --> Smallpox vaccine
