@@ -1,5 +1,10 @@
 13 December 2026
 - Added connection: Coal tar --> Catalytic cracking
+- Added connection: Gas laser --> DNA sequencer
+- Added connection: Fluorescence --> DNA sequencer
+- Added connection: Photomultiplier tube --> DNA sequencer
+- Added connection: DNA sequencer --> Massively parallel sequencing
+- Added connection: Microcomputer --> DNA sequencer
 
 12 December 2026
 - Added connection: Photomask projection aligner --> Deep ultraviolet lithography
