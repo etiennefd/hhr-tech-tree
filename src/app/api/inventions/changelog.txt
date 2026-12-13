@@ -1,3 +1,10 @@
+12 December 2026
+- Added connection: Photomask projection aligner --> Deep ultraviolet lithography
+- Added connection: Dynamic random-access memory --> Deep ultraviolet lithography
+- Added connection: Tin --> Extreme ultraviolet lithography
+- Added connection: Carbon-dioxide laser --> Extreme ultraviolet lithography
+- Added connection: Fused quartz --> Deep ultraviolet lithography
+
 11 December 2026
 - Added connection: Tunnel --> Qanat
 - Added connection: Tunnel --> Tunnelling shield
