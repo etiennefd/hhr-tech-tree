@@ -1,4 +1,5 @@
 13 December 2026
+- Added tech: Gel electrophoresis, 1955
 - Added connection: Coal tar --> Catalytic cracking
 - Added connection: Gas laser --> DNA sequencer
 - Added connection: Fluorescence --> DNA sequencer
