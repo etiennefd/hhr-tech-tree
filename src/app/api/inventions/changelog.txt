@@ -1,3 +1,10 @@
+14 December 2026
+- Added connection: Gel electrophoresis --> DNA sequencing
+- Added connection: Gel electrophoresis --> DNA sequencer
+- Added connection: Gel electrophoresis --> Genetically modified organism
+- Added connection: Gel electrophoresis --> Monoclonal antibody
+- Added connection: Gel electrophoresis --> DNA profiling
+
 13 December 2026
 - Added tech: Gel electrophoresis, 1955
 - Added connection: Coal tar --> Catalytic cracking
