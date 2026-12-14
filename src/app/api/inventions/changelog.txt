@@ -4,6 +4,11 @@
 - Added connection: Gel electrophoresis --> Genetically modified organism
 - Added connection: Gel electrophoresis --> Monoclonal antibody
 - Added connection: Gel electrophoresis --> DNA profiling
+- Added connection: Insulin --> Gel electrophoresis
+- Added connection: Domestication of potatoes --> Gel electrophoresis
+- Added connection: Chromatography --> Gel electrophoresis
+- Added connection: Synthetic dye --> Gel electrophoresis
+- Added connection: Electrolysis --> Gel electrophoresis
 
 13 December 2026
 - Added tech: Gel electrophoresis, 1955
