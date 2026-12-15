@@ -8,6 +8,20 @@ const cleanList = (str: string): string[] =>
 const isVagueModern = (country: string) =>
   country === "unknown" || / \(unspecified\)$/.test(country);
 
+// Parts of the UK that readers already place in the UK
+const UK_CONSTITUENTS = new Set(["England", "Scotland", "Wales", "Great Britain"]);
+
+/**
+ * Whether the historical name already tells the reader where it is today, so
+ * "(now X)" would only repeat it: "Ancient Egypt" -> Egypt, "West Germany" ->
+ * Germany, "England" -> UK. Only a trailing match counts, so "Sweden–Norway"
+ * still gets "(now Norway)".
+ */
+const impliesModern = (historical: string, modern: string) =>
+  historical === modern ||
+  historical.endsWith(` ${modern}`) ||
+  (modern === "UK" && UK_CONSTITUENTS.has(historical));
+
 /**
  * Adds "(now X)" after historical countries whose modern equivalent differs,
  * e.g. "Prussia" + "Germany" -> "Prussia (now Germany)".
@@ -15,8 +29,10 @@ const isVagueModern = (country: string) =>
  * The two Airtable lists usually line up one to one, so they are paired by
  * position. A historical name that also appears among the modern ones is left
  * as is, which keeps reordered lists ("USA, UK" / "UK, USA") from being
- * crossed. When the lists differ in length there is no pairing to trust, so
- * the modern countries not already named go in one note at the end.
+ * crossed. Nothing is added where the historical name already implies the
+ * modern one (see impliesModern). When the lists differ in length there is no
+ * pairing to trust, so the modern countries not already named go in one note
+ * at the end.
  */
 export const withModernCountries = (
   historical: string[],
@@ -29,7 +45,7 @@ export const withModernCountries = (
     return {
       countries: historical.map((country, i) => {
         const now = modern[i];
-        if (modernSet.has(country) || isVagueModern(now) || now === country) {
+        if (modernSet.has(country) || isVagueModern(now) || impliesModern(country, now)) {
           return country;
         }
         return `${country} (now ${now})`;
@@ -38,10 +54,12 @@ export const withModernCountries = (
     };
   }
 
+  // Leave the note out only when every modern country goes without saying
   const extra = modern.filter((c) => !historicalSet.has(c) && !isVagueModern(c));
+  const needsNote = extra.some((c) => !historical.some((h) => impliesModern(h, c)));
   return {
     countries: historical,
-    trailingNote: extra.length ? ` (now ${extra.join(", ")})` : "",
+    trailingNote: needsNote ? ` (now ${extra.join(", ")})` : "",
   };
 };
 
