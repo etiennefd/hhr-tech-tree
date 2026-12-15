@@ -2,6 +2,7 @@ import Airtable from "airtable";
 import { FieldSet, Record as AirtableRecord } from "airtable";
 import { writeFile } from "fs/promises";
 import path from "path";
+import { formatLocation, cleanCommaList } from "../app/utils/location";
 
 // Constants
 const CONCURRENT_REQUESTS = 5; // Adjusted for a script that runs less frequently
@@ -13,56 +14,6 @@ const OUTPUT_FILE_PATH = path.join(
   "inventions",
   "techtree-data.json"
 );
-
-// --- Placeholder Helper Functions ---
-// You NEED to import these from your actual utils/location.ts file or define them here.
-// Example: import { formatLocation, cleanCommaList } from '../app/utils/location'; 
-// Adjust the import path based on your project structure.
-
-function formatLocation(city: string, countryHistorical: string): string {
-  // Clean and split the input strings
-  const cleanList = (str: string): string[] => 
-    str.split(',')
-       .map(item => item.trim())
-       .filter(Boolean);
-
-  const cities = cleanList(city);
-  const countries = cleanList(countryHistorical);
-
-  // If no valid data, return empty string
-  if (!cities.length && !countries.length) {
-    return '';
-  }
-
-  // If only countries are present, join them with semicolons
-  if (!cities.length) {
-    return countries.join('; ');
-  }
-
-  // If only one country, show all cities with that country
-  if (countries.length === 1) {
-    const country = countries[0];
-    if (cities.length === 1) {
-      return `${cities[0]}, ${country}`;
-    } else {
-      const citiesString = cities.join(', ');
-      return `${citiesString}, ${country}`;
-    }
-  }
-
-  // If multiple countries, only show countries
-  return countries.join('; ');
-}
-
-function cleanCommaList(listString: string): string {
-  // Placeholder - replace with your actual implementation
-  return listString
-    .split(',')
-    .map(s => s.trim())
-    .filter(Boolean)
-    .join(', '); // Example: re-joins with comma-space, ensure this matches your needs
-}
-// --- End Placeholder Helper Functions ---
 
 // Helper function to process items in parallel with controlled concurrency
 async function processBatch<T, R>(
@@ -186,7 +137,8 @@ type CustomAirtableRecord = AirtableRecord<FieldSet>;
               ),
               formattedLocation: formatLocation(
                 String(record.get("City") || ""),
-                String(record.get("Country (historical)") || "")
+                String(record.get("Country (historical)") || ""),
+                String(record.get("Country (modern borders)") || "")
               ),
               wikipedia: String(record.get("Wikipedia") || ""),
               details: String(record.get("Details") || ""),
@@ -276,7 +228,8 @@ type CustomAirtableRecord = AirtableRecord<FieldSet>;
           ),
           formattedLocation: formatLocation(
             city,
-            String(record.get("Country (historical)") || "")
+            String(record.get("Country (historical)") || ""),
+            String(record.get("Country (modern borders)") || "")
           ),
           inventors: String(record.get("Inventor(s)") || "")
             .split(",")
