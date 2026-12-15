@@ -1,3 +1,7 @@
+15 December 2026
+- Added connection: Radar --> Medical ultrasound
+- Added connection: Piezoelectric transducer --> Medical ultrasound
+
 14 December 2026
 - Added connection: Gel electrophoresis --> DNA sequencing
 - Added connection: Gel electrophoresis --> DNA sequencer
@@ -3555,11 +3559,10 @@
 - Added connection: Cathode-ray tube --> Radar
 
 12 February 2026
-- Added connection: Ultrasonic testing --> Medical ultrasound
 - Added connection: Titanium --> Kroll process
 
 10 February 2026
-- Added tech: Medical ultrasound, 1958
+- Added tech: Medical ultrasound, 1952
 - Added tech: Ultrasonic testing, 1940
 - Added tech: Sonar, 1920
 - Added tech: Piezoelectric transducer, 1917
