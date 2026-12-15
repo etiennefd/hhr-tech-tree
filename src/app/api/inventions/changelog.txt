@@ -9,6 +9,8 @@
 - Added connection: Chromatography --> Gel electrophoresis
 - Added connection: Synthetic dye --> Gel electrophoresis
 - Added connection: Electrolysis --> Gel electrophoresis
+- Added connection: Petroleum naphtha --> Chromatography
+- Added connection: Crystallized sugar --> Chromatography
 
 13 December 2026
 - Added tech: Gel electrophoresis, 1955
