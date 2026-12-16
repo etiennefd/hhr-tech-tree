@@ -1,3 +1,9 @@
+16 December 2026
+- Added connection: Implantable pacemaker --> Cochlear implant
+- Added connection: Electromagnetic induction --> Cochlear implant
+- Added connection: Electric hearing aid --> Cochlear implant
+- Added connection: Transistor --> Cochlear implant
+
 15 December 2026
 - Added connection: Radar --> Medical ultrasound
 - Added connection: Piezoelectric transducer --> Medical ultrasound
