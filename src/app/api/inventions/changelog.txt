@@ -4,6 +4,8 @@
 - Added connection: Electric hearing aid --> Cochlear implant
 - Added connection: Transistor --> Cochlear implant
 - Added connection: High-vacuum tube --> Crystal oscillator
+- Added connection: Laser --> Optical amplifier
+- Added connection: Neodymium --> Optical amplifier
 
 15 December 2026
 - Added connection: Radar --> Medical ultrasound
