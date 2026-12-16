@@ -3,6 +3,7 @@
 - Added connection: Electromagnetic induction --> Cochlear implant
 - Added connection: Electric hearing aid --> Cochlear implant
 - Added connection: Transistor --> Cochlear implant
+- Added connection: High-vacuum tube --> Crystal oscillator
 
 15 December 2026
 - Added connection: Radar --> Medical ultrasound
