@@ -6,6 +6,8 @@
 - Added connection: High-vacuum tube --> Crystal oscillator
 - Added connection: Laser --> Optical amplifier
 - Added connection: Neodymium --> Optical amplifier
+- Added connection: Endoscope --> Optical fiber
+- Added connection: Optical fiber --> Optical amplifier
 
 15 December 2026
 - Added connection: Radar --> Medical ultrasound
