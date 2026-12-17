@@ -2,6 +2,7 @@
 - Added tech: Fiber-optic communication, 1975
 - Added connection: Optical fiber --> Fiber-optic communication
 - Added connection: Glass --> Optical fiber
+- Added connection: Infrared LED --> Fiber-optic communication
 
 16 December 2026
 - Added connection: Implantable pacemaker --> Cochlear implant
