@@ -4,6 +4,11 @@
 - Added connection: Optical fiber --> Fiber-optic communication
 - Added connection: Glass --> Optical fiber
 - Added connection: Infrared LED --> Fiber-optic communication
+- Added connection: Agar plate --> Plant tissue culture
+- Added connection: Cell culture --> Plant tissue culture
+- Added connection: Discovery of viruses --> Plant tissue culture
+- Added connection: Autoclave --> Plant tissue culture
+- Added connection: Plant tissue culture --> Genetically modified plant
 
 16 December 2026
 - Added connection: Implantable pacemaker --> Cochlear implant
