@@ -1,5 +1,7 @@
 17 December 2026
 - Added tech: Fiber-optic communication, 1975
+- Added connection: Optical fiber --> Fiber-optic communication
+- Added connection: Glass --> Optical fiber
 
 16 December 2026
 - Added connection: Implantable pacemaker --> Cochlear implant
@@ -3382,7 +3384,6 @@
 - Added tech: Millimeter wave scanner, 2006
 
 10 March 2026
-- Added connection: Optical fiber --> Quantum cryptography
 - Added connection: Laser --> Quantum cryptography
 
 9 March 2026
