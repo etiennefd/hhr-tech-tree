@@ -3,6 +3,8 @@
 - Added connection: CT scan --> Positron emission tomography
 - Added connection: Domestication of chickens --> In-ovo sexing
 - Added connection: Laser --> In-ovo sexing
+- Added connection: Radioimmunoassay --> ELISA
+- Added connection: ELISA --> In-ovo sexing
 
 17 December 2026
 - Added tech: Fiber-optic communication, 1975
