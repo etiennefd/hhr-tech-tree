@@ -14,6 +14,11 @@
 - Added connection: Spectrophotometer --> ELISA
 - Added connection: Insulin --> Radioimmunoassay
 - Added connection: Chromatography --> Radioimmunoassay
+- Added connection: Restriction enzymes --> Southern blot
+- Added connection: Gel electrophoresis --> Southern blot
+- Added connection: Radioactive tracer --> Southern blot
+- Added connection: Guncotton --> Southern blot
+- Added connection: Southern blot --> DNA profiling
 
 17 December 2026
 - Added tech: Fiber-optic communication, 1975
@@ -47,7 +52,6 @@
 - Added connection: Gel electrophoresis --> DNA sequencer
 - Added connection: Gel electrophoresis --> Genetically modified organism
 - Added connection: Gel electrophoresis --> Monoclonal antibody
-- Added connection: Gel electrophoresis --> DNA profiling
 - Added connection: Insulin --> Gel electrophoresis
 - Added connection: Domestication of potatoes --> Gel electrophoresis
 - Added connection: Chromatography --> Gel electrophoresis
