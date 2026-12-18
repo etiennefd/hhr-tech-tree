@@ -1,5 +1,7 @@
 18 December 2026
 - Added connection: CT scan --> Positron emission tomography
+- Added connection: Domestication of chickens --> In-ovo sexing
+- Added connection: Laser --> In-ovo sexing
 
 17 December 2026
 - Added tech: Fiber-optic communication, 1975
