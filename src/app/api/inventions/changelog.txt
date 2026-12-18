@@ -8,6 +8,9 @@
 - Added connection: Barium --> High-temperature superconductor
 - Added connection: Copper --> High-temperature superconductor
 - Added connection: Liquid nitrogen --> High-temperature superconductor
+- Added connection: Enzyme extraction --> ELISA
+- Added connection: Centrifuge --> ELISA
+- Added connection: Spectrophotometer --> ELISA
 
 17 December 2026
 - Added tech: Fiber-optic communication, 1975
