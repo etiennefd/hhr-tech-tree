@@ -11,6 +11,8 @@
 - Added connection: Enzyme extraction --> ELISA
 - Added connection: Centrifuge --> ELISA
 - Added connection: Spectrophotometer --> ELISA
+- Added connection: Insulin --> Radioimmunoassay
+- Added connection: Chromatography --> Radioimmunoassay
 
 17 December 2026
 - Added tech: Fiber-optic communication, 1975
