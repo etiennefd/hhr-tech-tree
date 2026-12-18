@@ -1,4 +1,5 @@
 18 December 2026
+- Added tech: ELISA, 1971
 - Added connection: CT scan --> Positron emission tomography
 - Added connection: Domestication of chickens --> In-ovo sexing
 - Added connection: Laser --> In-ovo sexing
