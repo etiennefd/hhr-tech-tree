@@ -3,6 +3,7 @@ import { FieldSet, Record as AirtableRecord } from "airtable";
 import { writeFile } from "fs/promises";
 import path from "path";
 import { formatLocation, cleanCommaList } from "../app/utils/location";
+import { parseRecognition } from "../app/utils/recognition";
 
 // Constants
 const CONCURRENT_REQUESTS = 5; // Adjusted for a script that runs less frequently
@@ -145,6 +146,10 @@ type CustomAirtableRecord = AirtableRecord<FieldSet>;
               naturalOrigin: String(record.get("Natural origin") || ""),
               imagePosition: String(record.get("Image position") || 'center'),
               dateAdded: String(record.get("Date added") || ""),
+              recognition: parseRecognition(
+                (record.get("Recognition") as string[] | undefined) ?? [],
+                String(record.get("Recognition year") || "")
+              ),
               // Add any other fields that are part of your detailed node structure
             };
           } catch (error) {

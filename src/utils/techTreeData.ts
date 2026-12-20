@@ -12,6 +12,7 @@ const NODE_DETAIL_FIELDS = [
   "details",
   "naturalOrigin",
   "independentInnovations",
+  "recognition",
   "wikipedia",
 ] as const;
 

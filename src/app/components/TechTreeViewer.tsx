@@ -26,6 +26,7 @@ import { TechNode, IndependentInnovation } from "@/types/tech-node";
 import { FilterState } from "@/types/filters";
 import { cacheManager, CACHE_VERSION } from "@/utils/cache";
 import { TechTreeDetails, linkDetailsKey } from "@/utils/techTreeData";
+import { formatRecognition } from "@/app/utils/recognition";
 // Import useSearchParams
 import { useSearchParams } from 'next/navigation';
 import { DebugOverlay } from "@/app/components/utils/DebugOverlay";
@@ -3082,6 +3083,12 @@ export function TechTreeViewer() {
                           {node.formattedLocation && (
                             <p className="text-xs mb-1">
                               <strong>Location:</strong> {cleanLocationForTooltip(node.formattedLocation)}
+                            </p>
+                          )}
+                          {node.recognition && node.recognition.length > 0 && (
+                            <p className="text-xs mb-1">
+                              <strong>Recognition:</strong>{" "}
+                              {formatRecognition(node.recognition)}
                             </p>
                           )}
                           {node.details && (

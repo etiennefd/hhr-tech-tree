@@ -21,6 +21,12 @@ export interface IndependentInnovation {
   dateAdded?: string;
 }
 
+/** A prize, award, landmark designation or similar, with the year(s) received. */
+export interface Recognition {
+  name: string;
+  years: number[];
+}
+
 export interface TechNode {
   id: string;
   title: string;
@@ -49,4 +55,5 @@ export interface TechNode {
   formattedLocation?: string;
 
   independentInnovations?: IndependentInnovation[];
+  recognition?: Recognition[];
 } 
