@@ -22,6 +22,8 @@
 - Added connection: Nylon --> Polyimide
 - Added connection: Polyimide --> Crewed Moon landing
 - Added connection: Polyimide --> Interstellar probe
+- Added connection: Double-slit experiment --> Interferometer
+- Added connection: Interferometer --> Michelson interferometer
 
 19 December 2026
 - Added tech: Reverse transcriptase, 1970
