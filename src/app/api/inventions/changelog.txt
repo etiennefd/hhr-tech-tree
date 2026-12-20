@@ -6,6 +6,9 @@
 - Added connection: Discovery of viruses --> Reverse transcriptase
 - Added connection: Reverse transcriptase --> Gene therapy
 - Added connection: Reverse transcriptase --> Induced pluripotent stem cell
+- Added connection: Quantum tunneling --> Scanning tunneling microscope
+- Added connection: Piezoelectric transducer --> Scanning tunneling microscope
+- Added connection: Vacuum pump --> Scanning tunneling microscope
 
 19 December 2026
 - Added tech: Reverse transcriptase, 1970
