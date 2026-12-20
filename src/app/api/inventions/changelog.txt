@@ -1,4 +1,5 @@
 20 December 2026
+- Added tech: DNA microarray, 1995
 - Added tech: Scanning tunneling microscope, 1981
 - Added connection: DNA polymerase --> Reverse transcriptase
 - Added connection: Radioactive tracer --> Reverse transcriptase
