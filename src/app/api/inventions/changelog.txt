@@ -19,6 +19,7 @@
 - Added connection: Surgery under ether anesthesia --> Organ transplantation
 - Added connection: Antiseptic surgery --> Organ transplantation
 - Added connection: Hemodialysis machine --> Organ transplantation
+- Added connection: Nylon --> Polyimide
 
 19 December 2026
 - Added tech: Reverse transcriptase, 1970
