@@ -11,6 +11,7 @@ interface FilterBoxProps {
     subfields: string[];
     countries: string[];
     cities: string[];
+    recognition: string[];
   };
 }
 
@@ -55,6 +56,7 @@ export const FilterBox: React.FC<FilterBoxProps> = ({
     addMatches("subfields", availableFilters.subfields);
     addMatches("countries", availableFilters.countries);
     addMatches("cities", availableFilters.cities);
+    addMatches("recognition", availableFilters.recognition);
 
     return suggestions;
   };
@@ -171,6 +173,8 @@ export const FilterBox: React.FC<FilterBoxProps> = ({
         return "Country";
       case "cities":
         return "City";
+      case "recognition":
+        return "Recognition";
       default:
         return "Filter";
     }
@@ -292,7 +296,7 @@ export const FilterBox: React.FC<FilterBoxProps> = ({
                 onClick={() => addFilter(suggestion.type, suggestion.value)}
               >
                 <div className="flex items-start">
-                  <span className="w-16 text-xs text-gray-500 mt-1">
+                  <span className="w-20 flex-shrink-0 text-xs text-gray-500 mt-1">
                     {getTypeLabel(suggestion.type)}
                   </span>
                   <div className="flex-1">

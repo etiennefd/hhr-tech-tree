@@ -358,6 +358,7 @@ export function TechTreeViewer() {
     subfields: new Set(),
     countries: new Set(),
     cities: new Set(),
+    recognition: new Set(),
   });
   const [highlightedAncestors, setHighlightedAncestors] = useState<Set<string>>(new Set());
   const [highlightedDescendants, setHighlightedDescendants] = useState<Set<string>>(new Set());
@@ -1617,9 +1618,17 @@ export function TechTreeViewer() {
         }
       }
 
+      // Apply recognition filters
+      if (filters.recognition.size > 0) {
+        const nodeRecognition = node.recognition ?? [];
+        if (!nodeRecognition.some((r) => filters.recognition.has(r.name))) {
+          return false;
+        }
+      }
+
       return true;
     },
-    [filters.fields, filters.subfields, filters.countries, filters.cities]
+    [filters.fields, filters.subfields, filters.countries, filters.cities, filters.recognition]
   );
 
   const getAvailableFilters = useMemo(
@@ -1652,6 +1661,9 @@ export function TechTreeViewer() {
           )
         )
       ).sort(),
+      recognition: Array.from(
+        new Set(data.nodes.flatMap((n) => (n.recognition ?? []).map((r) => r.name)))
+      ).sort(),
     }),
     [data.nodes]
   );
@@ -1662,7 +1674,8 @@ export function TechTreeViewer() {
       filters.fields.size > 0 ||
       filters.subfields.size > 0 ||
       filters.countries.size > 0 ||
-      filters.cities.size > 0;
+      filters.cities.size > 0 ||
+      filters.recognition.size > 0;
 
     if (!hasActiveFilters) {
       return new Set<string>();

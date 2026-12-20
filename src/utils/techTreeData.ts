@@ -12,7 +12,6 @@ const NODE_DETAIL_FIELDS = [
   "details",
   "naturalOrigin",
   "independentInnovations",
-  "recognition",
   "wikipedia",
 ] as const;
 
@@ -32,7 +31,7 @@ export interface TechTreeDetails {
 }
 
 // Fields the initial render reads: layout (title, subtitle, fields), the node
-// card (images), search (names, fields) and filters (locations).
+// card (images), search (names, fields) and filters (locations, recognition).
 const SLIM_NODE_FIELDS = [
   "id",
   "title",
@@ -48,6 +47,7 @@ const SLIM_NODE_FIELDS = [
   "countryModern",
   "localImage",
   "imagePosition",
+  "recognition",
 ] as const;
 
 export const linkDetailsKey = (link: Pick<TechTreeLink, "source" | "target" | "type">) =>
