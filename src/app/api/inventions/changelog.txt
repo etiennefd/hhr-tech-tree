@@ -1,6 +1,7 @@
 21 December 2026
 - Added tech: Gravity assist, 1974
 - Added tech: Space probe, 1959
+- Added tech: Radiosonde, 1929
 - Added tech: Weather balloon, 1893
 - Added connection: Artificial satellite --> Space probe
 - Added connection: Space probe --> Interstellar probe
