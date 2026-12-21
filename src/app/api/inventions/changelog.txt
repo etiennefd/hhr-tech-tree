@@ -18,6 +18,7 @@
 - Added connection: Thin-film solar cell --> Solar sail
 - Added connection: Liquid-crystal display --> Solar sail
 - Added connection: Maxwell's equations --> Solar sail
+- Added connection: Multistage rocket --> Intercontinental ballistic missile
 
 20 December 2026
 - Added tech: DNA microarray, 1995
