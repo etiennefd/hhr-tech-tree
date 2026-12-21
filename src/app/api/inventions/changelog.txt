@@ -1,3 +1,6 @@
+21 December 2026
+- Added tech: Gravity assist, 1974
+
 20 December 2026
 - Added tech: DNA microarray, 1995
 - Added tech: Scanning tunneling microscope, 1981
