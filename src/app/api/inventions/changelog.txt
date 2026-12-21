@@ -11,6 +11,8 @@
 - Added connection: Newton's laws of motion and gravitation --> Artificial satellite
 - Added connection: Newton's laws of motion and gravitation --> Gravity assist
 - Added connection: Newton's laws of motion and gravitation --> Tide-predicting machine
+- Added connection: Radio broadcasting --> Communications satellite
+- Added connection: Tape recorder --> Communications satellite
 
 20 December 2026
 - Added tech: DNA microarray, 1995
