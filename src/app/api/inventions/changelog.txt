@@ -378,7 +378,6 @@
 - Added connection: Electromagnetic induction --> Induction cooktop
 - Added connection: Bipolar junction transistor --> Induction cooktop
 - Added connection: Electric stove --> Induction cooktop
-- Added connection: Artificial satellite --> Lunar lander
 - Added connection: Automobile --> Electric starter
 - Added connection: Electric motor --> Electric starter
 - Added connection: Rechargeable battery --> Electric starter
@@ -392,7 +391,6 @@
 - Added connection: Liquid-propellant rocket --> Lunar lander
 - Added connection: Radar --> Lunar lander
 - Added connection: Gyroscope --> Lunar lander
-- Added connection: Intercontinental ballistic missile --> Lunar lander
 - Added connection: Space blanket --> Crewed Moon landing
 - Added connection: Integrated circuit computer --> Crewed Moon landing
 - Added connection: Physical vapor deposition --> Molecular-beam epitaxy
