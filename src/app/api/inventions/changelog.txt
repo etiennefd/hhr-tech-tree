@@ -13,6 +13,11 @@
 - Added connection: Newton's laws of motion and gravitation --> Tide-predicting machine
 - Added connection: Radio broadcasting --> Communications satellite
 - Added connection: Tape recorder --> Communications satellite
+- Added connection: Physical vapor deposition --> Solar sail
+- Added connection: Aluminium --> Solar sail
+- Added connection: Thin-film solar cell --> Solar sail
+- Added connection: Liquid-crystal display --> Solar sail
+- Added connection: Maxwell's equations --> Solar sail
 
 20 December 2026
 - Added tech: DNA microarray, 1995
