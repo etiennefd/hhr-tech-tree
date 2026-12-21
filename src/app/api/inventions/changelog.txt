@@ -7,6 +7,10 @@
 - Added connection: Space probe --> Gravity assist
 - Added connection: Space probe --> Lunar lander
 - Added connection: Gravity assist --> Interstellar probe
+- Added connection: Kepler's laws of planetary motion --> Newton's laws of motion and gravitation
+- Added connection: Newton's laws of motion and gravitation --> Artificial satellite
+- Added connection: Newton's laws of motion and gravitation --> Gravity assist
+- Added connection: Newton's laws of motion and gravitation --> Tide-predicting machine
 
 20 December 2026
 - Added tech: DNA microarray, 1995
