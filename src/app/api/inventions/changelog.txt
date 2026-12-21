@@ -19,6 +19,9 @@
 - Added connection: Liquid-crystal display --> Solar sail
 - Added connection: Maxwell's equations --> Solar sail
 - Added connection: Multistage rocket --> Intercontinental ballistic missile
+- Added connection: Parabolic antenna --> Interstellar probe
+- Added connection: Charge-storage camera tube --> Interstellar probe
+- Added connection: Gyroscope --> Interstellar probe
 
 20 December 2026
 - Added tech: DNA microarray, 1995
