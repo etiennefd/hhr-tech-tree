@@ -27,6 +27,7 @@
 - Added connection: Michelson interferometer --> Special relativity
 - Added connection: Silver mirror --> Michelson interferometer
 - Added connection: Telescope --> Michelson interferometer
+- Added connection: Polished plate glass --> Interferometer
 
 19 December 2026
 - Added tech: Reverse transcriptase, 1970
