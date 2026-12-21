@@ -1,6 +1,12 @@
 21 December 2026
 - Added tech: Gravity assist, 1974
 - Added tech: Space probe, 1959
+- Added connection: Artificial satellite --> Space probe
+- Added connection: Space probe --> Interstellar probe
+- Added connection: Space probe --> Solar sail
+- Added connection: Space probe --> Gravity assist
+- Added connection: Space probe --> Lunar lander
+- Added connection: Gravity assist --> Interstellar probe
 
 20 December 2026
 - Added tech: DNA microarray, 1995
