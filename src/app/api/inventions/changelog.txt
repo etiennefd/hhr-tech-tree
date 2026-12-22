@@ -4,6 +4,11 @@
 - Added connection: Coal gas and gas lighting --> Weather balloon
 - Added connection: Alcohol thermometer --> Weather balloon
 - Added connection: Barometer --> Weather balloon
+- Added connection: Weather balloon --> Radiosonde
+- Added connection: Weather forecasting --> Radiosonde
+- Added connection: Radiosonde --> Artificial satellite
+- Added connection: Wireless telegraphy --> Radiosonde
+- Added connection: High-vacuum tube --> Radiosonde
 
 21 December 2026
 - Added tech: Gravity assist, 1974
