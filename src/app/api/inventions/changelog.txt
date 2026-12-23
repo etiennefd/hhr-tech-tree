@@ -8,7 +8,7 @@
 - Added connection: Cellophane --> Silver–zinc battery
 - Added connection: Iron --> Nickel–iron battery
 - Added connection: Caustic potash --> Nickel–iron battery
-- Added connection: Bessemer process --> Nickel–iron battery
+- Added connection: Bessemer steel --> Nickel–iron battery
 - Added connection: Rechargeable battery --> Nickel–iron battery
 - Added connection: Electric car --> Nickel–iron battery
 
@@ -1933,7 +1933,7 @@
 - Added tech: All-metal monoplane, 1915
 - Added tech: Crucible steel (modern), 1740
 - Added tech: Cementation steel, 1601
-- Added connection: Puddling --> Bessemer process
+- Added connection: Puddling --> Bessemer steel
 - Added connection: Crucible steel (modern) --> Siderography and steel engraving
 - Added connection: Airplane --> All-metal monoplane
 - Added connection: Electrical steel --> All-metal monoplane
@@ -2128,7 +2128,7 @@
 6 July 2026
 - Added tech: Steel-cable suspension bridge, 1883
 - Added connection: Wire-cable suspension bridge --> Steel-cable suspension bridge
-- Added connection: Bessemer process --> Steel-cable suspension bridge
+- Added connection: Bessemer steel --> Steel-cable suspension bridge
 - Added connection: Nitric acid --> Parkesine
 - Added connection: Wire rope --> Steel-cable suspension bridge
 - Added connection: Steel-cable suspension bridge --> Cable-stayed bridge
@@ -2514,7 +2514,7 @@
 - Added connection: Piano --> Wire recording
 - Added connection: Bloomery and wrought iron --> Drawn wire and draw plate
 - Added connection: Drawn wire and draw plate --> Radial tire
-- Added connection: Bessemer process --> Radial tire
+- Added connection: Bessemer steel --> Radial tire
 - Added connection: Drawn wire and draw plate --> Psaltery
 - Added connection: Drawn wire and draw plate --> Clavichord
 - Added connection: Drawn wire and draw plate --> Lap steel guitar
