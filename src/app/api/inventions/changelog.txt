@@ -14,6 +14,12 @@
 - Added connection: Manganese --> Bessemer steel
 - Added connection: Aluminium --> Artificial satellite
 - Added connection: Nickel–iron battery --> Nickel–cadmium battery
+- Added connection: Laser diode --> Double heterostructure
+- Added connection: Double heterostructure --> Compact disc
+- Added connection: Double heterostructure --> High-electron-mobility transistor
+- Added connection: Double heterostructure --> Blue LED
+- Added connection: Double heterostructure --> Blue laser
+- Added connection: Aluminium --> Double heterostructure
 - Added independent invention: Nickel–iron battery, 1901
 
 22 December 2026
@@ -1177,8 +1183,6 @@
 - Added connection: Gas laser --> Flatbed image scanner
 - Added connection: Infrared LED --> Laser diode
 - Added connection: Laser --> Laser diode
-- Added connection: Laser diode --> Compact disc
-- Added connection: Laser diode --> Blue laser
 
 22 September 2026
 - Added tech: Digital micromirror device, 1987
