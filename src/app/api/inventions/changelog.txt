@@ -1,3 +1,12 @@
+23 December 2026
+- Added connection: Nickel–cadmium battery --> Silver–zinc battery
+- Added connection: Silver --> Silver–zinc battery
+- Added connection: Zinc smelting --> Silver–zinc battery
+- Added connection: Rechargeable battery --> Nickel–cadmium battery
+- Added connection: Electric car --> Nickel–cadmium battery
+- Added connection: Caustic potash --> Nickel–cadmium battery
+- Added connection: Cellophane --> Silver–zinc battery
+
 22 December 2026
 - Added tech: Silver–zinc battery, 1941
 - Added connection: Hydrogen balloon --> Weather balloon
