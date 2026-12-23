@@ -11,6 +11,8 @@
 - Added connection: Bessemer steel --> Nickel–iron battery
 - Added connection: Rechargeable battery --> Nickel–iron battery
 - Added connection: Electric car --> Nickel–iron battery
+- Added connection: Silver–zinc battery --> Crewed Moon landing
+- Added connection: Silver–zinc battery --> Artificial satellite
 
 22 December 2026
 - Added tech: Silver–zinc battery, 1941
