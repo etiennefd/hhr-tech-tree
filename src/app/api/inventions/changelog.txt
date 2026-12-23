@@ -13,6 +13,7 @@
 - Added connection: Electric car --> Nickel–iron battery
 - Added connection: Silver–zinc battery --> Crewed Moon landing
 - Added connection: Silver–zinc battery --> Artificial satellite
+- Added connection: Manganese --> Bessemer steel
 
 22 December 2026
 - Added tech: Silver–zinc battery, 1941
