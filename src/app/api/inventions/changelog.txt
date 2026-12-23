@@ -2,18 +2,18 @@
 - Added connection: Nickel–cadmium battery --> Silver–zinc battery
 - Added connection: Silver --> Silver–zinc battery
 - Added connection: Zinc smelting --> Silver–zinc battery
-- Added connection: Rechargeable battery --> Nickel–cadmium battery
 - Added connection: Electric car --> Nickel–cadmium battery
-- Added connection: Caustic potash --> Nickel–cadmium battery
 - Added connection: Cellophane --> Silver–zinc battery
 - Added connection: Iron --> Nickel–iron battery
 - Added connection: Caustic potash --> Nickel–iron battery
-- Added connection: Bessemer steel --> Nickel–iron battery
 - Added connection: Rechargeable battery --> Nickel–iron battery
 - Added connection: Electric car --> Nickel–iron battery
 - Added connection: Silver–zinc battery --> Crewed Moon landing
 - Added connection: Silver–zinc battery --> Artificial satellite
 - Added connection: Manganese --> Bessemer steel
+- Added connection: Aluminium --> Artificial satellite
+- Added connection: Nickel–iron battery --> Nickel–cadmium battery
+- Added independent invention: Nickel–iron battery, 1901
 
 22 December 2026
 - Added tech: Silver–zinc battery, 1941
@@ -4242,8 +4242,6 @@
 - Added tech: Cadmium pigments, 1840
 - Added tech: Hot-dip galvanization, 1837
 - Added tech: Cadmium, 1817
-- Added connection: Nickel --> Nickel–cadmium battery
-- Added connection: Nickel–cadmium battery --> Nickel–iron battery
 - Added connection: Nickel --> Nickel–iron battery
 - Added connection: Cadmium --> Cadmium pigments
 - Added connection: Cadmium --> Nickel–cadmium battery
