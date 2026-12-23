@@ -6,6 +6,11 @@
 - Added connection: Electric car --> Nickel–cadmium battery
 - Added connection: Caustic potash --> Nickel–cadmium battery
 - Added connection: Cellophane --> Silver–zinc battery
+- Added connection: Iron --> Nickel–iron battery
+- Added connection: Caustic potash --> Nickel–iron battery
+- Added connection: Bessemer process --> Nickel–iron battery
+- Added connection: Rechargeable battery --> Nickel–iron battery
+- Added connection: Electric car --> Nickel–iron battery
 
 22 December 2026
 - Added tech: Silver–zinc battery, 1941
