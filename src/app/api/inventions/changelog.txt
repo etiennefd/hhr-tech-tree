@@ -22,6 +22,8 @@
 - Added connection: Double heterostructure --> Blue laser
 - Added connection: Aluminium --> Double heterostructure
 - Added connection: Nitroglycerin --> Viagra
+- Added connection: Chemotherapy --> Tyrosine kinase inhibitor
+- Added connection: Chromosomes --> Tyrosine kinase inhibitor
 - Added independent invention: Nickel–iron battery, 1901
 
 22 December 2026
