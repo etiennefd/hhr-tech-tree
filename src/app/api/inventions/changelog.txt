@@ -21,6 +21,7 @@
 - Added connection: Double heterostructure --> Blue LED
 - Added connection: Double heterostructure --> Blue laser
 - Added connection: Aluminium --> Double heterostructure
+- Added connection: Nitroglycerin --> Viagra
 - Added independent invention: Nickel–iron battery, 1901
 
 22 December 2026
