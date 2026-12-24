@@ -1,5 +1,9 @@
 24 December 2026
 - Added tech: Ethernet, 1973
+- Added connection: Wireless computer network --> Ethernet
+- Added connection: Wide-area computer network --> Ethernet
+- Added connection: Laser printer --> Ethernet
+- Added connection: Ethernet --> Wi-Fi
 
 23 December 2026
 - Added tech: Tyrosine kinase inhibitor, 1998
