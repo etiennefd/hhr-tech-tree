@@ -1,6 +1,15 @@
+25 December 2026
+- Added tech: Coaxial cable, 1929
+- Added connection: Telephone --> Coaxial cable
+- Added connection: Insulated wire --> Coaxial cable
+- Added connection: Amplifier --> Coaxial cable
+- Added connection: Maxwell's equations --> Coaxial cable
+- Added connection: Coaxial cable --> Videotelephone
+- Added connection: Coaxial cable --> Cable television
+- Added connection: Coaxial cable --> Ethernet
+
 24 December 2026
 - Added tech: Ethernet, 1973
-- Added tech: Coaxial cable, 1929
 - Added connection: Wireless computer network --> Ethernet
 - Added connection: Wide-area computer network --> Ethernet
 - Added connection: Laser printer --> Ethernet
