@@ -1,4 +1,5 @@
 25 December 2026
+- v1.1.6: Backfilling of the changelog
 - Added tech: Coaxial cable, 1929
 - Added connection: Telephone --> Coaxial cable
 - Added connection: Insulated wire --> Coaxial cable
@@ -7518,7 +7519,7 @@
 - Added connection: Scroll --> Codex
 
 9 November 2024
-- v0.0: Start of app development
+- v0.0.1: Start of app development
 
 4 October 2023
 - Added tech: Class-D amplifier, 1978
@@ -8773,6 +8774,7 @@
 - Added tech: Floating dry dock, 1560
 
 18 August 2023
+- v0.0: Start of tech database
 - Added tech: Binocular microscope, 1852
 - Added tech: Lancashire loom, 1834
 - Added tech: Fourdrinier machine, 1806
