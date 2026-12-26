@@ -4836,9 +4836,4003 @@
 - Added connection: Nd:YAG laser --> Laser cutting
 - Added connection: Carbon-dioxide laser --> Laser cutting
 
+1 June 2025
+- Added tech: Metronome, 1814
+- Added tech: Lever escapement, 1754
+- Added tech: Pendulum physics, 1602
+- Added tech: True dome, 100 BCE
+- Added tech: Cupronickel, 180 BCE
+- Added connection: Pendulum physics --> Pendulum clock
+- Added connection: Pendulum physics --> Metronome
+- Added connection: Copper smelting --> Cupronickel
+- Added connection: Balance wheel --> Lever escapement
+- Added connection: Anchor escapement --> Metronome
+- Added connection: Dragline excavator --> Bucket-wheel excavator
+
+31 May 2025
+- Added tech: Sickle, 10000 BCE
+- Added connection: Sickle --> Scythe
+
+30 May 2025
+- Added tech: Hook-and-loop fastener, 1951
+- Added tech: Dragline excavator, 1904
+- Added tech: Semi-automatic shotgun, 1902
+- Added tech: Semi-automatic pistol, 1893
+- Added tech: Smokeless powder cartridge, 1886
+- Added tech: Eruptor, 1200
+- Added tech: Pigeon post, 1350 BCE
+- Added tech: Musical notation, 1400 BCE
+- Added tech: Bronze bell, 2000 BCE
+- Added tech: Domestication of pigeons, 3000 BCE
+- Added tech: Ceramic bell, 4500 BCE
+- Added connection: Paved road --> Wagonway
+- Added connection: Electric telegraph --> Electromechanical relay
+- Added connection: Fire lance --> Eruptor
+- Added connection: Eruptor --> Cannon
+- Added connection: Pike --> Fire lance
+- Added connection: Tin bronze --> Cannon
+- Added connection: Cast iron --> Eruptor
+- Added connection: Cast iron --> Land mine
+- Added connection: Nylon --> Hook-and-loop fastener
+- Added connection: Tin bronze --> Bronze bell
+- Added connection: Ceramic bell --> Bronze bell
+- Added connection: Boat --> Sewn boat building
+- Added connection: Steam shovel --> Dragline excavator
+- Added connection: Writing (Mesopotamia) --> Musical notation
+- Added connection: Semi-automatic pistol --> Semi-automatic shotgun
+- Added connection: Smokeless gunpowder --> Smokeless powder cartridge
+- Added connection: Automatic machine gun --> Semi-automatic pistol
+- Added connection: Smokeless powder cartridge --> Semi-automatic pistol
+- Added connection: Domestication of pigeons --> Pigeon post
+
+29 May 2025
+- Added tech: Automatic teller machine, 1967
+- Added tech: Synthetic ultramarine, 1826
+- Added tech: Ultramarine, 500
+- Added tech: Han purple and Han blue, 800 BCE
+- Added connection: Egyptian blue --> Han purple and Han blue
+- Added connection: Glass --> Han purple and Han blue
+- Added connection: Pigments --> Ultramarine
+- Added connection: Ultramarine --> Synthetic ultramarine
+- Added connection: Paper money --> Automatic teller machine
+
+28 May 2025
+- Added tech: Roberval balance, 1663
+- Added connection: Tin bronze --> Spring scissors
+- Added connection: True arch bridge --> Pointed arch bridge
+- Added connection: Force pump --> Aeolipile
+- Added connection: Balance scale --> Balance spring
+- Added connection: Balance scale --> Roberval balance
+
+27 May 2025
+- Added connection: Nitrogen --> Liquid nitrogen
+- Added connection: Nitrogen --> Haber process
+
 26 May 2025
 - v1.0: First public release
+- Added tech: LLM chatbot, 2022
+- Added tech: Automated insulin delivery system, 2016
+- Added tech: Smart speaker, 2014
+- Added tech: Speech recognition software, 1990
+- Added tech: Insulin pump, 1978
+- Added tech: Chatbot, 1966
+- Added tech: Hidden Markov model, 1966
+- Added tech: Glucose meter, 1962
+- Added tech: Clark electrode, 1956
+- Added tech: Handheld hair dryer, 1920
+- Added tech: Electric toaster, 1909
+- Added tech: Markov chain, 1906
+- Added tech: Nichrome heating element, 1905
+- Added tech: Rifled musket, 1849
+- Added tech: Minié ball, 1846
+- Added tech: Vernier scale, 1631
+- Added tech: Nonius, 1542
+- Added tech: Rifling, 1520
+- Added tech: Paper cartridge, 1400
+- Added tech: Caliper, 600 BCE
+- Added connection: Wheelbarrow --> Wheelchair
+- Added connection: Hair dryer --> Handheld hair dryer
+- Added connection: Nichrome heating element --> Handheld hair dryer
+- Added connection: Joule heating --> Nichrome heating element
+- Added connection: Nickel --> Nichrome heating element
+- Added connection: Chromium --> Nichrome heating element
+- Added connection: Nichrome heating element --> Electric toaster
+- Added connection: Dry compass --> Theodolite
+- Added connection: Spirit level --> Theodolite
+- Added connection: Caliper --> Vernier scale
+- Added connection: Vernier scale --> Theodolite
+- Added connection: Nonius --> Vernier scale
+- Added connection: Astrolabe --> Nonius
+- Added connection: Synthetic insulin --> Automated insulin delivery system
+- Added connection: Insulin pump --> Automated insulin delivery system
+- Added connection: Insulin --> Insulin pump
+- Added connection: Chatbot --> LLM chatbot
+- Added connection: Large language model --> LLM chatbot
+- Added connection: High-level programming language --> Chatbot
+- Added connection: Horse-drawn tram --> Electric tram
+- Added connection: Electric generator --> Electric tram
+- Added connection: Voltaic pile --> Electric locomotive
+- Added connection: Arquebus and matchlock --> Rifling
+- Added connection: Flintlock musket --> Rifled musket
+- Added connection: Minié ball --> Rifled musket
+- Added connection: Rifling --> Minié ball
+- Added connection: Rifling --> Rifled musket
+- Added connection: Paper cartridge --> Integrated cartridge
+- Added connection: Paper cartridge --> Minié ball
+- Added connection: Paper --> Paper cartridge
+- Added connection: Cannon --> Paper cartridge
+- Added connection: Glucose meter --> Insulin pump
+- Added connection: Glucose (isolation) --> Glucose meter
+- Added connection: Clark electrode --> Glucose meter
+- Added connection: Speech recognition software --> Smart speaker
+- Added connection: Markov chain --> Hidden Markov model
+- Added connection: Hidden Markov model --> Speech recognition software
+
+25 May 2025
+- Added tech: Stepper, 1977
+- Added tech: Photomask projection aligner, 1973
+- Added tech: Fax machine, 1964
+- Added tech: Radiofax, 1924
+- Added tech: Wirephoto, 1907
+- Added tech: Tattoo machine, 1891
+- Added tech: Photophone, 1880
+- Added tech: Selenium photocell, 1873
+- Added tech: Selenium, 1817
+- Added tech: Tellurium, 1782
+- Added connection: Photolithography --> Photomask projection aligner
+- Added connection: Photomask projection aligner --> Stepper
+- Added connection: Microprocessor <--> Photomask projection aligner
+- Added connection: Electric pen --> Cyclostyle
+- Added connection: Electric pen --> Tattoo machine
+- Added connection: Wirephoto --> Mechanical television
+- Added connection: Nernst lamp --> Wirephoto
+- Added connection: Selenium photocell --> Wirephoto
+- Added connection: Lead chamber process --> Selenium
+- Added connection: Tellurium --> Selenium
+- Added connection: Wirephoto --> Fax machine
+- Added connection: Telegraph network --> Wirephoto
+- Added connection: Xerography --> Fax machine
+- Added connection: Telegraph network --> Telautograph
+- Added connection: Selenium --> Selenium photocell
+- Added connection: Selenium photocell --> Mechanical television
+- Added connection: Submarine communication cable --> Selenium photocell
+- Added connection: Selenium photocell --> Photophone
+- Added connection: Telephone --> Photophone
+- Added connection: Silver mirror --> Photophone
+- Added connection: Wirephoto --> Radiofax
+- Added connection: Amplitude modulation --> Radiofax
+
+24 May 2025
+- Added tech: Air fryer, 2006
+- Added tech: Musical Instrument Digital Interface, 1982
+- Added tech: Inactivated vaccine, 1897
+- Added tech: Rabies vaccine, 1885
+- Added tech: Cholera vaccine, 1885
+- Added tech: Grain elevator, 1843
+- Added tech: Automatic flour mill, 1790
+- Added tech: Cartesian coordinate system, 1637
+- Added tech: Screwdriver, 1475
+- Added tech: Domestication of vanilla, 1185
+- Added tech: Domestication of citrus fruit, 2000 BCE
+- Added connection: Smallpox vaccine --> Attenuated vaccine
+- Added connection: Domestication of citrus fruit --> pH meter
+- Added connection: Domestication of citrus fruit --> Glasshouse
+- Added connection: Boring machine --> Watt steam engine
+- Added connection: Newcomen atmospheric engine --> Horsepower
+- Added connection: Cannon --> Boring machine
+- Added connection: Steam locomotive --> Diesel locomotive
+- Added connection: Steam locomotive --> Electric locomotive
+- Added connection: Chain pump --> Grain elevator
+- Added connection: Chain pump --> Automatic flour mill
+- Added connection: Chain pump --> Bucket chain excavator
+- Added connection: Automatic flour mill --> Grain elevator
+- Added connection: Attenuated vaccine --> Cholera vaccine
+- Added connection: Screw --> Archimedes' screw
+- Added connection: Screw --> Screw press
+- Added connection: Screw --> Screwdriver
+- Added connection: Screw --> Screw-cutting lathe
+- Added connection: Cholera vaccine --> Inactivated vaccine
+- Added connection: Domestication of vanilla --> Vanilla hand-pollination
+- Added connection: Pressure suit --> Space suit
+- Added connection: Cartesian coordinate system --> Calculus
+- Added connection: Positional decimal numerals and true zero --> Cartesian coordinate system
+- Added connection: Writing (Mesopotamia) <--> System of measurement
+- Added connection: System of measurement --> Measuring rod
+- Added connection: System of measurement --> Metric system
+- Added connection: Rebreather --> Space suit
+- Added connection: Airplane --> Pressure suit
+- Added connection: Vulcanized rubber --> Pressure suit
+- Added connection: Scuba set --> Space suit
+- Added connection: Standard diving dress --> Space suit
+- Added connection: Moog synthesizer --> Musical Instrument Digital Interface
+- Added connection: Programmable calculator --> Microprocessor
+- Added connection: Monolithic integrated circuit --> Microprocessor
+- Added connection: Dynamic random-access memory --> Microprocessor
+- Added connection: Convection oven --> Air fryer
+
+23 May 2025
+- Added tech: Functional magnetic resonance imaging, 1990
+- Added tech: Technetium-99m radioactive tracing, 1961
+- Added tech: Seat belt, 1949
+- Added tech: Scuba set, 1943
+- Added tech: Spectrophotometer, 1941
+- Added tech: Technetium, 1937
+- Added tech: pH meter, 1935
+- Added tech: Atmospheric diving suit, 1930
+- Added tech: pH, 1909
+- Added tech: Diving regulator, 1864
+- Added tech: Ruhmkorff lamp, 1862
+- Added tech: Standard diving dress, 1830
+- Added tech: Diving helmet, 1827
+- Added tech: Smoke helmet, 1823
+- Added tech: Diving machine, 1715
+- Added connection: Bobbinet machine --> Leavers machine
+- Added connection: Leavers machine --> Nottingham lace curtain machine
+- Added connection: Jacquard loom --> Nottingham lace curtain machine
+- Added connection: Technetium --> Technetium-99m radioactive tracing
+- Added connection: Cyclotron --> Technetium
+- Added connection: Molybdenum --> Technetium
+- Added connection: Power loom --> Northrop loom
+- Added connection: pH --> pH meter
+- Added connection: pH meter --> Spectrophotometer
+- Added connection: Tungsten filament --> Spectrophotometer
+- Added connection: Automobile --> Seat belt
+- Added connection: Geissler tube --> Ruhmkorff lamp
+- Added connection: Induction coil --> Ruhmkorff lamp
+- Added connection: High-vacuum tube --> Spectrophotometer
+- Added connection: Diving bell --> Diving machine
+- Added connection: Diving helmet --> Standard diving dress
+- Added connection: Smoke helmet --> Diving helmet
+- Added connection: Diving regulator --> Scuba set
+- Added connection: Diving machine --> Atmospheric diving suit
+- Added connection: Stainless steel --> Atmospheric diving suit
+- Added connection: Magnetic resonance imaging --> Functional magnetic resonance imaging
+
+22 May 2025
+- Added tech: Complete garment knitting machine, 1995
+- Added tech: Northrop loom, 1894
+- Added tech: Circular knitting machine, 1872
+- Added tech: Nottingham lace curtain machine, 1846
+- Added tech: Leavers machine, 1813
+- Added tech: Bobbinet machine, 1808
+- Added tech: Beaufort scale, 1805
+- Added tech: Warp knitting frame, 1775
+- Added connection: Beaufort scale --> Weather forecasting
+- Added connection: Frigate --> Beaufort scale
+- Added connection: Manganese --> Mangalloy
+- Added connection: Vacuum flask --> Oxygen mask
+- Added connection: Liquid oxygen --> Oxygen mask
+- Added connection: Airplane --> Oxygen mask
+- Added connection: Stocking frame --> Water frame
+- Added connection: Stocking frame --> Circular knitting machine
+- Added connection: Circular knitting machine --> Complete garment knitting machine
+- Added connection: Stocking frame --> Warp knitting frame
+- Added connection: Warp knitting frame --> Bobbinet machine
+- Added connection: Oxygen mask --> Space suit
+
+21 May 2025
+- Added tech: Space suit, 1961
+- Added tech: Polyurethane, 1937
+- Added tech: Stratonautical space suit, 1935
+- Added tech: Pressure suit, 1934
+- Added tech: Oxygen mask, 1918
+- Added tech: Gas mask, 1915
+- Added tech: Polystyrene, 1839
+- Added tech: Sponge, 800 BCE
+- Added connection: Manned hot air balloon --> Stratonautical space suit
+- Added connection: Super heavy-lift launch vehicle --> Reusable spacecraft
+- Added connection: Stratonautical space suit --> Space suit
+
+20 May 2025
+- Added tech: Silicon carbide JFET, 2008
+- Added tech: Mars rover, 1997
+- Added tech: Crewed Moon landing, 1969
+- Added tech: Super heavy-lift launch vehicle, 1967
+- Added tech: Plasma-enhanced chemical vapor deposition, 1964
+- Added tech: JFET, 1953
+- Added tech: Diesel locomotive, 1914
+- Added tech: Drywall, 1890
+- Added connection: Frog pregnancy test --> Home pregnancy test
+- Added connection: JFET --> Silicon carbide JFET
+- Added connection: Silicon carbide --> Silicon carbide JFET
+- Added connection: Field-effect transistor (concept) --> JFET
+- Added connection: Gypsum plaster --> Drywall
+- Added connection: Lunar lander --> Crewed Moon landing
+- Added connection: Space capsule and crewed spaceflight --> Crewed Moon landing
+- Added connection: Intercontinental ballistic missile --> Super heavy-lift launch vehicle
+- Added connection: Super heavy-lift launch vehicle --> Crewed Moon landing
+- Added connection: Solar cell --> Mars rover
+- Added connection: Gallium arsenide --> Mars rover
+- Added connection: Diesel engine --> Diesel locomotive
+
+19 May 2025
+- Added tech: Neodymium magnet, 1984
+- Added tech: Samarium–cobalt magnet, 1966
+- Added tech: Ferrofluid, 1963
+- Added tech: Chemically strengthened glass, 1962
+- Added tech: Automatic rice cooker, 1955
+- Added tech: Glass-ceramic, 1953
+- Added tech: Hydraulic excavator, 1945
+- Added tech: Weathering steel, 1933
+- Added tech: Gallium nitride, 1932
+- Added tech: Bucket-wheel excavator, 1920
+- Added tech: High-speed steel, 1900
+- Added tech: Vacuum flask, 1892
+- Added tech: Silicon carbide, 1891
+- Added tech: Electrical steel, 1886
+- Added tech: Neodymium, 1885
+- Added tech: Praseodymium, 1885
+- Added tech: Mangalloy, 1882
+- Added tech: Samarium, 1879
+- Added tech: Tool steel and air-hardening steel, 1868
+- Added tech: Bucket chain excavator, 1859
+- Added tech: Rimfire ammunition, 1845
+- Added tech: Electric locomotive, 1842
+- Added tech: Didymium, 1841
+- Added tech: Pinfire cartridge, 1836
+- Added tech: Integrated cartridge, 1808
+- Added tech: Fulminate-based firearm, 1807
+- Added connection: Bessemer steel --> Mangalloy
+- Added connection: Rust-resistant iron --> Weathering steel
+- Added connection: Domestication of rice --> Automatic rice cooker
+- Added connection: Liquid oxygen --> Vacuum flask
+- Added connection: Blown glass --> Vacuum flask
+- Added connection: Tool steel and air-hardening steel --> High-speed steel
+- Added connection: Chemically strengthened glass --> Multi-touch smartphone
+- Added connection: Glass-ceramic --> Chemically strengthened glass
+- Added connection: Television set --> Glass-ceramic
+- Added connection: Mangalloy --> Electrical steel
+- Added connection: Liquid-propellant rocket --> Ferrofluid
+- Added connection: Samarium–cobalt magnet --> Neodymium magnet
+- Added connection: Samarium --> Samarium–cobalt magnet
+- Added connection: Didymium --> Neodymium
+- Added connection: Didymium --> Praseodymium
+- Added connection: Didymium --> Samarium
+- Added connection: Neodymium --> Neodymium magnet
+- Added connection: Gallium nitride --> Blue LED
+- Added connection: Silicon carbide <--> Acheson process
+- Added connection: Silicon carbide --> Light-emitting diode
+- Added connection: Silicon carbide --> Electroluminescence
+- Added connection: Gallium --> Gallium nitride
+- Added connection: Percussion cap --> Rimfire ammunition
+- Added connection: Pinfire cartridge --> Rimfire ammunition
+- Added connection: Fulminates --> Fulminate-based firearm
+- Added connection: True flintlock --> Fulminate-based firearm
+- Added connection: Integrated cartridge --> Pinfire cartridge
+- Added connection: Fulminate-based firearm --> Integrated cartridge
+- Added connection: Integrated cartridge --> Percussion cap
+- Added connection: Bucket chain excavator --> Bucket-wheel excavator
+- Added connection: Diesel engine --> Diesel power shovel
+- Added connection: Diesel power shovel --> Hydraulic excavator
+- Added connection: Rail transport --> Bucket chain excavator
+
+18 May 2025
+- Added tech: Golden rice, 2000
+- Added tech: Stereophonic sound, 1933
+- Added tech: Electrocardiography machine, 1901
+- Added tech: Moving-coil galvanometer, 1882
+- Added tech: Syphon recorder, 1867
+- Added tech: Mirror galvanometer, 1858
+- Added tech: Galvanometer, 1820
+- Added tech: Fulling mill, 1008
+- Added connection: Théâtrophone --> Stereophonic sound
+- Added connection: Telephone --> Théâtrophone
+- Added connection: Théâtrophone --> Radio broadcasting
+- Added connection: Genetically modified food --> Golden rice
+- Added connection: Domestication of rice --> Golden rice
+- Added connection: Mirror galvanometer --> Syphon recorder
+- Added connection: Submarine communication cable --> Mirror galvanometer
+- Added connection: Galvanometer --> Mirror galvanometer
+- Added connection: Mirror galvanometer --> Moving-coil galvanometer
+- Added connection: Moving-coil galvanometer --> Electrocardiography machine
+- Added connection: Siphon --> Syphon recorder
+- Added connection: Ebonite --> Syphon recorder
+- Added connection: Weathering steel --> Intermodal container
+
+17 May 2025
+- Added tech: Noise-cancelling headphones, 1989
+- Added tech: LSD, 1938
+- Added tech: White phosphorus munition, 1916
+- Added tech: Carbide lamp, 1894
+- Added tech: Calcium carbide production, 1892
+- Added tech: Electric arc furnace, 1888
+- Added tech: Théâtrophone, 1881
+- Added tech: Safety match, 1855
+- Added tech: Red phosphorus, 1845
+- Added tech: White phosphorus match, 1830
+- Added connection: Electric arc furnace --> Calcium carbide production
+- Added connection: Calcium carbide production --> Carbide lamp
+- Added connection: Hydroelectric power plant --> Calcium carbide production
+- Added connection: Electric arc furnace --> Electric arc steel furnace
+- Added connection: Phosphorus --> White phosphorus match
+- Added connection: Friction match --> White phosphorus match
+- Added connection: Phosphorus --> Red phosphorus
+- Added connection: Red phosphorus --> Safety match
+- Added connection: White phosphorus match --> Safety match
+- Added connection: Phosphorus --> White phosphorus munition
+- Added connection: Heterodyne --> Theremin
+- Added connection: Helicopter --> Noise-cancelling headphones
+
+13 May 2025
+- Added tech: Stereo slide viewer, 1939
+- Added tech: Subtractive color film, 1935
+- Added tech: Autochrome, 1907
+- Added tech: Stereoscope, 1832
+- Added tech: Caffeine, 1819
+- Added tech: Perspective in art, 1420
+- Added connection: Coffee --> Caffeine
+- Added connection: Metalorganic vapour-phase epitaxy --> Blue LED
+- Added connection: Stereoscope --> Stereo slide viewer
+- Added connection: Subtractive color film --> Stereo slide viewer
+- Added connection: Color photography --> Autochrome
+- Added connection: Autochrome --> Subtractive color film
+- Added connection: Stereoscope --> Autochrome
+- Added connection: Dry photographic plate --> Autochrome
+- Added connection: Dry photographic plate --> Subtractive color film
+
+12 May 2025
+- Added tech: Sous vide, 1974
+- Added tech: Metalorganic vapour-phase epitaxy, 1967
+- Added connection: Cast iron --> Co-fusion steelmaking
+- Added connection: Blast furnace --> Co-fusion steelmaking
+- Added connection: Watermill --> Trip hammer
+- Added connection: Mortar and pestle --> Trip hammer
+- Added connection: Cam --> Trip hammer
+- Added connection: Trip hammer --> Steam hammer
+
+11 May 2025
+- Added tech: Reverse osmosis, 1977
+- Added tech: Maple syrup, 750
+
+10 May 2025
+- Added tech: Microcentrifuge, 1962
+- Added tech: Zippe-type centrifuge, 1950
+- Added tech: DNA as the carrier of information, 1944
+- Added tech: Calutron, 1941
+- Added tech: Gaseous diffusion, 1940
+- Added tech: Gas centrifuge, 1934
+- Added tech: Nucleic acid, 1869
+- Added connection: Gas centrifuge --> Zippe-type centrifuge
+- Added connection: Uranium-235 --> Zippe-type centrifuge
+- Added connection: Uranium-235 --> Gaseous diffusion
+- Added connection: Uranium-235 --> Calutron
+- Added connection: Isotopes --> Gas centrifuge
+- Added connection: Cyclotron --> Calutron
+- Added connection: Calutron --> Atomic bomb
+- Added connection: Gaseous diffusion --> Atomic bomb
+- Added connection: Nucleic acid --> DNA as the carrier of information
+- Added connection: Nucleic acid --> Structure of DNA
+- Added connection: Ultracentrifuge --> Microcentrifuge
+- Added connection: DNA as the carrier of information --> Central dogma of molecular biology
+
+6 May 2025
+- Added tech: Ultracentrifuge, 1924
+- Added tech: Ultramicroscope, 1902
+- Added connection: Centrifuge --> Ultracentrifuge
+- Added connection: Ultracentrifuge --> Gas centrifuge
+
+5 May 2025
+- Added tech: Milk-cream separator, 1878
+- Added tech: Centrifuge, 1875
+- Added connection: Alcohol --> Domestication of wheat
+- Added connection: Alcohol --> Domestication of barley
+- Added connection: Centrifuge --> Milk-cream separator
+
+4 May 2025
+- Added tech: Heliograph, 1869
+- Added tech: Magnetometer, 1832
+- Added tech: Photography, 1826
+- Added tech: Heliotrope, 1821
+- Added connection: Bitumen --> Photoengraving
+- Added connection: Photoengraving --> Photography
+- Added connection: Heliotrope --> Heliograph
+
+30 April 2025
+- Added tech: Selective serotonin reuptake inhibitor, 1982
+
+29 April 2025
+- Added tech: Convection oven, 1945
+- Added tech: Drink can, 1935
+- Added connection: Vinyl --> Drink can
+- Added connection: Tin can --> Drink can
+- Added connection: Alcohol --> Drink can
+
+28 April 2025
+- Added tech: Taximeter, 1891
+- Added tech: Laudanum, 1527
+- Added tech: Domestication of opium poppy, 5500 BCE
+- Added connection: Automobile --> Taximeter
+
+26 April 2025
+- Added tech: Tricycle and quadricycle, 1876
+- Added tech: Self-propelled wheelchair, 1655
+- Added tech: Wheelchair, 525
+- Added connection: Penny-farthing --> Tricycle and quadricycle
+- Added connection: Tricycle and quadricycle --> Automobile
+- Added connection: Self-propelled wheelchair --> Tricycle and quadricycle
+
+23 April 2025
+- Added tech: Aspartame, 1965
+
+20 April 2025
+- Added tech: Flashlight, 1899
+- Added tech: Ferris wheel, 1893
+- Added tech: Electric chair, 1890
+- Added tech: Flash powder, 1887
+- Added tech: Pleasure wheel, 1620
+- Added tech: Nitric acid, 1300
+- Added connection: Electric generator --> Electric chair
+- Added connection: Alternating current --> Electric chair
+- Added connection: Magnesium --> Flash powder
+- Added connection: Dry cell --> Flashlight
+- Added connection: Light bulb --> Flashlight
+- Added connection: Guncotton --> Collodion
+- Added connection: Cellulose --> Guncotton
+- Added connection: Nitric acid --> Guncotton
+- Added connection: Sulfuric acid --> Guncotton
+- Added connection: Pleasure wheel --> Ferris wheel
+- Added connection: Sulfur match --> Friction match
+
+19 April 2025
+- Added tech: Dental braces, 1728
+- Added tech: Crochet, 1720
+- Added tech: Calico, 1100
+- Added tech: Embroidery, 400 BCE
+- Added tech: Muslin, 400 BCE
+- Added tech: Dentures, 700 BCE
+- Added tech: Nålebinding, 6500 BCE
+- Added tech: Dental filling, 11000 BCE
+- Added connection: Bitumen --> Dental filling
+- Added connection: Gold --> Dentures
+- Added connection: Gold --> Dental braces
+- Added connection: Nålebinding --> Knitting
+- Added connection: Embroidery --> Crochet
+- Added connection: Linen --> Nålebinding
+- Added connection: Public bath --> Hypocaust
+- Added connection: Binocular microscope --> Phase-contrast microscope
+- Added connection: Woodblock printing --> Chintz
+- Added connection: Calico --> Chintz
+- Added connection: Cotton (Old World) --> Calico
+- Added connection: Cotton (Old World) --> Muslin
+
+17 April 2025
+- Added tech: Knitting, 1000
+- Added connection: Knitting --> Stocking frame
+
+14 April 2025
+- Added tech: Vanilla hand-pollination, 1841
+- Added connection: Protein sequencing --> Central dogma of molecular biology
+
+13 April 2025
+- Added tech: Salmon farming, 1970
+- Added tech: Seaweed farming, 1425
+- Added tech: Hypocaust, 80 BCE
+- Added tech: Oyster farming, 95 BCE
+- Added connection: Bone tool --> Harpoon
+- Added connection: Mining --> Salt mining
+- Added connection: Hand axe --> Hafting
+- Added connection: Rotary printing press --> Flexography
+
+12 April 2025
+- Added tech: Construction mortar, 6500 BCE
+- Added connection: Mudbricks --> Construction mortar
+- Added connection: Lime mortar and plaster --> Concrete
+
+11 April 2025
+- Added tech: Cantilever bridge, 1867
+- Added tech: True arch bridge, 300 BCE
+- Added tech: Corbel arch bridge, 1300 BCE
+- Added tech: Bow drill, 2500 BCE
+- Added tech: True arch, 2650 BCE
+- Added tech: Corbel arch, 3000 BCE
+- Added tech: Stonemasonry, 9500 BCE
+- Added connection: Corbel arch --> Corbel arch bridge
+- Added connection: Corbel arch --> True arch
+- Added connection: True arch --> Arch dam
+- Added connection: Stonemasonry --> Stairs
+- Added connection: Stonemasonry --> Corbel arch
+- Added connection: True arch --> True arch bridge
+- Added connection: True arch bridge --> Segmental arched bridge
+- Added connection: Corbel arch bridge --> True arch bridge
+
+10 April 2025
+- Added tech: Photorefractive keratectomy, 1987
+- Added tech: Travois, 20000 BCE
+- Added connection: Excimer laser --> Photorefractive keratectomy
+
+9 April 2025
+- Added tech: Hang, 2000
+- Added tech: Steelpan, 1940
+- Added tech: Drum (container), 1905
+- Added tech: Talking drum, 700
+- Added connection: Drum --> Talking drum
+- Added connection: Talking drum --> Steelpan
+- Added connection: Steelpan --> Hang
+- Added connection: Drum (container) --> Steelpan
+- Added connection: Iodine --> Halogen lamp
+- Added connection: Tungsten filament --> Halogen lamp
+
+8 April 2025
+- Added tech: Vacuum fluorescent display, 1959
+- Added connection: Supersonic flight --> Supersonic airliner
+- Added connection: LED display --> Cell phone
+- Added connection: Triode --> Vacuum fluorescent display
+
+7 April 2025
+- Added tech: Automatic milking system, 1992
+- Added tech: Typewriter with QWERTY keyboard, 1873
+- Added connection: Typewriter --> Typewriter with QWERTY keyboard
+
+6 April 2025
+- Added tech: Flexography, 1890
+- Added tech: Soxhlets extractor, 1879
+- Added tech: Rotary printing press, 1832
+- Added connection: Rotary printing press --> Offset printing
+- Added connection: Lithography --> Offset printing
+- Added connection: Powered printing press --> Rotary printing press
+- Added connection: Canning --> Pasteurization
+- Added connection: Spring scissors --> Pivoted scissors
+
+5 April 2025
+- Added tech: Offset printing, 1875
+
+1 April 2025
+- Added tech: Fluked anchor, 40
+- Added connection: Bloomery and wrought iron --> Fluked anchor
+- Added connection: Galley --> Fluked anchor
+
+31 March 2025
+- Added tech: Silicone, 1931
+
+30 March 2025
+- Added tech: Computer-generated imagery, 1958
+- Added tech: Rotoscoping, 1915
+- Added tech: Hand-drawn animated film, 1908
+- Added tech: Balance spring, 1675
+- Added tech: Pocket watch, 1505
+- Added connection: Water clock --> Fully mechanical clock
+- Added connection: Balance wheel --> Balance spring
+- Added connection: Mainspring --> Balance spring
+- Added connection: Mainspring --> Pocket watch
+- Added connection: Pocket watch --> Wristwatch
+- Added connection: Balance spring --> Bimetallic strip
+- Added connection: Hand-drawn animated film --> Rotoscoping
+- Added connection: Lumière cinematograph --> Hand-drawn animated film
+
+26 March 2025
+- Added tech: Ventilator, 1955
+- Added tech: Iron lung, 1928
+- Added connection: Iron lung --> Ventilator
+
+23 March 2025
+- Added tech: Multi-touch smartphone, 2007
+- Added tech: Multi-touch, 1999
+- Added tech: Drawloom, 200 BCE
+- Added connection: Woodblock printing --> Movable type (China)
+- Added connection: Hard disk drive --> Floppy disc
+- Added connection: Capacitive touchscreen --> Multi-touch
+- Added connection: Multi-touch --> Multi-touch smartphone
+- Added connection: Smartphone --> Multi-touch smartphone
+- Added connection: Camera phone --> Multi-touch smartphone
+- Added connection: Steam locomotive --> Steam injector
+- Added connection: Drawloom --> Loom with punched tape
+
+18 March 2025
+- Added tech: Lyocell, 1982
+- Added connection: Rayon --> Lyocell
+
+16 March 2025
+- Added tech: Digital currency, 1983
+- Added connection: Digital currency --> Blockchain
+
+15 March 2025
+- Added tech: Carousel slide projector, 1961
+- Added tech: Slide projector, 1937
+- Added tech: Sunscreen, 1891
+- Added tech: Théâtre optique, 1888
+- Added tech: Zoopraxiscope, 1880
+- Added tech: Praxinoscope, 1877
+- Added tech: Dissolving views, 1804
+- Added tech: Magic lantern, 1659
+- Added connection: Praxinoscope --> Théâtre optique
+- Added connection: Théâtre optique --> Kinetoscope
+- Added connection: Penny-farthing --> Théâtre optique
+- Added connection: Magic lantern --> Praxinoscope
+- Added connection: Magic lantern --> Slide projector
+- Added connection: Camera obscura --> Magic lantern
+- Added connection: Magic lantern --> Dissolving views
+- Added connection: Slide projector --> Carousel slide projector
+- Added connection: Chronophotography --> Zoopraxiscope
+- Added connection: Zoopraxiscope --> Kinetoscope
+- Added connection: Phenakistiscope --> Zoopraxiscope
+- Added connection: Kinetoscope <--> Movie camera
+- Added connection: Phonograph --> Kinetoscope
+
+14 March 2025
+- Added tech: Optacon, 1971
+
+13 March 2025
+- Added tech: Beet sugar factory, 1801
+- Added tech: Sugar beet, 1747
+- Added tech: Phoenician joint, 1320 BCE
+- Added tech: Grafting, 2000 BCE
+- Added tech: Domestication of sugarcane, 4000 BCE
+- Added tech: Mortise and tenon, 5000 BCE
+- Added connection: Domestication of sugarcane --> Crystallized sugar
+- Added connection: Crystallized sugar --> Sugar beet
+- Added connection: Sugar beet --> Beet sugar factory
+- Added connection: Mortise and tenon --> Phoenician joint
+- Added connection: Sewn boat building --> Phoenician joint
+
+11 March 2025
+- Added tech: Froth flotation, 1900
+- Added tech: Paper recycling, 1031
+- Added connection: Paper --> Paper recycling
+- Added connection: Copper --> Froth flotation
+
+10 March 2025
+- Added tech: Insulated-gate bipolar transistor, 1982
+- Added tech: Controlled-access highway, 1924
+- Added tech: Wave–particle duality of matter, 1924
+- Added connection: Automobile --> Controlled-access highway
+- Added connection: Wave–particle duality of matter --> Schrödinger equation
+- Added connection: Electron --> Wave–particle duality of matter
+- Added connection: Wave–particle duality of matter --> Electron microscope
+- Added connection: Electron --> Field-effect transistor (concept)
+- Added connection: Thyristor --> Insulated-gate bipolar transistor
+
+9 March 2025
+- Added tech: LED display, 1968
+- Added connection: LED display --> Handheld electronic game
+- Added connection: LED display --> Scientific pocket calculator
+- Added connection: Visible-light LED --> LED display
+- Added connection: Nixie tube --> LED display
+
+8 March 2025
+- Added tech: Brake lining, 1888
+- Added connection: Phenakistiscope --> Chronophotographic gun
+- Added connection: Automobile --> Brake lining
+
+7 March 2025
+- Added tech: Method of indivisibles, 1635
+- Added tech: Gregorian calendar, 1582
+- Added tech: Solar calendar with leap years, 46 BCE
+- Added tech: Method of exhaustion, 420 BCE
+- Added tech: Mesoamerican calendars, 1100 BCE
+- Added tech: Solar calendar, 2510 BCE
+- Added tech: Lunar and lunisolar calendars, 8000 BCE
+- Added connection: Writing (Mesoamerica) --> Maya numerals and zero
+- Added connection: Positional numeral system --> Positional decimal numerals and true zero
+- Added connection: Solar calendar with leap years --> Gregorian calendar
+- Added connection: Lunar and lunisolar calendars --> Solar calendar with leap years
+- Added connection: Solar calendar --> Solar calendar with leap years
+- Added connection: Lunar and lunisolar calendars --> Solar calendar
+- Added connection: Mesoamerican calendars --> Maya numerals and zero
+- Added connection: Kepler's laws of planetary motion --> Method of indivisibles
+- Added connection: Method of exhaustion --> Method of indivisibles
+- Added connection: Method of indivisibles --> Calculus
+
+5 March 2025
+- Added tech: Electromagnetic catapult, 2015
+- Added tech: Aircraft steam catapult, 1951
+- Added connection: Writing (Mesopotamia) --> Positional numeral system
+- Added connection: Linear motor --> Electromagnetic catapult
+- Added connection: Aircraft steam catapult --> Electromagnetic catapult
+- Added connection: Aircraft carrier --> Aircraft steam catapult
+
+4 March 2025
+- Added tech: Western concert flute, 1847
+- Added tech: Accordion, 1822
+- Added tech: Harmonica, 1821
+- Added tech: Jew's harp, 2000 BCE
+- Added connection: Jew's harp --> Sheng
+
+1 March 2025
+- Added tech: Claus process, 1883
+- Added tech: Mitrailleuse, 1863
+- Added tech: Sextant, 1759
+- Added tech: Volley gun, 1339
+- Added tech: Jacob's staff, 1300
+- Added tech: New quadrant, 1300
+- Added tech: Sine quadrant, 820
+- Added tech: Quadrant, 150
+- Added connection: Mariner's astrolabe --> Backstaff
+- Added connection: Astrolabe --> Quadrant
+- Added connection: Quadrant --> Sine quadrant
+- Added connection: Octant --> Sextant
+- Added connection: Jacob's staff --> Backstaff
+- Added connection: New quadrant --> Backstaff
+- Added connection: Backstaff --> Octant
+- Added connection: Sine quadrant --> New quadrant
+- Added connection: New quadrant --> Octant
+- Added connection: Speculum metal mirror --> Octant
+- Added connection: Photographic camera --> Janssen photographic revolver
+- Added connection: Janssen photographic revolver --> Chronophotography
+- Added connection: Volley gun --> Mitrailleuse
+- Added connection: Cannon --> Volley gun
+
+24 February 2025
+- Added tech: International system of units, 1960
+- Added tech: Metric system, 1799
+- Added tech: Metre, 1793
+- Added tech: Positional decimal numerals and true zero, 628
+- Added tech: Positional numeral system, 2000 BCE
+- Added tech: System of measurement, 3300 BCE
+- Added tech: Stamp seal, 6000 BCE
+- Added tech: Bulla, 8000 BCE
+- Added tech: Clay tokens, 9000 BCE
+- Added connection: Stamp seal --> Cylinder seal
+- Added connection: Bulla --> Writing (Mesopotamia)
+- Added connection: Metre --> Metric system
+- Added connection: Metric system --> International system of units
+- Added connection: Celsius scale --> Metric system
+- Added connection: Domestication of goats --> Clay tokens
+- Added connection: Domestication of sheep --> Clay tokens
+- Added connection: Domestication of wheat --> Clay tokens
+- Added connection: Domestication of pigs --> Clay tokens
+- Added connection: Clay tokens --> Bulla
+- Added connection: Pottery --> Clay tokens
+
+23 February 2025
+- Added tech: Solar furnace, 1949
+- Added tech: TNT, 1861
+- Added tech: Wood gas and thermolamp, 1801
+- Added tech: Solar cooker, 1767
+- Added tech: Planetary theory, 1630 BCE
+- Added connection: Charcoal --> Coke and coke smelting of iron (China)
+- Added connection: Wood gas and thermolamp --> Public gas lighting
+- Added connection: Fractional distillation --> Wood gas and thermolamp
+- Added connection: Watt steam engine --> Solar thermal power station 
+- Added connection: Solar cooker --> Solar thermal power station 
+- Added connection: Elevator --> Safety elevator
+- Added connection: Hydrogen --> De Rivaz engine
+- Added connection: Coal gas and gas lighting --> Internal combustion engine
+- Added connection: Sphericity of the Earth --> Earth's circumference
+- Added connection: Sphericity of the Earth --> Ptolemaic geocentrism
+- Added connection: Planetary theory --> Ptolemaic geocentrism
+- Added connection: Pulley --> Crane
+- Added connection: Rope and twine --> Pulley
+- Added connection: Crane --> Treadwheel crane
+- Added connection: Noria and water wheel --> Treadwheel crane
+
+22 February 2025
+- Added tech: Internet forum, 1994
+- Added tech: Usenet, 1979
+- Added connection: Home computer --> Bulletin board system
+- Added connection: Modem --> Bulletin board system
+- Added connection: Bulletin board system --> Internet forum
+- Added connection: Usenet --> Internet forum
+- Added connection: Internet protocol suite --> Usenet
+
+21 February 2025
+- Added connection: Siphon --> Force pump
+
+20 February 2025
+- Added tech: Escalator, 1891
+- Added tech: Rapid transit, 1863
+- Added tech: Horse-drawn tram, 1807
+- Added tech: Siphon, 1500 BCE
+- Added connection: Rail transport --> Rapid transit
+- Added connection: Wagonway --> Horse-drawn tram
+- Added connection: Wagonway --> Steam locomotive
+- Added connection: Horse-drawn tram --> Cable car tram
+- Added connection: High-pressure steam engine --> Cable car tram
+- Added connection: Siphon --> Barometer
+
+19 February 2025
+- Added tech: Bunsen burner, 1855
+- Added tech: Cable car tram, 1818
+- Added tech: Pine tar, 540 BCE
+- Added connection: Coal gas and gas lighting --> Bunsen burner
+- Added connection: Hydrogen balloon --> Coal gas and gas lighting
+- Added connection: Coal gas and gas lighting --> Fischer–Tropsch process
+- Added connection: Rope and twine --> Elevator
+
+18 February 2025
+- Added tech: Pulley, 1900 BCE
+- Added connection: Irrigation --> Aqueduct
+- Added connection: Watermill --> Water-powered blast furnace
+- Added connection: Cast iron --> Blast furnace
+- Added connection: Charcoal --> Blast furnace
+
+17 February 2025
+- Added tech: Amphetamine, 1887
+- Added tech: Cocaine, 1855
+- Added tech: Public gas lighting, 1807
+- Added tech: Coal gas and gas lighting, 1785
+- Added tech: Pike, 350 BCE
+- Added tech: Egyptian mummification, 3600 BCE
+- Added tech: Domestication of barley, 9000 BCE
+- Added tech: Domestication of goats, 10000 BCE
+- Added connection: Clothing --> Linen
+- Added connection: Linen --> Domestication of flax
+- Added connection: Domestication of flax --> Irrigation
+- Added connection: Domestication of barley --> Irrigation
+- Added connection: Domestication of goats --> Irrigation
+- Added connection: Kerosene --> Oil refinery
+- Added connection: Chariot --> Horse collar
+- Added connection: Scale armor --> Chain mail
+- Added connection: Chain mail --> Coat of plates
+- Added connection: Tin bronze --> Muscle cuirass
+- Added connection: Bloomery and wrought iron --> Chain mail
+- Added connection: Coal gas and gas lighting --> Public gas lighting
+- Added connection: Oxyhydrogen blowpipe --> Bude-Light
+
+16 February 2025
+- Added tech: Oil refinery, 1837
+- Added tech: Full plate armor, 1420
+- Added tech: Coat of plates, 1188
+- Added tech: Castle, 950
+- Added tech: Chain mail, 300 BCE
+- Added tech: Petroleum as fuel, 400 BCE
+- Added tech: Muscle cuirass, 500 BCE
+- Added tech: Lamellar armor, 750 BCE
+- Added tech: Scale armor, 1420 BCE
+- Added tech: Domestication of flax, 7000 BCE
+- Added tech: Linen, 34000 BCE
+- Added connection: Candle --> Argand lamp
+- Added connection: Coat of plates --> Full plate armor
+- Added connection: Pendulum clock --> Time clock
+- Added connection: Bitumen --> Petroleum as fuel
+- Added connection: Petroleum as fuel --> Kerosene
+- Added connection: Chariot --> Scythed chariot
+- Added connection: Domestication of wheat --> Irrigation
+- Added connection: Domestication of cattle --> Irrigation
+- Added connection: Domestication of sheep --> Irrigation
+
+15 February 2025
+- Added tech: Kerosene lamp, 1853
+- Added tech: Drilled oil well, 1846
+- Added tech: Bude-Light, 1839
+- Added tech: Argand lamp, 1780
+- Added tech: Horse-drawn seed drill, 1701
+- Added tech: Coke and coke smelting of iron (China), 1078
+- Added tech: Kerosene, 920
+- Added tech: Alembic, 200
+- Added tech: Moldboard plow, 100
+- Added tech: Earth oven, 29000 BCE
+- Added connection: Seed drill --> Multi-tube seed drill
+- Added connection: Ard plow --> Moldboard plow
+- Added connection: Multi-tube seed drill --> Horse-drawn seed drill
+- Added connection: Cast iron --> Moldboard plow
+- Added connection: Moldboard plow --> Carruca
+- Added connection: Bloomery and wrought iron --> Rust-resistant iron
+- Added connection: Copper smelting --> Arsenical bronze
+- Added connection: Copper smelting --> Tin bronze
+- Added connection: Control of fire --> Charcoal
+- Added connection: Control of fire --> Earth oven
+- Added connection: Kiln --> Copper smelting
+- Added connection: Argand lamp --> Bude-Light
+- Added connection: Charcoal --> Lead
+- Added connection: Charcoal --> Bloomery and wrought iron
+- Added connection: Argand lamp --> Kerosene lamp
+- Added connection: Kerosene --> Kerosene lamp
+- Added connection: Distillation --> Alembic
+- Added connection: Alembic --> Fractional distillation
+- Added connection: Fractional distillation --> Kerosene
+
+14 February 2025
+- Added tech: Steel plow, 1833
+- Added tech: Carruca, 643
+- Added tech: Three-field crop rotation, 500 BCE
+- Added tech: Hoe, 9000 BCE
+- Added tech: Digging stick, 170000 BCE
+- Added connection: Spinning mule --> Bimetallic thermostat
+- Added connection: Domestication of wheat --> Three-field crop rotation
+- Added connection: Domestication of soybeans --> Three-field crop rotation
+- Added connection: Stem cell --> Induced pluripotent stem cell
+- Added connection: Domestication of cattle --> Ard plow
+- Added connection: Digging stick --> Hoe
+- Added connection: Hoe --> Ard plow
+
+12 February 2025
+- Added tech: Seismograph, 1880
+- Added tech: Street sweeper, 1846
+- Added tech: Macuahuitl, 1150 BCE
+- Added tech: Winepress, 4100 BCE
+- Added tech: Salt mining, 5000 BCE
+- Added tech: Stairs, 8500 BCE
+- Added connection: Rail transport --> Universal Standard Time
+- Added connection: Stairs --> Spiral stairs
+- Added connection: Paper --> Printing press
+- Added connection: Winepress --> Screw press
+- Added connection: Olive oil --> Screw press
+- Added connection: Solar cell --> Space telescope
+- Added connection: Obsidian tool --> Macuahuitl
+
+11 February 2025
+- Added tech: Reasoning model, 2024
+- Added tech: Cultured meat, 2020
+- Added tech: Stem cell, 1963
+- Added tech: Chinampa, 1100
+- Added tech: Indigo dye, 4000 BCE
+- Added connection: Large language model --> Reasoning model
+- Added connection: Domestication of maize --> Chinampa
+- Added connection: Alcohol thermometer --> Rømer scale
+
+10 February 2025
+- Added tech: Word processor software, 1976
+- Added tech: Lithium, 1817
+- Added tech: Iodine, 1811
+- Added tech: Titanium, 1791
+- Added tech: Yttrium, 1789
+- Added tech: Amate, 75
+- Added tech: Bitumen, 69000 BCE
+- Added connection: Active-pixel sensor --> Capsule endoscopy
+- Added connection: Microcomputer --> Word processor software
+- Added connection: Yttrium --> High-temperature superconductor
+- Added connection: Paper --> Flying cash
+- Added connection: Paper --> Toilet paper
+- Added connection: Paper --> Woodblock printing
+- Added connection: Bitumen --> Public bath
+- Added connection: Hydrogen --> Hydrogen balloon
+- Added connection: Hydrogen --> Oxyhydrogen blowpipe
+- Added connection: Electrolysis <--> Oxyhydrogen blowpipe
+- Added connection: Lithium --> Lithium iodide battery
+- Added connection: Titanium --> Lithium battery pacemaker
+- Added connection: Saltpeter --> Iodine
+- Added connection: Sulfuric acid --> Iodine
+- Added connection: Silicon --> p–n junction
+- Added connection: Silicon --> Crystal radio
+
+9 February 2025
+- Added tech: Thin-film solar cell, 1986
+- Added tech: Lunar lander, 1966
+- Added tech: Space blanket, 1964
+- Added tech: Spandex, 1958
+- Added tech: Polyimide, 1956
+- Added tech: Solar thermal power station , 1913
+- Added tech: Steel-framed building, 1889
+- Added tech: Power plug, 1885
+- Added tech: Gilchrist–Thomas process, 1877
+- Added tech: Ferrocement, 1848
+- Added tech: Modern Portland cement, 1845
+- Added tech: Chinese treasure ship, 1405
+- Added connection: Skyscraper --> Steel-framed building
+- Added connection: Bessemer steel --> Gilchrist–Thomas process
+- Added connection: Coal power plant --> Power plug
+- Added connection: Portland cement --> Ferrocement
+- Added connection: Portland cement --> Modern Portland cement
+- Added connection: Ferrocement --> Reinforced concrete
+- Added connection: World Wide Web --> PageRank
+- Added connection: Tanja sail --> Junk rig
+- Added connection: Junk rig --> Chinese treasure ship
+- Added connection: Thin-film solar cell --> Dye-sensitized solar cell
+- Added connection: Solar cell --> Thin-film solar cell
+- Added connection: Stored-program computer and CPU --> Computer-assisted instruction system
+- Added connection: Stored-program computer and CPU --> Time-sharing
+- Added connection: Phage display --> Directed evolution
+- Added connection: Natural selection --> Directed evolution
+- Added connection: Polyimide --> Solar sail
+- Added connection: Polyester --> Spandex
+- Added connection: Computer-assisted instruction system --> Plasma display
+
+8 February 2025
+- Added tech: Skyscraper, 1885
+- Added tech: I-beam, 1849
+- Added tech: Cast stone, 1828
+- Added tech: Iron-framed building, 1797
+- Added tech: Coade stone, 1770
+- Added tech: Elevator, 236 BCE
+- Added tech: Screw, 750 BCE
+- Added connection: Safety elevator --> Skyscraper
+- Added connection: Puddling --> I-beam
+- Added connection: Cast iron --> Iron-framed building
+- Added connection: Iron-framed building --> Skyscraper
+- Added connection: Bessemer steel --> Skyscraper
+- Added connection: Siemens–Martin process --> Basic oxygen steelmaking
+- Added connection: Siemens–Martin process --> Electric arc steel furnace
+
+7 February 2025
+- Added tech: Liquid compass, 1813
+- Added tech: Magnetism of the Earth, 1600
+- Added tech: Dry compass, 1300
+- Added tech: Junk rig, 1200
+- Added tech: Compass, 1040
+- Added tech: Sternpost-mounted rudder, 100
+- Added tech: Latitude and longitude, 100
+- Added tech: Divinatory compass, 70
+- Added tech: Globe, 150 BCE
+- Added tech: Celestial globe, 200 BCE
+- Added tech: Earth's circumference, 240 BCE
+- Added tech: Sphericity of the Earth, 500 BCE
+- Added tech: Chain pump, 700 BCE
+- Added tech: Steering oar, 3000 BCE
+- Added connection: Chain pump --> Endless chain drive
+- Added connection: Compass --> Dry compass
+- Added connection: Divinatory compass --> Compass
+- Added connection: Dry compass --> Liquid compass
+- Added connection: Dry compass --> Gyrocompass
+- Added connection: Globe --> Mercator projection
+- Added connection: World map --> Globe
+- Added connection: Writing (Mesopotamia) --> World map
+- Added connection: Magnetism of the Earth --> Vacuum pump
+- Added connection: Compass --> Magnetism of the Earth
+- Added connection: Sphericity of the Earth --> Globe
+- Added connection: Star chart --> Celestial globe
+- Added connection: Safety bicycle --> Airplane
+- Added connection: Internal combustion engine --> Airplane
+- Added connection: Rowing oars --> Steering oar
+- Added connection: Steering oar --> Sternpost-mounted rudder
+- Added connection: Calculus --> Chain rule
+- Added connection: Magnetism of the Earth --> Electrostatic generator
+- Added connection: Latitude and longitude --> Mercator projection
+- Added connection: Sphericity of the Earth --> Latitude and longitude
+- Added connection: World map --> Latitude and longitude
+- Added connection: Dry dock --> Floating dry dock
+
+6 February 2025
+- Added tech: LED lamp, 2007
+- Added tech: Induced pluripotent stem cell, 2006
+- Added tech: Blue laser, 1996
+- Added tech: Sulfur lamp, 1994
+- Added tech: Directed evolution, 1991
+- Added tech: Dye-sensitized solar cell, 1988
+- Added tech: Phage display, 1985
+- Added tech: Atomic layer deposition, 1974
+- Added tech: Yellow LED, 1972
+- Added tech: Optical amplifier, 1964
+- Added tech: Visible-light LED, 1962
+- Added tech: Light-emitting diode, 1927
+- Added tech: Electroluminescence, 1907
+- Added tech: Gallium, 1875
+- Added tech: Portolan chart, 1275
+- Added connection: Blue LED --> White LED
+- Added connection: Infrared LED --> Visible-light LED
+- Added connection: Blue laser --> Blu-ray
+- Added connection: Gallium --> Gallium arsenide
+- Added connection: Gallium arsenide --> Infrared LED
+- Added connection: White LED --> LED lamp
+- Added connection: Blue LED --> Blue laser
+- Added connection: Fluorescent lamp --> Compact fluorescent lamp
+- Added connection: Compact fluorescent lamp --> LED lamp
+- Added connection: Crystal detector --> Electroluminescence
+- Added connection: Electroluminescence --> Light-emitting diode
+- Added connection: p–n junction --> Infrared LED
+- Added connection: Visible-light LED --> Blue LED
+- Added connection: Acheson process --> Light-emitting diode
+- Added connection: Visible-light LED --> Yellow LED
+- Added connection: Light-emitting diode --> Infrared LED
+- Added connection: Portolan chart --> Mercator projection
+
+5 February 2025
+- Added tech: White LED, 1996
+- Added tech: Blue LED, 1993
+- Added tech: Compact fluorescent lamp, 1976
+- Added tech: Halogen lamp, 1959
+- Added tech: Gallium arsenide, 1926
+- Added tech: Electrum, 2500 BCE
+- Added connection: Electric generator --> Steam turbine
+- Added connection: Steam turbine --> de Laval nozzle
+- Added connection: Radio waves and spark-gap transmitter --> Parabolic antenna
+- Added connection: Touchstone --> Coins
+- Added connection: Electrum --> Coins
+- Added connection: Gold --> Electrum
+- Added connection: Silver --> Electrum
+- Added connection: Gold --> Gold cyanidation
+- Added connection: Coins --> Flying cash
+
+3 February 2025
+- Added tech: Bulletin board system, 1978
+- Added tech: Computer-assisted instruction system, 1960
+- Added tech: Heat pump, 1857
+- Added tech: Paraffin wax, 1830
+- Added tech: Candle, 200 BCE
+- Added tech: Amphora, 4800 BCE
+- Added tech: Olive oil, 6000 BCE
+- Added tech: Oil lamp, 15000 BCE
+- Added connection: Wireless computer network --> Wi-Fi
+- Added connection: Francis turbine --> Hydroelectric power plant
+- Added connection: Paraffin wax --> Neutron
+- Added connection: Oil lamp --> Candle
+- Added connection: Control of fire --> Oil lamp
+- Added connection: Pottery --> Amphora
+- Added connection: Mining --> Coal mining
+
+2 February 2025
+- Added tech: Social network service, 1996
+- Added tech: Air conditioner, 1902
+- Added tech: Coal power plant, 1882
+- Added tech: Yablochkov candle, 1876
+- Added tech: High-speed steam engine, 1862
+- Added tech: Coal mining, 3490 BCE
+- Added connection: Digital cellular network --> RF CMOS
+- Added connection: RF CMOS --> 3G cellular network
+- Added connection: Light bulb --> Coal power plant
+- Added connection: Arc lamp --> Hydroelectric power plant
+- Added connection: Arc lamp --> Yablochkov candle
+- Added connection: Electric generator --> Yablochkov candle
+- Added connection: High-speed steam engine --> Coal power plant
+- Added connection: High-pressure steam engine --> High-speed steam engine
+- Added connection: High-pressure steam engine --> Steam shovel
+- Added connection: High-pressure steam engine --> Steam hammer
+- Added connection: Electric generator --> Coal power plant
+- Added connection: Coal mining --> Steam-powered water pump
+
+1 February 2025
+- Added tech: RF CMOS, 1993
+- Added tech: High-electron-mobility transistor, 1979
+- Added tech: Wireless computer network, 1971
+- Added connection: Internet protocol suite --> Wi-Fi
+- Added connection: Computer network --> Wireless computer network
+- Added connection: Aluminium --> Hall–Héroult process
+- Added connection: Stamp seal --> Banknote seal
+- Added connection: CMOS --> RF CMOS
+- Added connection: RF CMOS --> Wi-Fi
+- Added connection: RF CMOS --> Bluetooth
+- Added connection: MOSFET --> High-electron-mobility transistor
+- Added connection: High-electron-mobility transistor --> RF CMOS
+
+31 January 2025
+- Added tech: Text-to-image model, 2015
+- Added tech: Attention mechanism, 2014
+- Added tech: Seq2seq, 2014
+- Added tech: Catalytic converter, 1952
+- Added tech: Scintillation counter, 1944
+- Added tech: Photomultiplier tube, 1934
+- Added tech: Catalytic cracking, 1929
+- Added tech: Secondary emission, 1899
+- Added tech: Hydroelectric power plant, 1881
+- Added tech: Hydroelectricity, 1878
+- Added tech: Hydraulic power network, 1876
+- Added tech: Fire hydrant, 1801
+- Added tech: Fire engine, 1650
+- Added connection: Piezoelectricity --> Electronic cigarette
+- Added connection: Recurrent neural network --> Text-to-image model
+- Added connection: Seq2seq --> Attention mechanism
+- Added connection: Long short-term memory --> Seq2seq
+- Added connection: Attention mechanism --> Transformer (machine learning)
+- Added connection: Recurrent neural network --> Seq2seq
+- Added connection: Attention mechanism --> Text-to-image model
+- Added connection: Shukhov cracking process --> Catalytic cracking
+- Added connection: Automobile --> Catalytic cracking
+- Added connection: Catalytic cracking --> Catalytic converter
+- Added connection: Cloud chamber --> Bubble chamber
+- Added connection: Photomultiplier tube --> Scintillation counter
+- Added connection: High-vacuum tube --> Photomultiplier tube
+- Added connection: Secondary emission --> Photomultiplier tube
+- Added connection: Secondary emission --> Williams tube memory
+- Added connection: Hydraulic accumulator --> Hydraulic power network
+- Added connection: Electric generator --> Hydroelectricity
+- Added connection: Hydroelectricity --> Hydroelectric power plant
+- Added connection: Hydraulic power network --> Hydroelectricity
+- Added connection: Uranium-235 --> Scintillation counter
+
+29 January 2025
+- Added tech: Synchrotron with superconducting magnets, 1983
+- Added tech: Neutrino, 1956
+- Added tech: Bubble chamber, 1952
+- Added tech: Strong focusing, 1949
+- Added tech: Corridor, 1597
+- Added connection: Superconducting magnet --> Synchrotron with superconducting magnets
+- Added connection: Synchrotron --> Synchrotron with superconducting magnets
+- Added connection: Electromagnet --> Strong focusing
+- Added connection: Synchrotron --> Strong focusing
+- Added connection: Strong focusing --> Synchrotron with superconducting magnets
+- Added connection: Gunpowder --> Naval mine
+- Added connection: Wax tablet --> Codex
+- Added connection: Codex --> Printing press
+
+28 January 2025
+- Added tech: Wi-Fi, 1997
+- Added tech: Time clock, 1888
+- Added tech: Daniell cell, 1836
+- Added tech: Niobium, 1801
+- Added tech: Hygrometer, 1783
+- Added connection: Electromagnet --> Electric clock
+- Added connection: Pendulum clock --> Electric clock
+- Added connection: Electric clock --> Quartz clock
+- Added connection: Voltaic pile --> Daniell cell
+- Added connection: Daniell cell --> Electrotyping
+- Added connection: Sulfuric acid --> Daniell cell
+- Added connection: Daniell cell --> Electric clock
+- Added connection: Daniell cell --> Telegraph network
+- Added connection: Niobium --> Superconducting magnet
+- Added connection: Daniell cell --> Leclanché cell
+
+26 January 2025
+- Added tech: High-temperature superconductor, 1987
+- Added tech: Superconductors, 1911
+- Added tech: Joule–Thomson effect, 1852
+- Added tech: Arithmetic mean, 1668
+- Added tech: Long division, 1491
+- Added connection: Long division --> Arithmetic mean
+- Added connection: Writing (Mesopotamia) --> Wax tablet
+- Added connection: Mercury --> Superconductors
+- Added connection: Joule–Thomson effect --> Hampson–Linde air liquefaction
+- Added connection: Superconductors --> High-temperature superconductor
+- Added connection: Superconductors --> Superconducting magnet
+
+25 January 2025
+- Added tech: Quadcopter drone, 1999
+- Added tech: Helicopter drone, 1962
+- Added connection: Radio control --> Drone
+- Added connection: Radio control --> Flying bomb
+- Added connection: Fighter aircraft --> Drone
+- Added connection: Gyroscope --> Flying bomb
+- Added connection: Drone --> Helicopter drone
+- Added connection: Helicopter --> Helicopter drone
+- Added connection: Helicopter drone --> Quadcopter drone
+- Added connection: Coffee --> Espresso machine
+- Added connection: Greenhouse --> Glasshouse
+
+24 January 2025
+- Added tech: SMS, 1992
+- Added tech: TV remote control, 1955
+- Added tech: Flying bomb, 1917
+- Added tech: Floating-point arithmetic, 1914
+- Added tech: Chess automaton, 1912
+- Added tech: Seaplane, 1910
+- Added tech: Radio control, 1903
+- Added connection: Analytical engine --> Floating-point arithmetic
+- Added connection: Floating-point arithmetic --> Electromechanical programmable computer
+- Added connection: Wireless telegraphy --> Radio control
+- Added connection: Dirigible --> Radio control
+- Added connection: Television set --> TV remote control
+- Added connection: Digital cellular network --> SMS
+- Added connection: SMS --> Microblogging
+- Added connection: Flying bomb --> Cruise missile
+- Added connection: Seaplane --> Flying bomb
+- Added connection: Airplane --> Seaplane
+- Added connection: Drone <--> Flying bomb
+
+23 January 2025
+- Added tech: Synthetic insulin, 1983
+- Added tech: Mellotron, 1963
+- Added tech: Fiberglass, 1936
+- Added tech: Cable car, 1644
+- Added connection: Recombinant DNA --> Synthetic insulin
+- Added connection: Insulin --> Synthetic insulin
+- Added connection: Tape recorder --> Mellotron
+
+22 January 2025
+- Added connection: Vacuum pump --> Sprengel pump
+- Added connection: Sprengel pump --> Crookes radiometer
+- Added connection: Blown glass --> Crookes radiometer
+
+21 January 2025
+- Added tech: Genetically modified plant, 1982
+- Added tech: Genetically modified animal, 1974
+- Added tech: Green fluorescent protein, 1962
+- Added tech: Diamond anvil cell, 1957
+- Added tech: Synthetic diamond, 1953
+- Added connection: Packet switching --> Bluetooth
+- Added connection: Green fluorescent protein --> Green fluorescent protein imaging
+- Added connection: Genetically modified plant --> Genetically modified food
+- Added connection: Tobacco --> Genetically modified plant
+- Added connection: Genetically modified organism --> Genetically modified animal
+- Added connection: Genetically modified organism --> Genetically modified plant
+
+20 January 2025
+- Added connection: Electric motor --> Electric car
+
+19 January 2025
+- Added tech: Electric-powered submarine, 1888
+- Added tech: Induction motor, 1888
+- Added tech: Electrotherapy, 1855
+- Added tech: Electric motor, 1832
+- Added tech: Alternating current, 1832
+- Added connection: Submarine --> Mechanized submarine
+- Added connection: Submarine --> Air-independent submarine
+- Added connection: Nuclear reactor --> Nuclear submarine
+- Added connection: Self-propelled torpedo --> Electric-powered submarine
+- Added connection: Submarine --> Electric-powered submarine
+- Added connection: Electric motor --> Electric generator
+- Added connection: Alternating current --> Electrotherapy
+- Added connection: Alternating current --> Induction motor
+- Added connection: Dynamo --> Alternating current
+- Added connection: Alternating current --> Closed-core transformer
+- Added connection: Mechanized submarine --> Electric-powered submarine
+- Added connection: Electric motor --> Electric-powered submarine
+- Added connection: Electric-powered submarine --> Ballistic missile submarine
+- Added connection: Electric-powered submarine --> Nuclear submarine
+
+18 January 2025
+- Added tech: Nuclear submarine, 1955
+
+17 January 2025
+- Added tech: Aerogel, 1931
+
+16 January 2025
+- Added tech: Mechanized submarine, 1863
+- Added tech: Chocolate, 600 BCE
+- Added connection: Domestication of cacao trees --> Chocolate
+- Added connection: Chocolate --> Cocoa powder
+- Added connection: Bloomery and wrought iron --> Cast iron
+- Added connection: Spar torpedo --> Mechanized submarine
+- Added connection: High-pressure steam engine --> Air-independent submarine
+
+15 January 2025
+- Added tech: Spherical deep-sea submersible, 1930
+- Added connection: Spherical deep-sea submersible --> Bathyscaphe
+- Added connection: Telephone --> Spherical deep-sea submersible
+- Added connection: Dirigible --> Zeppelin
+- Added connection: Ballistic missile --> Ballistic missile submarine
+
+14 January 2025
+- Added tech: Electric toothbrush, 1937
+- Added tech: Water-driven astronomical clock, 1092
+- Added tech: Toothbrush, 750
+- Added tech: Teeth-cleaning twig, 3500 BCE
+- Added connection: Water clock --> Water-driven astronomical clock
+- Added connection: Endless chain drive --> Water-driven astronomical clock
+- Added connection: Armillary sphere (China) --> Water-driven astronomical clock
+- Added connection: Water-driven astronomical clock --> Fully mechanical clock
+- Added connection: Analog computer --> Fully mechanical clock
+- Added connection: Verge escapement and foliot --> Balance wheel
+- Added connection: Fully mechanical clock --> Mainspring
+- Added connection: Blown glass --> Light bulb
+- Added connection: Arc lamp --> Light bulb
+- Added connection: Naval mine --> Military submersible
+- Added connection: True flintlock --> Military submersible
+- Added connection: Teeth-cleaning twig --> Toothbrush
+- Added connection: Domestication of pigs --> Toothbrush
+- Added connection: Toothbrush --> Electric toothbrush
+
+13 January 2025
+- Added tech: Ballistic missile submarine, 1956
+- Added tech: Bathyscaphe, 1948
+- Added tech: Air-independent submarine, 1864
+- Added tech: Military submersible, 1775
+- Added tech: Diving bell, 350 BCE
+- Added tech: Sword, 3300 BCE
+- Added tech: Fish hook, 22380 BCE
+- Added connection: Arsenical bronze --> Sword
+- Added connection: Diving bell --> Spherical deep-sea submersible
+
+12 January 2025
+- Added tech: High-speed maglev, 2003
+- Added tech: Maglev, 1984
+- Added tech: Restriction enzymes, 1970
+- Added tech: DNA ligase, 1967
+- Added tech: Container ship, 1964
+- Added tech: Linear motor, 1946
+- Added connection: Maglev --> High-speed maglev
+- Added connection: High-speed rail --> High-speed maglev
+- Added connection: DNA ligase --> Recombinant DNA
+- Added connection: Restriction enzymes --> Recombinant DNA
+- Added connection: Coins --> Vending machine
+- Added connection: Intermodal container --> Container ship
+- Added connection: Linear motor --> Maglev
+
+11 January 2025
+- Added tech: In-ovo sexing, 2018
+- Added tech: Cryptocurrency, 2009
+- Added tech: Media streaming, 1995
+- Added tech: Superconducting magnet, 1961
+- Added tech: Functional programming language, 1958
+- Added tech: Turing machine, 1936
+- Added tech: Lambda calculus, 1936
+- Added tech: Bulldozer, 1923
+- Added tech: Cockcroft–Walton generator, 1919
+- Added tech: Half-track, 1911
+- Added tech: Aerosledge, 1903
+- Added tech: Verneuil flame fusion process, 1902
+- Added tech: Continuous track vehicle, 1901
+- Added tech: Tractor, 1889
+- Added tech: Traction engine, 1859
+- Added tech: Portable engine, 1839
+- Added tech: Oxyhydrogen blowpipe, 1801
+- Added tech: Puddling, 1783
+- Added tech: Finery forge, 200 BCE
+- Added tech: Threshing board, 5000 BCE
+- Added connection: Photoengraving --> Photolithography
+- Added connection: Oxygen --> Oxyhydrogen blowpipe
+- Added connection: Oxyhydrogen blowpipe --> Limelight
+- Added connection: Limelight --> Signal lamp
+- Added connection: Automobile --> Half-track
+- Added connection: Vulcanized rubber --> Half-track
+- Added connection: Portable engine --> Traction engine
+- Added connection: High-pressure steam engine --> Portable engine
+- Added connection: Traction engine --> Continuous track vehicle
+- Added connection: Continuous track vehicle --> Bulldozer
+- Added connection: Traction engine --> Tractor
+- Added connection: Tractor --> Three-point hitch
+- Added connection: Continuous track snow vehicle --> Snowmobile
+- Added connection: Half-track --> Snowmobile
+- Added connection: Automobile --> Snowmobile
+- Added connection: Four-stroke engine --> Tractor
+- Added connection: Gunpowder --> Fireworks
+- Added connection: Paper money --> Banknote seal
+- Added connection: Obsidian tool --> Threshing board
+- Added connection: Threshing machine --> Combine harvester
+- Added connection: Domestication of cattle --> Threshing board
+- Added connection: Domestication of wheat --> Threshing board
+- Added connection: Lambda calculus --> Functional programming language
+- Added connection: Stored-program computer and CPU --> Functional programming language
+- Added connection: High-level programming language --> Functional programming language
+- Added connection: Lambda calculus <--> Turing machine
+- Added connection: Blockchain --> Cryptocurrency
+- Added connection: Software as a service --> Cloud computing
+- Added connection: Van de Graaff generator --> Cyclotron
+- Added connection: Cockcroft–Walton generator --> Cyclotron
+- Added connection: Synchrotron with superconducting magnets --> Higgs boson
+- Added connection: Standard Model of particle physics
+ --> Higgs boson
+- Added connection: Puddling --> Corrugated iron
+- Added connection: Finery forge --> Puddling
+- Added connection: Cast iron --> Finery forge
+
+10 January 2025
+- Added tech: LTE and 4G cellular network, 2009
+- Added tech: Brainbow, 2007
+- Added tech: Cloud computing, 2006
+- Added tech: 3G cellular network, 2001
+- Added tech: Software as a service, 1999
+- Added tech: PageRank, 1996
+- Added tech: Green fluorescent protein imaging, 1992
+- Added tech: Search engine, 1990
+- Added tech: Electrical tape, 1946
+- Added tech: Duct tape, 1943
+- Added tech: Cellophane adhesive tape, 1930
+- Added tech: Masking tape, 1925
+- Added tech: Acheson process, 1896
+- Added connection: Mobile radio telephone --> Cell phone
+- Added connection: Cellular network <--> Cell phone
+- Added connection: Power MOSFET --> Digital cellular network
+- Added connection: Cellular network --> Smartphone
+- Added connection: Liquid-crystal display --> Smartphone
+- Added connection: Cell phone --> Smartphone
+- Added connection: Search engine --> PageRank
+- Added connection: Internet protocol suite --> Search engine
+- Added connection: Masking tape --> Cellophane adhesive tape
+- Added connection: Automobile --> Masking tape
+- Added connection: Cellophane --> Cellophane adhesive tape
+- Added connection: Cellophane adhesive tape --> Graphene
+- Added connection: Green fluorescent protein imaging --> Brainbow
+- Added connection: Vinyl --> Electrical tape
+- Added connection: Gutta-percha (modern use) --> Electrical tape
+- Added connection: Cellophane adhesive tape --> Electrical tape
+- Added connection: Polyethylene --> Duct tape
+- Added connection: 3G cellular network --> LTE and 4G cellular network
+- Added connection: LTE and 4G cellular network --> 5G cellular network
+- Added connection: Glass --> Dichroic glass
+
+9 January 2025
+- Added tech: Digital cellular network, 1991
+- Added tech: Spreadsheet, 1979
+- Added tech: Cellular network, 1979
+- Added tech: CMOS, 1963
+- Added tech: Electret microphone, 1962
+- Added tech: Mobile radio telephone, 1946
+- Added connection: Home computer --> Spreadsheet
+- Added connection: Gunpowder --> Gunpowder piston engine
+- Added connection: Carbon microphone --> Radio broadcasting
+- Added connection: Telephone <--> Carbon microphone
+- Added connection: Carbon microphone --> Condenser microphone
+- Added connection: Condenser microphone --> Electret microphone
+- Added connection: Condenser microphone --> Ribbon microphone
+- Added connection: Radar --> Proximity fuze
+- Added connection: High-vacuum tube --> Proximity fuze
+- Added connection: CMOS --> Active-pixel sensor
+- Added connection: Active-pixel sensor --> Camera phone
+- Added connection: Charge-coupled device --> Camera phone
+- Added connection: MOSFET --> CMOS
+- Added connection: Cellular network --> Digital cellular network
+- Added connection: Mobile radio telephone --> Cellular network
+
+8 January 2025
+- Added tech: Quadruplex telegraph, 1874
+- Added connection: Telegraph network --> Quadruplex telegraph
+- Added connection: Quadruplex telegraph --> Telephone
+
+6 January 2025
+- Added tech: LASIK, 1989
+- Added tech: Deep ultraviolet lithography, 1986
+- Added tech: Excimer laser, 1973
+- Added tech: Cochlear implant, 1972
+- Added tech: Microkeratome, 1962
+- Added tech: Photolithography, 1957
+- Added tech: Proximity fuze, 1942
+- Added tech: Whiteprint, 1890
+- Added tech: Signal lamp, 1867
+- Added tech: Limelight, 1826
+- Added tech: Anchor escapement, 1680
+- Added tech: Maritime flag signalling, 1673
+- Added tech: Hydraulic telegraph, 400 BCE
+- Added tech: Domestication of the donkey, 4000 BCE
+- Added connection: Microkeratome --> LASIK
+- Added connection: Excimer laser --> LASIK
+- Added connection: Xenon --> Excimer laser
+- Added connection: Deep ultraviolet lithography --> Extreme ultraviolet lithography
+- Added connection: Mercury-vapor lamp --> Photolithography
+- Added connection: Photolithography --> Deep ultraviolet lithography
+- Added connection: Bipolar junction transistor --> Photolithography
+- Added connection: Proximity fuze --> Photolithography
+- Added connection: Blueprint --> Whiteprint
+- Added connection: Maritime flag signalling --> Semaphore telegraph
+- Added connection: Ship of the line --> Maritime flag signalling
+- Added connection: Pendulum clock --> Semaphore telegraph
+- Added connection: Stored-program computer and CPU --> Artificial neural network
+- Added connection: Pendulum clock --> Anchor escapement
+- Added connection: Fully mechanical clock --> Pendulum clock
+- Added connection: Gears --> Verge escapement and foliot
+- Added connection: Gears --> Worm drive roller gin
+- Added connection: Verge escapement and foliot --> Anchor escapement
+- Added connection: Domestication of the horse --> Animal-driven rotary mill
+- Added connection: Domestication of the donkey --> Animal-driven rotary mill
+
+5 January 2025
+- Added tech: Lithium-ion electric car, 2008
+- Added tech: Automatic transmission, 1939
+- Added tech: Hybrid electric car, 1900
+- Added tech: Automatic telephone exchange, 1891
+- Added tech: Telephone exchange, 1877
+- Added connection: Crank --> Automobile
+- Added connection: Crank --> Phonograph
+- Added connection: Automobile --> Automatic transmission
+- Added connection: Electric car --> Hybrid electric car
+- Added connection: Automobile --> Hybrid electric car
+- Added connection: Electric car --> Lithium-ion electric car
+- Added connection: Lithium-ion battery --> Lithium-ion electric car
+- Added connection: Telephone --> Telephone exchange
+- Added connection: Telephone exchange --> Automatic telephone exchange
+- Added connection: Reis telephone --> Telephone
+- Added connection: Boyle's air pump --> Pressure cooker
+
+4 January 2025
+- Added tech: Hair dryer, 1888
+- Added connection: Radio detector --> Thermionic diode
+- Added connection: Rope and twine --> Fishing net
+- Added connection: Positional numeral system --> Placeholder zero
+
+3 January 2025
+- Added tech: Discrete cosine transform, 1974
+- Added tech: Monte Carlo method, 1946
+- Added tech: Vocoder, 1939
+- Added tech: Van de Graaff generator, 1929
+- Added tech: Monosodium glutamate, 1909
+- Added tech: Umami, 1908
+- Added tech: Wimshurst influence machine, 1880
+- Added tech: Kelvin water dropper, 1867
+- Added tech: Glutamic acid, 1866
+- Added tech: Rain gauge, 1441
+- Added tech: Soybean paste and soy sauce, 40
+- Added tech: Domestication of soybeans, 7000 BCE
+- Added tech: Fishing net, 27000 BCE
+- Added connection: Umami --> Monosodium glutamate
+- Added connection: Glutamic acid --> Umami
+- Added connection: Sulfuric acid --> Glutamic acid
+- Added connection: Domestication of soybeans --> Soybean paste and soy sauce
+- Added connection: Monte Carlo method --> Hydrogen bomb
+- Added connection: Electronic general purpose computer <--> Monte Carlo method
+- Added connection: Atomic bomb --> Monte Carlo method
+- Added connection: High-vacuum tube --> Programmable electronic computer
+- Added connection: Digital programmable computer <--> Programmable electronic computer
+- Added connection: Programmable electronic computer <--> Electronic general purpose computer
+- Added connection: Discrete cosine transform --> MP3 audio compression
+- Added connection: Information theory --> Discrete cosine transform
+- Added connection: Vocoder --> Information theory
+- Added connection: Electrostatic generator --> Leyden jar
+- Added connection: Sulfur --> Electrostatic generator
+- Added connection: Kelvin water dropper --> Van de Graaff generator
+- Added connection: Influence machine --> Kelvin water dropper
+- Added connection: Electrostatic generator --> Influence machine
+- Added connection: Influence machine --> Wimshurst influence machine
+- Added connection: Leyden jar --> Wimshurst influence machine
+
+2 January 2025
+- Added tech: Radio telescope, 1932
+- Added tech: Silver mirror, 1835
+- Added tech: Washing machine, 1767
+- Added tech: Tin-mercury amalgam mirror, 1500
+- Added tech: Glass mirror, 200
+- Added tech: Speculum metal mirror, 450 BCE
+- Added tech: Polished metal mirror, 4000 BCE
+- Added tech: Mirror, 6000 BCE
+- Added connection: Obsidian tool --> Mirror
+- Added connection: Mirror --> Polished metal mirror
+- Added connection: Copper smelting --> Polished metal mirror
+- Added connection: Polished metal mirror --> Glass mirror
+- Added connection: Blown glass --> Glass mirror
+- Added connection: Speculum metal mirror --> Reflecting telescope
+- Added connection: Tin bronze --> Speculum metal mirror
+- Added connection: Polished metal mirror --> Speculum metal mirror
+- Added connection: Glass mirror --> Tin-mercury amalgam mirror
+- Added connection: Tin-mercury amalgam mirror --> Silver mirror
+- Added connection: Radio broadcasting --> Radio telescope
+- Added connection: Radio telescope --> Parabolic radio telescope
+- Added connection: Speculum metal mirror --> Cassegrain reflector telescope
+- Added connection: Telescope --> Cassegrain reflector telescope
+- Added connection: Reflecting telescope --> Cassegrain reflector telescope
+- Added connection: Cassegrain reflector telescope --> Space telescope
+- Added connection: Mercury --> Tin-mercury amalgam mirror
+- Added connection: Domestication of the horse --> Chariot
+
+1 January 2025
+- Added tech: Lidar, 1961
+- Added tech: Polyphonic synthesizer, 1939
+- Added tech: Trautonium, 1930
+- Added tech: Ondes Martenot, 1928
+- Added tech: Multivibrator, 1916
+- Added tech: Player piano, 1896
+- Added tech: Campbell–Stokes recorder, 1853
+- Added tech: Achromatic lens and achromatic telescope, 1733
+- Added tech: Cassegrain reflector telescope, 1672
+- Added tech: Cipher disk, 1467
+- Added tech: Anemometer, 1450
+- Added connection: Radar --> Lidar
+- Added connection: Laser --> Lidar
+- Added connection: Artificial satellite --> Lidar
+- Added connection: Punched card --> Programmable synthesizer
+- Added connection: Triode --> Multivibrator
+- Added connection: Multivibrator --> Trautonium
+- Added connection: Violin, viola, and cello --> Ondes Martenot
+- Added connection: Wireless telegraphy --> Ondes Martenot
+- Added connection: High-vacuum tube --> Ondes Martenot
+- Added connection: Piano --> Player piano
+- Added connection: Player piano --> Programmable synthesizer
+- Added connection: Electric organ --> Polyphonic synthesizer
+- Added connection: High-vacuum tube --> Polyphonic synthesizer
+- Added connection: Printing press --> Cipher disk
+- Added connection: Achromatic lens and achromatic telescope --> Photographic camera
+
+31 December 2024
+- Added tech: Robotic vacuum cleaner, 2001
+- Added tech: Human in vitro fertilisation, 1978
+- Added tech: In vitro fertilisation, 1959
+- Added tech: Radon, 1899
+- Added tech: Gas mantle, 1890
+- Added tech: Manual vacuum cleaner, 1860
+- Added tech: Thorium, 1828
+- Added connection: Oscilloscope --> Electron microscope
+- Added connection: Czochralski method --> Monolithic integrated circuit
+- Added connection: Manual vacuum cleaner --> Powered vacuum cleaner
+- Added connection: Powered vacuum cleaner --> Robotic vacuum cleaner
+- Added connection: Dynamo --> Electric generator
+- Added connection: In vitro fertilisation --> Human in vitro fertilisation
+- Added connection: Radium --> Radon
+- Added connection: Thorium --> Radon
+- Added connection: Thorium --> Gas mantle
+
+30 December 2024
+- Added tech: Synthetic organism, 2010
+- Added tech: Electronic paper, 1997
+- Added tech: Tablet computer, 1989
+- Added tech: Telautograph, 1888
+- Added tech: Ticker tape, 1867
+- Added tech: Petzval lens, 1840
+- Added tech: Salt print, 1839
+- Added tech: Photographic camera, 1839
+- Added tech: Camera lucida, 1806
+- Added tech: Meniscus lens, 1804
+- Added connection: Electronic paper --> E-reader
+- Added connection: Lithography --> Photoengraving
+- Added connection: Silver nitrate --> Salt print
+- Added connection: Salt print --> Calotype
+- Added connection: Daguerreotype --> Petzval lens
+- Added connection: Camera obscura --> Salt print
+- Added connection: Camera obscura --> Photographic camera
+- Added connection: Daguerreotype --> Photographic camera
+- Added connection: Eyeglasses --> Meniscus lens
+- Added connection: Meniscus lens --> Photographic camera
+- Added connection: Thin-film transistor --> Electronic paper
+- Added connection: Daguerreotype --> Collodion wet-plate photography
+- Added connection: Calotype --> Collodion wet-plate photography
+- Added connection: Photographic camera --> Petzval lens
+- Added connection: Meniscus lens --> Petzval lens
+- Added connection: Solar cell --> Satellite television
+- Added connection: p–n junction --> Solar cell
+
+29 December 2024
+- Added tech: Pager, 1949
+- Added tech: Walkie-talkie, 1937
+- Added connection: Slide rule --> Scientific pocket calculator
+- Added connection: Electric pen --> Photocopier
+- Added connection: Carbon paper --> Photocopier
+- Added connection: FM radio --> Walkie-talkie
+- Added connection: Walkie-talkie --> Pager
+- Added connection: Superheterodyne radio receiver --> Walkie-talkie
+- Added connection: Telephone --> Pager
+- Added connection: Superheterodyne radio receiver --> Transistor radio
+- Added connection: Cyclostyle --> Photocopier
+
+28 December 2024
+- Added tech: Cyclostyle, 1881
+- Added tech: Electric pen, 1876
+- Added tech: Roberts loom, 1830
+- Added tech: Self-acting spinning mule, 1825
+- Added tech: Percussion cap, 1822
+- Added tech: Geordie lamp, 1815
+- Added tech: Fulminates, 1800
+- Added tech: Spinning mule, 1779
+- Added tech: Automatic loom, 1745
+- Added tech: Punched card, 1728
+- Added tech: Loom with punched tape, 1725
+- Added tech: True flintlock, 1610
+- Added tech: Miquelet lock, 1567
+- Added tech: Snaphance, 1558
+- Added tech: Snaplock, 1547
+- Added tech: Heavy arquebus, 1521
+- Added tech: Wheellock, 1500
+- Added connection: Spinning jenny --> Water frame
+- Added connection: Spinning jenny --> Spinning mule
+- Added connection: Water frame --> Spinning mule
+- Added connection: Power loom --> Roberts loom
+- Added connection: Spinning mule --> Self-acting spinning mule
+- Added connection: Silk --> Loom with punched tape
+- Added connection: Loom with punched tape --> Automatic loom
+- Added connection: Automatic loom --> Jacquard loom
+- Added connection: Flying shuttle --> Jacquard loom
+- Added connection: Loom with punched tape --> Punched card
+- Added connection: Punched card --> Tabulating machine
+- Added connection: Punched card --> Automatic loom
+- Added connection: Punched card --> Analytical engine
+- Added connection: Flying shuttle --> Spinning jenny
+- Added connection: Spinning wheel --> Paul-Wyatt cotton mills
+- Added connection: Arquebus and matchlock --> Heavy arquebus
+- Added connection: Wheellock --> Snaphance
+- Added connection: Snaphance --> True flintlock
+- Added connection: Miquelet lock --> True flintlock
+- Added connection: Snaphance --> Flintlock musket
+- Added connection: Arquebus and matchlock --> Wheellock
+- Added connection: Snaplock --> Snaphance
+- Added connection: Arquebus and matchlock --> Miquelet lock
+- Added connection: Arquebus and matchlock --> Snaplock
+- Added connection: Fulminates --> Percussion cap
+- Added connection: True flintlock --> Percussion cap
+- Added connection: Percussion cap --> Colt revolver
+- Added connection: Snaplock --> True flintlock
+- Added connection: Electromagnet --> Typewriter
+- Added connection: Nuclear magnetic resonance --> Atomic clock
+- Added connection: Induction coil --> Automobile
+- Added connection: Four-stroke engine --> Automobile
+- Added connection: Endless chain drive --> Automobile
+- Added connection: Vulcanized rubber --> Automobile
+- Added connection: Stored-program computer and CPU --> Programmable read-only memory
+- Added connection: Sulfur --> Xerography
+- Added connection: Zinc smelting --> Xerography
+- Added connection: Safety lamp --> Davy lamp
+- Added connection: Safety lamp --> Geordie lamp
+
+27 December 2024
+- Added tech: Radiocarbon dating, 1949
+- Added tech: Jet aircraft, 1939
+- Added tech: Induced radioactivity, 1934
+- Added tech: Positron, 1932
+- Added tech: Tuned radio frequency receiver, 1916
+- Added tech: Radioactivity, 1896
+- Added tech: Kraft paper process, 1879
+- Added tech: Sulfite wood pulp process, 1874
+- Added tech: Steam velocipede, 1867
+- Added tech: Pedal bicycle, 1863
+- Added tech: Water frame, 1769
+- Added tech: Flintlock musket, 1558
+- Added tech: Fragmentation bomb, 1360
+- Added tech: Spinning wheel, 1030
+- Added tech: Grenade, 1000
+- Added tech: Armillary sphere (China), 52 BCE
+- Added tech: Cochineal dye, 200 BCE
+- Added tech: Armillary sphere (Greece), 255 BCE
+- Added tech: Yakhchāl, 400 BCE
+- Added tech: Aqueduct, 690 BCE
+- Added tech: Egyptian blue, 3250 BCE
+- Added connection: Mechanical wood pulping --> Sulfite wood pulp process
+- Added connection: Mechanical wood pulping --> Kraft paper process
+- Added connection: Sulfuric acid --> Superphosphate
+- Added connection: Concept of chemical element --> Periodic table
+- Added connection: Dandy horse --> Pedal bicycle
+- Added connection: Pedal bicycle --> Penny-farthing
+- Added connection: Pedal bicycle --> Safety bicycle
+- Added connection: Four-stroke engine --> Motorcycle
+- Added connection: Internal combustion engine --> Motorcycle
+- Added connection: Pedal bicycle --> Steam velocipede
+- Added connection: Watt steam engine --> High-pressure steam engine
+- Added connection: High-pressure steam engine --> Steam velocipede
+- Added connection: Turbojet --> Jet aircraft
+- Added connection: Jet aircraft --> Jet airliner
+- Added connection: Hampson–Linde air liquefaction --> Domestic refrigerator
+- Added connection: Pottery --> Kiln
+- Added connection: Control of fire --> Ceramic
+- Added connection: Cochineal dye --> Prussian blue
+- Added connection: Pigments --> Egyptian blue
+- Added connection: Uranium --> Radioactivity
+- Added connection: Dry photographic plate --> Radioactivity
+- Added connection: X-ray --> Radioactivity
+- Added connection: Crookes tube --> Radioactivity
+- Added connection: Radioactivity --> Polonium
+- Added connection: Radioactivity --> Radium
+- Added connection: Induced radioactivity --> Positron emission tomography
+- Added connection: Radioactivity --> Induced radioactivity
+- Added connection: Induced radioactivity --> Radiocarbon dating
+- Added connection: Isotopes --> Induced radioactivity
+- Added connection: Polonium --> Neutron
+- Added connection: Beryllium --> Neutron
+- Added connection: Isotopes --> Neutron
+- Added connection: Radioactivity --> Neutron
+- Added connection: Cloud chamber --> Positron
+- Added connection: Positron --> Positron emission tomography
+- Added connection: Triode --> Tuned radio frequency receiver
+- Added connection: Isotopes --> Uranium-235
+- Added connection: Ceramic --> Pottery
+- Added connection: Cotton (New World) <--> Cotton (Old World)
+- Added connection: Gunpowder --> Fierce-fire oil cabinet
+- Added connection: Gunpowder --> Fire lance
+- Added connection: Armillary sphere (Greece) --> Analog computer
+- Added connection: Armillary sphere (Greece) <--> Armillary sphere (China)
+- Added connection: Armillary sphere (China) --> Endless chain drive
+- Added connection: Gunpowder --> Grenade
+- Added connection: Grenade --> Fragmentation bomb
+- Added connection: Cast iron --> Grenade
+- Added connection: Fragmentation bomb --> Mills bomb
+- Added connection: Arquebus and matchlock --> Flintlock musket
+- Added connection: Arquebus and matchlock --> Revolver
+- Added connection: Flying shuttle --> Power loom
+- Added connection: Cotton (Old World) --> Worm drive roller gin
+- Added connection: Worm drive roller gin --> Cotton gin
+- Added connection: Paul-Wyatt cotton mills --> Spinning jenny
+- Added connection: Spinning wheel --> Spinning jenny
+- Added connection: Cotton (Old World) --> Spinning wheel
+- Added connection: Paul-Wyatt cotton mills --> Water frame
+
+26 December 2024
+- Added tech: Wiki, 1995
+- Added tech: Xerography, 1938
+- Added tech: Moka pot, 1933
+- Added tech: Line printer, 1920
+- Added tech: Coffee filter, 1908
+- Added tech: Photostat, 1906
+- Added tech: Chromatography, 1903
+- Added tech: Motorcycle, 1885
+- Added tech: Typewriter, 1865
+- Added tech: Coffee percolator, 1819
+- Added tech: Carbon paper, 1801
+- Added tech: Bidet, 1710
+- Added connection: Line printer --> Laser printer
+- Added connection: Tabulating machine --> Line printer
+- Added connection: Xerography --> Laser printer
+- Added connection: Xerography --> Photocopier
+- Added connection: Coffee --> Coffee percolator
+- Added connection: Coffee percolator --> Coffee filter
+- Added connection: Aluminium --> Moka pot
+- Added connection: Synthetic plastic --> Moka pot
+- Added connection: Coffee --> Moka pot
+- Added connection: Photostat --> Xerography
+- Added connection: Hypermedia --> Wiki
+
+25 December 2024
+- Added tech: Field-programmable gate array, 1985
+- Added tech: Laser printer, 1971
+- Added tech: Inkjet printer, 1966
+- Added tech: Photocopier, 1960
+- Added tech: Programmable read-only memory, 1956
+- Added tech: Transformer read-only storage, 1945
+- Added tech: Superheterodyne radio receiver, 1917
+- Added tech: Crystal radio, 1906
+- Added tech: Phase array antenna, 1905
+- Added tech: Electrolytic detector, 1903
+- Added tech: Magnetic detector, 1902
+- Added tech: Heterodyne, 1901
+- Added tech: Amplitude modulation, 1900
+- Added tech: Crystal detector, 1894
+- Added tech: Semiconductors, 1874
+- Added connection: Programmable read-only memory --> Field-programmable gate array
+- Added connection: Programmable read-only memory <--> Intercontinental ballistic missile
+- Added connection: Flash memory --> Solid-state drive
+- Added connection: Programmable read-only memory --> EPROM
+- Added connection: Closed-core transformer --> Transformer read-only storage
+- Added connection: Phase array antenna --> Radar
+- Added connection: Crystal detector --> Crystal radio
+- Added connection: Semiconductors --> Crystal detector
+- Added connection: Radio detector --> Magnetic detector
+- Added connection: Radio detector --> Amplitude modulation
+- Added connection: Amplitude modulation --> Electrolytic detector
+- Added connection: Wireless telegraphy --> Magnetic detector
+- Added connection: Wireless telegraphy --> Amplitude modulation
+- Added connection: Triode --> Superheterodyne radio receiver
+- Added connection: Morse code --> Heterodyne
+- Added connection: Heterodyne --> Superheterodyne radio receiver
+
+24 December 2024
+- Added tech: PET-CT, 1998
+- Added tech: Genetically modified food, 1994
+- Added tech: Genetically modified organism, 1973
+- Added tech: Recombinant DNA, 1972
+- Added tech: Radial tire, 1946
+- Added tech: Synthetic rubber, 1909
+- Added tech: Gyrocompass, 1908
+- Added tech: Pulsejet, 1906
+- Added tech: Pneumatic tire, 1887
+- Added tech: Modern fountain pen, 1884
+- Added tech: Gyroscope, 1817
+- Added tech: Capillary action, 1805
+- Added tech: Steamboat transport, 1790
+- Added tech: Metallic nib, 79
+- Added tech: World map, 700 BCE
+- Added connection: CT scan --> PET-CT
+- Added connection: Positron emission tomography --> PET-CT
+- Added connection: Cyclotron --> Positron emission tomography
+- Added connection: Charcoal --> Ink
+- Added connection: Pigments --> Ink
+- Added connection: Ink --> Fountain pen
+- Added connection: Wheel <--> Fast potter's wheel
+- Added connection: Capillary action --> Modern fountain pen
+- Added connection: Fountain pen --> Modern fountain pen
+- Added connection: Ebonite --> Modern fountain pen
+- Added connection: Metallic nib --> Modern fountain pen
+- Added connection: Reed pen --> Metallic nib
+- Added connection: Rubber --> Vulcanized rubber
+- Added connection: Sulfur --> Vulcanized rubber
+- Added connection: Vulcanized rubber --> Pneumatic tire
+- Added connection: Pneumatic tire --> Synthetic rubber
+- Added connection: Wire wheel --> Pneumatic tire
+- Added connection: Safety bicycle --> Pneumatic tire
+- Added connection: Pneumatic tire --> Radial tire
+- Added connection: Cruise missile <--> Ballistic missile
+- Added connection: Self-propelled torpedo --> Cruise missile
+- Added connection: Pulsejet --> Cruise missile
+- Added connection: Steamboat --> Steamboat transport
+- Added connection: Radar --> Surface-to-air missile
+- Added connection: Gyroscope --> Gyrocompass
+- Added connection: Gimbal --> Gyroscope
+- Added connection: Recombinant DNA --> Genetically modified organism
+
+23 December 2024
+- Added tech: Positron emission tomography, 1975
+- Added tech: Magnetic resonance imaging, 1971
+- Added tech: CT scan, 1971
+- Added tech: Home pregnancy test, 1967
+- Added tech: Radioimmunoassay, 1959
+- Added tech: Surface-to-air missile, 1954
+- Added tech: Cruise missile, 1944
+- Added tech: Nuclear magnetic resonance, 1938
+- Added tech: Frog pregnancy test, 1934
+- Added tech: Rabbit pregnancy test, 1931
+- Added tech: Focal plane tomography, 1930
+- Added tech: Aschheim-Zondek pregnancy test, 1928
+- Added tech: Electroencephalography, 1924
+- Added tech: Destroyer, 1886
+- Added tech: Torpedo boat, 1876
+- Added tech: Self-propelled torpedo, 1866
+- Added tech: Spar torpedo, 1810
+- Added tech: Smallpox vaccine, 1796
+- Added tech: Frigate, 1741
+- Added tech: Quill, 500
+- Added tech: Ink, 3250 BCE
+- Added connection: Galley --> Carrack
+- Added connection: Ship of the line --> Steam-powered battleship
+- Added connection: Galleon --> Ship of the line
+- Added connection: Ship of the line --> Frigate
+- Added connection: Self-propelled torpedo --> Torpedo boat
+- Added connection: Torpedo boat --> Destroyer
+- Added connection: Naval mine --> Spar torpedo
+- Added connection: Spar torpedo --> Self-propelled torpedo
+- Added connection: Sail (Mediterranean) --> Galley
+- Added connection: Papyrus --> Reed pen
+- Added connection: Reed pen --> Quill
+- Added connection: Reed pen --> Fountain pen
+- Added connection: Rabbit pregnancy test --> Frog pregnancy test
+- Added connection: Aschheim-Zondek pregnancy test --> Rabbit pregnancy test
+- Added connection: Variolation --> Smallpox vaccine
+- Added connection: Nuclear magnetic resonance --> Magnetic resonance imaging
+- Added connection: X-ray tube --> Focal plane tomography
+- Added connection: Focal plane tomography --> CT scan
+- Added connection: Integrated circuit computer --> CT scan
+- Added connection: X-ray tube --> CT scan
+
+22 December 2024
+- Added tech: Electric shaver, 1930
+- Added tech: X-Acto knife, 1930
+- Added tech: Double-edge safety razor, 1901
+- Added tech: Petri dish, 1887
+- Added tech: Agar plate, 1881
+- Added tech: Safety razor, 1880
+- Added tech: Refrigerated ship, 1876
+- Added tech: Contact process, 1831
+- Added tech: Razor with protective guard, 1762
+- Added tech: Agar, 1658
+- Added tech: Baroque guitar, 1555
+- Added tech: Viola da gamba, 1475
+- Added tech: Vihuela, 1450
+- Added tech: Lira da braccio, 1400
+- Added tech: Hurdy-gurdy, 1200
+- Added tech: Gittern, 1200
+- Added tech: Sulfuric acid, 1100
+- Added tech: Organistrum, 1000
+- Added tech: Vielle, 950
+- Added tech: Oud, 800
+- Added tech: Xylophone, 800
+- Added tech: Pipa, 200
+- Added tech: Bagpipe, 60
+- Added tech: Hand plane, 50
+- Added tech: Barbat, 100 BCE
+- Added tech: Scalpel, 2100 BCE
+- Added tech: Straight razor, 4000 BCE
+- Added tech: Musical bow, 13000 BCE
+- Added tech: Obsidian tool, 1700000 BCE
+- Added connection: Straight razor --> Razor with protective guard
+- Added connection: Razor with protective guard --> Safety razor
+- Added connection: Safety razor --> Double-edge safety razor
+- Added connection: Double-edge safety razor --> Electric shaver
+- Added connection: Hand plane --> Razor with protective guard
+- Added connection: Copper smelting --> Straight razor
+- Added connection: Gold --> Straight razor
+- Added connection: Agar --> Agar plate
+- Added connection: Agar plate --> Petri dish
+- Added connection: Petri dish --> Penicillin
+- Added connection: Hydrogen bomb --> Supercomputer
+- Added connection: Transistor computer --> Supercomputer
+- Added connection: Organistrum --> Hurdy-gurdy
+- Added connection: Byzantine lyra --> Organistrum
+- Added connection: Vielle --> Lira da braccio
+- Added connection: Lira da braccio --> Violin, viola, and cello
+- Added connection: Vihuela --> Viola da gamba
+- Added connection: Lute --> Barbat
+- Added connection: Barbat --> Oud
+- Added connection: Barbat --> Pipa
+- Added connection: Musical bow --> Lute
+- Added connection: Musical bow --> Lyre
+- Added connection: Bow and arrow --> Musical bow
+- Added connection: Vihuela --> Baroque guitar
+- Added connection: Baroque guitar --> Modern guitar
+- Added connection: Byzantine lyra --> Vielle
+- Added connection: Vielle --> Vihuela
+- Added connection: Byzantine lyra --> Lira da braccio
+- Added connection: Oud --> Gittern
+- Added connection: Gittern --> Baroque guitar
+- Added connection: Obsidian tool --> Scalpel
+- Added connection: Scalpel --> X-Acto knife
+- Added connection: Lead --> Lead chamber process
+- Added connection: Sulfuric acid --> Lead chamber process
+- Added connection: Artificial refrigeration --> Vapor-compression refrigeration system
+- Added connection: Vapor-compression refrigeration system --> Absorption refrigerator
+- Added connection: Vapor-compression refrigeration system --> Refrigerated ship
+- Added connection: Vapor-compression refrigeration system --> Ice-making machine
+- Added connection: Vapor-compression refrigeration system --> Liquefied gas refrigerants
+- Added connection: Compound microscope --> Cell
+
+21 December 2024
+- Added tech: Cassette deck, 1970
+- Added tech: Dolby noise-reduction system, 1965
+- Added tech: Cruise control, 1948
+- Added connection: Helical scan --> Videocassette and videocassette recorder
+- Added connection: Videocassette and videocassette recorder --> DVD
+- Added connection: Tape recorder --> Helical scan
+- Added connection: Cassette tape --> Cassette deck
+- Added connection: Dolby noise-reduction system --> Cassette deck
+- Added connection: Videocassette and videocassette recorder --> Digital video recorder
+- Added connection: Daguerreotype --> Dry photographic plate
+- Added connection: Telegraph network --> Wireless telegraphy
+
+20 December 2024
+- Added tech: Portable audio player, 1979
+- Added tech: Handheld game console, 1979
+- Added tech: Handheld electronic game, 1976
+- Added tech: Arcade video game, 1971
+- Added tech: Videocassette and videocassette recorder, 1971
+- Added tech: Cassette tape, 1963
+- Added tech: Helical scan, 1959
+- Added tech: Corneal contact lens, 1948
+- Added tech: Acrylic glass, 1933
+- Added tech: Magnetic tape, 1928
+- Added tech: Wire recording, 1898
+- Added tech: Telegraph network, 1843
+- Added tech: Glucose (isolation), 1747
+- Added tech: Kithara, 800 BCE
+- Added tech: Lyre, 2700 BCE
+- Added connection: DNA polymerase --> Central dogma of molecular biology
+- Added connection: Lyre --> Kithara
+- Added connection: Paddle wheel boat --> Steamboat
+- Added connection: Odometer (Western) --> Paddle wheel boat
+- Added connection: Odometer (Western) <--> Odometer (China)
+- Added connection: Electric telegraph --> Telegraph network
+- Added connection: Morse code --> Telegraph sounder
+- Added connection: Acrylic glass --> Corneal contact lens
+- Added connection: Contact lens --> Corneal contact lens
+- Added connection: Blown glass --> Contact lens
+- Added connection: Eyeglasses --> Contact lens
+- Added connection: Arcade video game --> Handheld electronic game
+- Added connection: Video game --> Arcade video game
+- Added connection: Integrated circuit computer --> Arcade video game
+- Added connection: Pocket calculator --> Handheld electronic game
+- Added connection: Handheld electronic game --> Handheld game console
+- Added connection: Liquid-crystal display --> Handheld game console
+- Added connection: Microprocessor --> Handheld game console
+- Added connection: Wire recording --> Magnetic tape
+- Added connection: Magnetic tape --> Tape recorder
+- Added connection: Tape recorder --> Cassette tape
+- Added connection: Tape recorder --> Video tape recorder
+- Added connection: Cassette tape --> Videocassette and videocassette recorder
+- Added connection: Video tape recorder --> Videocassette and videocassette recorder
+- Added connection: Cassette tape --> Portable audio player
+
+19 December 2024
+- Added tech: EPROM, 1971
+- Added tech: Floating-gate MOSFET, 1967
+- Added tech: Television set, 1934
+- Added connection: EPROM --> EEPROM
+- Added connection: MOSFET --> Floating-gate MOSFET
+- Added connection: Floating-gate MOSFET --> EPROM
+- Added connection: Video game --> Video game console
+- Added connection: Television set --> Video game console
+- Added connection: Electronic television --> Television set
+- Added connection: Cathode-ray tube --> Television set
+
+16 December 2024
+- Added tech: Ibuprofen, 1961
+- Added tech: Paracetamol, 1878
+- Added connection: Aspirin --> Ibuprofen
+- Added connection: Electric telegraph --> Recording telegraph
+
+15 December 2024
+- Added tech: Teletext, 1974
+- Added tech: Injection molding, 1872
+- Added tech: Hypodermic needle, 1844
+- Added tech: Incense, 2500 BCE
+- Added connection: Incense --> Incense clock
+- Added connection: Celluloid --> Injection molding
+- Added connection: Teletext <--> Videotex
+
+14 December 2024
+- Added tech: Domain Name System, 1983
+- Added tech: Hypermedia, 1979
+- Added tech: Email, 1971
+- Added tech: Color television, 1944
+- Added tech: Terrestrial television, 1929
+- Added connection: Time-sharing --> Email
+- Added connection: Wide-area computer network --> Email
+- Added connection: Wide-area computer network --> Domain Name System
+- Added connection: Domain Name System --> World Wide Web
+- Added connection: Mechanical television --> Terrestrial television
+- Added connection: Electronic television --> Cable television
+- Added connection: Radio broadcasting --> Terrestrial television
+- Added connection: Terrestrial television --> Cable television
+- Added connection: Electronic television --> Color television
+
+12 December 2024
+- Added tech: Long short-term memory, 1997
+- Added tech: Statistical language model, 1980
+- Added tech: Wide-area computer network, 1969
+- Added tech: Time-sharing, 1959
+- Added tech: Computer network, 1958
+- Added tech: Modem, 1958
+- Added tech: Information theory, 1948
+- Added tech: Helicopter, 1936
+- Added tech: Autogyro, 1923
+- Added tech: Shoe, 3500 BCE
+- Added tech: Sandal, 8500 BCE
+- Added tech: Sewing needle, 38000 BCE
+- Added connection: Airplane --> Autogyro
+- Added connection: Autogyro --> Helicopter
+- Added connection: Recurrent neural network --> Long short-term memory
+- Added connection: Backpropagation --> Neural language model
+- Added connection: Recurrent neural network --> Neural language model
+- Added connection: Statistical language model --> Neural language model
+- Added connection: Time-sharing --> Packet switching
+- Added connection: Computer network --> Packet switching
+- Added connection: Packet switching --> Wide-area computer network
+- Added connection: Wide-area computer network --> Internet protocol suite
+- Added connection: Packet switching --> Network with end-to-end principle
+- Added connection: Bone tool --> Sewing needle
+- Added connection: Modem --> Computer network
+- Added connection: Tanned leather --> Shoe
+- Added connection: Bone tool --> Writing (China)
+- Added connection: Stored-program computer and CPU --> Computer network
+- Added connection: Telephone --> Modem
+
+11 December 2024
+- Added tech: Thyristor, 1957
+- Added tech: Transistor, 1947
+- Added tech: Thyratron, 1928
+- Added tech: Field-effect transistor (concept), 1925
+- Added tech: Can opener with serrated wheel, 1925
+- Added tech: Mercury-arc valve, 1902
+- Added tech: Swiss army knife, 1891
+- Added tech: Can opener, 1855
+- Added tech: Tin can, 1810
+- Added connection: Transistor --> Bipolar junction transistor
+- Added connection: High-vacuum tube --> Transistor
+- Added connection: Thyratron --> Thyristor
+- Added connection: Transistor --> Thyristor
+- Added connection: High-vacuum tube --> Thyratron
+- Added connection: Mercury-arc valve --> Thyratron
+- Added connection: Field-effect transistor (concept) --> Transistor
+- Added connection: Field-effect transistor (concept) --> MOSFET
+- Added connection: Transistor --> MOSFET
+- Added connection: Canning --> Tin can
+- Added connection: Tin can --> Can opener
+- Added connection: Can opener --> Swiss army knife
+- Added connection: Can opener --> Can opener with serrated wheel
+
+9 December 2024
+- Added tech: Espresso machine, 1884
+
+8 December 2024
+- Added tech: Scientific pocket calculator, 1972
+- Added tech: Programmable calculator, 1964
+- Added tech: Transistorized electronic calculator, 1963
+- Added tech: Von Neumann architecture, 1945
+- Added tech: Merge sort, 1945
+- Added tech: Programmable electronic computer, 1943
+- Added tech: Electronic digital computer, 1942
+- Added tech: Digital programmable computer, 1941
+- Added tech: Bombe (cryptology), 1940
+- Added tech: Bomba kryptologiczna, 1938
+- Added tech: Ribbon microphone, 1924
+- Added tech: Enigma machine, 1918
+- Added tech: Condenser microphone, 1916
+- Added tech: Carbon microphone, 1877
+- Added tech: Reis telephone, 1861
+- Added tech: Ebonite, 1839
+- Added connection: Nitrocellulose film --> Electromechanical programmable computer
+- Added connection: Electromechanical programmable computer --> Digital programmable computer
+- Added connection: Nitrocellulose film --> Digital programmable computer
+- Added connection: Electromechanical relay --> Digital programmable computer
+- Added connection: High-vacuum tube --> Electronic digital computer
+- Added connection: Reis telephone --> Carbon microphone
+- Added connection: Vulcanized rubber --> Ebonite
+- Added connection: Enigma machine --> Bomba kryptologiczna
+- Added connection: Bomba kryptologiczna --> Bombe (cryptology)
+- Added connection: Von Neumann architecture --> Stored-program computer and CPU
+- Added connection: Electronic general purpose computer --> Von Neumann architecture
+- Added connection: Programmable electronic computer --> Stored-program computer and CPU
+- Added connection: Monolithic integrated circuit --> Pocket calculator
+- Added connection: LED display --> Pocket calculator
+- Added connection: Electronic calculator --> Pocket calculator
+- Added connection: Transistorized electronic calculator --> Pocket calculator
+- Added connection: Electronic calculator --> Transistorized electronic calculator
+- Added connection: Bipolar junction transistor --> Transistorized electronic calculator
+- Added connection: Programmable calculator --> Scientific pocket calculator
+- Added connection: Transistorized electronic calculator --> Programmable calculator
+- Added connection: Synthetic plastic --> Programmable calculator
+- Added connection: Transistor computer --> Integrated circuit computer
+- Added connection: Pocket calculator --> Scientific pocket calculator
+- Added connection: Integrated circuit computer --> Microcomputer
+
+7 December 2024
+- Added tech: Epinephrine autoinjector, 1975
+- Added tech: Electronic calculator, 1961
+- Added tech: Nixie tube, 1955
+- Added tech: Supersonic flight, 1947
+- Added tech: Epinephrine (medication), 1901
+- Added tech: Comptometer, 1887
+- Added tech: Double-slit experiment, 1801
+- Added connection: Supersonic flight --> Scramjet
+- Added connection: Turbojet --> Supersonic flight
+- Added connection: Yagi–Uda antenna --> Radar
+- Added connection: Radio broadcasting --> Yagi–Uda antenna
+- Added connection: Arithmometer --> Comptometer
+- Added connection: Comptometer --> Electronic calculator
+- Added connection: Stored-program computer and CPU --> Electronic calculator
+- Added connection: High-vacuum tube --> Electronic calculator
+- Added connection: Nixie tube --> Electronic calculator
+- Added connection: Miniature neon lamp --> Nixie tube
+- Added connection: Epinephrine (medication) --> Epinephrine autoinjector
+
+6 December 2024
+- Added tech: Mills bomb, 1915
+- Added tech: Cash register, 1879
+- Added tech: Arithmometer, 1851
+- Added tech: Stepped reckoner, 1694
+- Added tech: Leibniz wheel, 1673
+- Added connection: Arithmometer --> Curta calculator
+- Added connection: Mechanical calculator --> Stepped reckoner
+- Added connection: Stepped reckoner --> Arithmometer
+- Added connection: Leibniz wheel --> Stepped reckoner
+- Added connection: Leibniz wheel --> Arithmometer
+- Added connection: Leibniz wheel --> Curta calculator
+- Added connection: Ramjet --> Scramjet
+
+5 December 2024
+- Added tech: Micropipette, 1957
+- Added tech: Curta calculator, 1948
+- Added tech: Helium (discovery), 1868
+- Added tech: Pneumatic tube mail, 1853
+- Added connection: Helium (discovery) --> Helium (isolation)
+
+3 December 2024
+- Added tech: Photonic-crystal fiber, 1998
+- Added tech: MOS DRAM, 1966
+- Added tech: Vinyl record, 1948
+- Added tech: Genaille–Lucas rulers, 1891
+- Added tech: Vinyl, 1872
+- Added tech: Napier's bones, 1617
+- Added tech: Sector, 1567
+- Added connection: Dynamic random-access memory --> MOS DRAM
+- Added connection: MOSFET --> MOS DRAM
+- Added connection: Napier's bones --> Genaille–Lucas rulers
+- Added connection: Microcomputer --> Graphical user interface
+- Added connection: Microcomputer --> Home computer
+- Added connection: Optical fiber --> Photonic-crystal fiber
+- Added connection: Gunpowder --> Land mine
+- Added connection: Vinyl --> Vinyl record
+- Added connection: Phonograph record --> Vinyl record
+- Added connection: Home computer --> Laptop computer
+
+2 December 2024
+- Added tech: Camera phone, 1999
+- Added tech: Active-pixel sensor, 1993
+- Added tech: OLED, 1987
+- Added tech: Digital camera, 1975
+- Added tech: EEPROM, 1974
+- Added tech: Charge-coupled device, 1969
+- Added tech: Dynamic random-access memory, 1965
+- Added tech: MOS SRAM, 1964
+- Added tech: Plasma display, 1964
+- Added tech: Static random-access memory, 1963
+- Added tech: Thin-film transistor, 1962
+- Added tech: Snowmobile, 1937
+- Added connection: MOSFET --> Charge-coupled device
+- Added connection: Microcomputer --> Digital camera
+- Added connection: Electronic television --> Satellite television
+- Added connection: Dynamic random-access memory --> Digital camera
+- Added connection: MOSFET --> MOS SRAM
+- Added connection: Static random-access memory --> MOS SRAM
+- Added connection: Bipolar junction transistor --> Dynamic random-access memory
+- Added connection: Bipolar junction transistor --> Static random-access memory
+- Added connection: MOSFET --> Thin-film transistor
+- Added connection: Thin-film transistor --> Liquid-crystal display
+- Added connection: Digital camera --> Camera phone
+
+1 December 2024
+- Added tech: Gene therapy, 1990
+- Added tech: Polymerase chain reaction, 1983
+- Added tech: DNA polymerase, 1956
+- Added tech: Electric traffic light, 1912
+- Added tech: Traffic light, 1868
+- Added tech: Railway semaphore signal, 1842
+- Added tech: Rail transport, 1825
+- Added connection: Polymerase chain reaction --> DNA profiling
+- Added connection: DNA polymerase --> DNA sequencing
+- Added connection: DNA sequencing --> Polymerase chain reaction
+- Added connection: Structure of DNA --> DNA polymerase
+- Added connection: Railway semaphore signal --> Traffic light
+- Added connection: Traffic light --> Electric traffic light
+- Added connection: Steam locomotive --> Rail transport
+- Added connection: Rail transport --> Railway semaphore signal
+- Added connection: Electric tram --> Electric traffic light
+- Added connection: Automobile --> Electric traffic light
+- Added connection: Rail transport --> Atmospheric railway
+
+30 November 2024
+- Added tech: 5G cellular network, 2019
+- Added tech: Selective laser melting, 1995
+- Added tech: Viagra, 1993
+- Added tech: Fused filament fabrication, 1988
+- Added tech: Selective laser sintering, 1985
+- Added tech: Asbestos (industrial use), 1862
+- Added tech: Steam-powered battleship, 1850
+- Added tech: Microtome, 1770
+- Added connection: Laser --> Selective laser melting
+- Added connection: Carbon-dioxide laser --> Selective laser sintering
+- Added connection: Steam-powered battleship --> Ironclad
+
+29 November 2024
+- Added tech: Robotaxi, 2020
+- Added tech: Microblogging, 2006
+- Added tech: Graphene, 2004
+- Added tech: Capsule endoscopy, 2001
+- Added tech: Flush toilet, 1778
+- Added tech: S-trap, 1775
+- Added tech: Glasshouse, 1545
+- Added tech: Heated greenhouse, 1450
+- Added tech: Greenhouse, 30
+- Added tech: Ondol, 1000 BCE
+- Added tech: Domestication of cucumbers, 1000 BCE
+- Added connection: Writing (Egypt) --> Papyrus
+- Added connection: Ondol --> Heated greenhouse
+- Added connection: Domestication of cucumbers --> Greenhouse
+- Added connection: S-trap --> Flush toilet
+- Added connection: Flush toilet --> Public flush toilet
+
+28 November 2024
+- Added tech: Pressurized aircraft cabin, 1938
+- Added tech: de Laval nozzle, 1888
+- Added tech: Ironclad, 1859
+- Added tech: Rotary rocket, 1844
+- Added tech: Congreve rocket, 1808
+- Added tech: Metal-cased rocket artillery, 1658
+- Added tech: Hwacha, 1409
+- Added tech: Cog, 1150
+- Added tech: Lateen and settee sail, 200
+- Added tech: Spritsail, 200
+- Added tech: Tanja sail, 150
+- Added tech: Trireme, 704 BCE
+- Added tech: Bireme, 800 BCE
+- Added tech: Outrigger boat, 1500 BCE
+- Added tech: Crab claw sail, 2000 BCE
+- Added tech: Catamaran, 2000 BCE
+- Added tech: Lashed-lug boat building, 2000 BCE
+- Added tech: Galley, 2300 BCE
+- Added tech: Sewn boat building, 3050 BCE
+- Added tech: Raft, 63000 BCE
+- Added connection: Mysorean rocket --> Congreve rocket
+- Added connection: Congreve rocket --> Rotary rocket
+- Added connection: Rocket --> Metal-cased rocket artillery
+- Added connection: Metal-cased rocket artillery --> Mysorean rocket
+- Added connection: Fire arrow --> Hwacha
+- Added connection: de Laval nozzle --> Liquid-propellant rocket
+- Added connection: de Laval nozzle --> Supersonic airliner
+- Added connection: Crab claw sail --> Outrigger boat
+- Added connection: Lateen and settee sail --> Caravel
+- Added connection: Pressurized aircraft cabin --> Jet airliner
+- Added connection: Sail (Mediterranean) <--> Crab claw sail
+- Added connection: Catamaran --> Outrigger boat
+- Added connection: Crab claw sail --> Tanja sail
+- Added connection: Raft --> Catamaran
+- Added connection: Cog --> Carrack
+- Added connection: Raft --> Boat
+- Added connection: Sewn boat building <--> Lashed-lug boat building
+- Added connection: Bireme --> Trireme
+- Added connection: Boat --> Rowing oars
+- Added connection: Rowing oars --> Galley
+- Added connection: Galley --> Bireme
+- Added connection: Sewn boat building --> Galley
+- Added connection: Galley --> Lighthouse
+- Added connection: Sail (Mediterranean) --> Spritsail
+- Added connection: Sail (Mediterranean) --> Lateen and settee sail
+- Added connection: Carrack --> Ship of the line
+
+27 November 2024
+- Added tech: Three-strip color film, 1932
+- Added tech: Handheld film camera, 1909
+- Added tech: Two-color additive color film, 1908
+- Added tech: Color motion picture film, 1902
+- Added tech: Chronophotographic gun, 1882
+- Added tech: Janssen photographic revolver, 1874
+- Added tech: Weather forecasting, 1861
+- Added tech: Continuously recording camera, 1845
+- Added tech: Colt revolver, 1836
+- Added tech: Phenakistiscope, 1832
+- Added connection: Revolver --> Colt revolver
+- Added connection: Colt revolver --> Janssen photographic revolver
+- Added connection: Janssen photographic revolver --> Chronophotographic gun
+- Added connection: Chronophotography --> Chronophotographic gun
+- Added connection: Celluloid --> Movie camera
+- Added connection: Movie camera --> Handheld film camera
+- Added connection: Chronophotographic gun --> Movie camera
+- Added connection: Movie camera --> Color motion picture film
+- Added connection: Color motion picture film --> Two-color additive color film
+- Added connection: Two-color additive color film --> Three-strip color film
+- Added connection: Telegraph network --> Weather forecasting
+- Added connection: Continuously recording camera --> Weather forecasting
+
+25 November 2024
+- Added tech: GLP-1 receptor agonist, 2005
+- Added tech: Supersonic airliner, 1968
+- Added tech: Jet airliner, 1949
+- Added tech: Turbofan, 1943
+- Added tech: Sunglasses, 1752
+- Added tech: Ship of the line, 1610
+- Added tech: Fluyt, 1595
+- Added tech: Reading stone, 850
+- Added tech: Carvel boat building, 625
+- Added tech: Clinker boat building, 310
+- Added tech: Snow goggles, 1
+- Added connection: Carvel boat building --> Caravel
+- Added connection: Clinker boat building --> Carvel boat building
+- Added connection: Galleon --> Fluyt
+- Added connection: Turbojet --> Jet airliner
+- Added connection: Jet airliner --> Supersonic airliner
+- Added connection: Carrack --> Galleon
+- Added connection: Magnifying glass --> Reading stone
+- Added connection: Reading stone --> Eyeglasses
+- Added connection: Eyeglasses --> Sunglasses
+
+23 November 2024
+- Added tech: Automated external defibrillator, 1978
+- Added tech: External DC defibrillator, 1960
+- Added tech: Conching, 1879
+- Added tech: Milk chocolate, 1875
+- Added tech: Condensed milk, 1852
+- Added tech: Vacuum pan, 1848
+- Added tech: Chocolate bar, 1847
+- Added tech: Bimetallic thermostat, 1830
+- Added tech: Cocoa powder, 1828
+- Added tech: Dutch process cocoa, 1828
+- Added tech: Bimetallic strip, 1759
+- Added tech: Detent escapement, 1748
+- Added tech: Thermostat, 1620
+- Added tech: Galleon, 1534
+- Added tech: Balance wheel, 1364
+- Added tech: Domestication of cacao trees, 3300 BCE
+- Added tech: Throwing stick, 200000 BCE
+- Added connection: Bimetallic strip --> Marine chronometer
+- Added connection: Detent escapement --> Marine chronometer
+- Added connection: Bimetallic strip --> Bimetallic thermostat
+- Added connection: Thermostat --> Bimetallic thermostat
+- Added connection: Mercury --> Thermostat
+- Added connection: Balance wheel --> Marine chronometer
+- Added connection: AC defibrillator --> External DC defibrillator
+- Added connection: External DC defibrillator --> Implantable cardioverter-defibrillator
+- Added connection: Lithium battery pacemaker --> Implantable cardioverter-defibrillator
+- Added connection: Throwing stick --> Boomerang
+- Added connection: Vacuum pan --> Condensed milk
+- Added connection: Hydraulic press --> Cocoa powder
+- Added connection: Cocoa powder --> Dutch process cocoa
+- Added connection: Dutch process cocoa --> Milk chocolate
+- Added connection: Dutch process cocoa --> Chocolate bar
+- Added connection: Dutch process cocoa --> Conching
+
+22 November 2024
+- Added tech: Implantable cardioverter-defibrillator, 1980
+
+19 November 2024
+- Added tech: Lithium battery pacemaker, 1974
+- Added tech: Lithium iodide battery, 1971
+- Added tech: Implantable pacemaker, 1958
+- Added tech: Pacemaker, 1950
+- Added tech: Mercury battery, 1942
+- Added tech: Epoxy resin, 1940
+- Added tech: Carrack, 1400
+- Added tech: Boomerang, 50000 BCE
+- Added connection: Pacemaker --> Implantable pacemaker
+- Added connection: Bipolar junction transistor --> Implantable pacemaker
+- Added connection: Nickel–cadmium battery --> Implantable pacemaker
+- Added connection: Epoxy resin --> Implantable pacemaker
+- Added connection: Implantable pacemaker --> Lithium battery pacemaker
+- Added connection: Dry cell --> Mercury battery
+- Added connection: Lithium iodide battery --> Lithium battery pacemaker
+- Added connection: Lithium iodide battery --> Lithium-ion battery
+
+18 November 2024
+- Added tech: Beta blocker, 1964
+- Added tech: Oral polio vaccine, 1961
+- Added tech: Polio vaccine, 1953
+- Added tech: Caravel, 1255
+- Added connection: Polio vaccine --> Oral polio vaccine
+
+17 November 2024
+- Added tech: Deep learning, 2012
+- Added tech: Aircraft carrier, 1918
+- Added connection: Fighter aircraft --> Aircraft carrier
+- Added connection: Backpropagation --> Convolutional neural network
+- Added connection: Rectified linear unit --> Deep learning
+- Added connection: Convolutional neural network --> Deep learning
+- Added connection: Artificial neural network --> Neocognitron
+
+15 November 2024
+- Added tech: Credit card, 1958
+- Added tech: Payment card, 1950
+- Added tech: Drone, 1917
+- Added tech: Telegraph sounder, 1850
+- Added connection: Papyrus --> Parchment
+- Added connection: Papyrus --> Codex
+- Added connection: Payment card --> Credit card
+- Added connection: Electromagnet --> Telegraph sounder
+- Added connection: Telegraph network --> Telegraph sounder
+- Added connection: Electric telegraph --> Morse code
+
+14 November 2024
+- Added tech: Counterweight trebuchet, 1187
+- Added tech: Fire arrow, 904
+- Added connection: Traction trebuchet --> Counterweight trebuchet
+- Added connection: Arsenical bronze --> Tin bronze
+- Added connection: Tin --> Tin bronze
+- Added connection: Boat --> Sail (Mediterranean)
+- Added connection: Gunpowder --> Fire arrow
+- Added connection: Fire arrow --> Rocket
+
+13 November 2024
+- Added tech: Air gun, 1580
+- Added tech: Soap, 1
+- Added tech: Codex, 50 BCE
+- Added tech: Parchment, 195 BCE
+- Added tech: Force pump, 270 BCE
+- Added tech: Wax tablet, 1400 BCE
+- Added tech: Proto-soap, 2800 BCE
+- Added tech: Scroll, 2900 BCE
+- Added connection: Proto-soap --> Soap
+- Added connection: Air gun --> Vacuum pump
+- Added connection: Papyrus --> Scroll
+- Added connection: Scroll --> Codex
 
 9 November 2024
 - v0.0: Start of app development
+
+4 October 2023
+- Added tech: Class-D amplifier, 1978
+- Added tech: Power MOSFET, 1969
+- Added tech: Sound film, 1923
+- Added tech: Amplifier, 1912
+- Added tech: Radio broadcasting, 1912
+- Added tech: Helium (isolation), 1895
+- Added tech: Fluorine (isolation), 1886
+- Added tech: Periodic table, 1869
+- Added tech: Aluminium, 1824
+- Added tech: Silicon, 1824
+- Added tech: Concept of chemical element, 1789
+- Added tech: Molybdenum, 1781
+- Added tech: Chlorine, 1774
+- Added tech: Manganese, 1774
+- Added tech: Nitrogen, 1772
+- Added tech: Hydrogen, 1766
+- Added tech: Nickel, 1751
+- Added tech: Cobalt, 1735
+- Added tech: Phosphorus, 1669
+- Added tech: Patio process, 1554
+- Added tech: Bismuth, 1546
+- Added tech: Arsenic, 800
+- Added tech: Antimony, 800
+- Added tech: Platinum, 200
+- Added tech: Brass, 1000 BCE
+- Added tech: Mercury, 1500 BCE
+- Added tech: Sulfur, 2000 BCE
+- Added tech: Iron, 3200 BCE
+- Added tech: Silver, 4000 BCE
+- Added tech: Gold, 4500 BCE
+- Added tech: Copper, 9000 BCE
+- Added tech: Charcoal, 30000 BCE
+- Added connection: Triode --> Amplifier
+- Added connection: Wireless telegraphy --> Radio broadcasting
+- Added connection: Amplifier --> Radio broadcasting
+- Added connection: Amplifier --> Electric guitar
+- Added connection: Amplifier --> Sound film
+- Added connection: Amplifier --> Mechanical television
+- Added connection: MOSFET --> Power MOSFET
+- Added connection: Power MOSFET --> Class-D amplifier
+- Added connection: Amplifier --> Class-D amplifier
+- Added connection: Radio broadcasting --> FM radio
+- Added connection: Copper --> Copper smelting
+- Added connection: Iron --> Bloomery and wrought iron
+- Added connection: Brass --> Zinc smelting
+- Added connection: Oxygen --> Concept of chemical element
+- Added connection: Nitrogen --> Concept of chemical element
+- Added connection: Hydrogen --> Concept of chemical element
+- Added connection: Sulfur --> Concept of chemical element
+- Added connection: Phosphorus --> Concept of chemical element
+- Added connection: Charcoal --> Concept of chemical element
+- Added connection: Antimony --> Concept of chemical element
+- Added connection: Arsenic --> Concept of chemical element
+- Added connection: Bismuth --> Concept of chemical element
+- Added connection: Cobalt --> Concept of chemical element
+- Added connection: Gold --> Concept of chemical element
+- Added connection: Copper --> Concept of chemical element
+- Added connection: Iron --> Concept of chemical element
+- Added connection: Lead --> Concept of chemical element
+- Added connection: Manganese --> Concept of chemical element
+- Added connection: Mercury --> Concept of chemical element
+- Added connection: Molybdenum --> Concept of chemical element
+- Added connection: Nickel --> Concept of chemical element
+- Added connection: Platinum --> Concept of chemical element
+- Added connection: Silver --> Concept of chemical element
+- Added connection: Tin --> Concept of chemical element
+- Added connection: Tungsten --> Concept of chemical element
+- Added connection: Mercury --> Mercury thermometer
+- Added connection: Mercury --> Patio process
+- Added connection: Silver --> Patio process
+- Added connection: Mercury --> Mercury-vapor lamp
+
+3 October 2023
+- Added tech: Web browser, 1990
+- Added tech: X-ray crystallography, 1912
+- Added tech: Trumpet, 2000 BCE
+- Added tech: Drum, 5500 BCE
+- Added connection: X-ray --> X-ray crystallography
+- Added connection: X-ray crystallography --> Structure of DNA
+- Added connection: Triode --> Cavity magnetron
+- Added connection: World Wide Web <--> Web browser
+
+2 October 2023
+- Added tech: Electronic cigarette, 2003
+- Added tech: Tunnel diode, 1957
+- Added tech: p–n junction, 1940
+- Added tech: Quantum tunneling, 1927
+- Added tech: Schrödinger equation, 1926
+- Added tech: Chromosomes, 1880
+- Added tech: Mendelian inheritance, 1865
+- Added tech: Joule heating, 1840
+- Added tech: Cigarette, 1825
+- Added tech: Cigar, 900
+- Added tech: Tobacco, 10000 BCE
+- Added connection: Nichrome heating element --> Electronic cigarette
+- Added connection: Tobacco --> Cigar
+- Added connection: Cigar --> Cigarette
+- Added connection: Cigarette --> Electronic cigarette
+- Added connection: p–n junction --> p–n junction isolation
+- Added connection: p–n junction --> Transistor
+- Added connection: Schrödinger equation --> Quantum tunneling
+- Added connection: Quantum tunneling --> Tunnel diode
+- Added connection: Tunnel diode --> Infrared LED
+- Added connection: Bipolar junction transistor --> Tunnel diode
+- Added connection: Compound microscope --> Chromosomes
+
+1 October 2023
+- Added tech: High-pressure sodium-vapor lamp, 1964
+- Added tech: Uranium-235, 1935
+- Added tech: Fluorescent lamp, 1934
+- Added tech: Compton scattering, 1923
+- Added tech: Mass spectrometer, 1918
+- Added tech: Isotopes, 1913
+- Added tech: Mercury-vapor lamp, 1901
+- Added tech: Plasma globe, 1894
+- Added tech: Resonant transformer, 1891
+- Added tech: Anode ray, 1886
+- Added tech: Electrotachyscope, 1886
+- Added tech: Chronophotography, 1878
+- Added tech: Dry photographic plate, 1871
+- Added tech: Cathode ray, 1859
+- Added tech: Influence machine, 1762
+- Added tech: Beekeeping, 2450 BCE
+- Added tech: Silk, 6500 BCE
+- Added tech: Honey, 2600000 BCE
+- Added connection: Blown glass --> Hourglass
+- Added connection: Silk --> Rayon
+- Added connection: Silk --> Sericulture
+- Added connection: Resonant transformer --> Plasma globe
+- Added connection: Geissler tube --> Plasma globe
+- Added connection: Mercury-vapor lamp --> Fluorescent lamp
+- Added connection: Moore tube --> Fluorescent lamp
+- Added connection: Neon lighting --> Fluorescent lamp
+- Added connection: Low-pressure sodium-vapor lamp --> High-pressure sodium-vapor lamp
+- Added connection: Crookes tube --> Anode ray
+- Added connection: Cathode ray --> Cathode-ray tube
+- Added connection: Induction coil --> Geissler tube
+- Added connection: Geissler tube --> Cathode ray
+- Added connection: Cathode ray --> Electron
+- Added connection: Uranium --> Uranium-235
+- Added connection: Anode ray --> Mass spectrometer
+- Added connection: Uranium-235 --> Atomic bomb
+- Added connection: Anode ray --> Isotopes
+- Added connection: Isotopes <--> Mass spectrometer
+- Added connection: Mass spectrometer --> Uranium-235
+- Added connection: Uranium-235 --> Nuclear power
+- Added connection: Nuclear power --> Nuclear power plant
+- Added connection: Chronophotography --> Electrotachyscope
+- Added connection: Geissler tube --> Electrotachyscope
+- Added connection: Collodion wet-plate photography --> Dry photographic plate
+- Added connection: Electrotachyscope --> Kinetoscope
+- Added connection: Electrotachyscope --> Cinematograph
+- Added connection: Joule heating --> Electric stove
+
+30 September 2023
+- Added tech: Electric organ, 1897
+- Added tech: Kelvin scale and absolute zero, 1848
+- Added tech: Dynamo, 1832
+- Added tech: Reed organ, 1810
+- Added tech: Celsius scale, 1742
+- Added tech: Alcohol thermometer, 1654
+- Added tech: Thermoscope, 1606
+- Added tech: Violin, viola, and cello, 1530
+- Added tech: Hourglass, 1338
+- Added tech: Fully mechanical clock, 1300
+- Added tech: Bowed rebab, 950
+- Added tech: Byzantine lyra, 900
+- Added tech: Psaltery, 845
+- Added tech: Pipe organ, 340
+- Added tech: Sheng, 1100 BCE
+- Added tech: Aulos, 2000 BCE
+- Added tech: Pan flute, 2000 BCE
+- Added tech: Lute, 3100 BCE
+- Added tech: Domestication of chickens, 6000 BCE
+- Added tech: Domestication of cattle, 8500 BCE
+- Added tech: Domestication of pigs, 9500 BCE
+- Added tech: Domestication of wheat, 9800 BCE
+- Added connection: Vielle --> Violin, viola, and cello
+- Added connection: Water clock --> Hourglass
+- Added connection: Hourglass --> Marine chronometer
+- Added connection: Aulos --> Hydraulis
+- Added connection: Pan flute --> Hydraulis
+- Added connection: Hydraulis --> Pipe organ
+- Added connection: Flute --> Pan flute
+- Added connection: Pipe organ --> Harpsichord
+- Added connection: Verge escapement and foliot --> Fully mechanical clock
+- Added connection: Fully mechanical clock --> Harpsichord
+- Added connection: Psaltery --> Harpsichord
+- Added connection: Lute --> Baroque guitar
+- Added connection: Sheng --> Reed organ
+- Added connection: Pipe organ --> Reed organ
+- Added connection: Reed organ --> Electric organ
+- Added connection: Dynamo --> Electric organ
+- Added connection: Electromagnetic induction --> Dynamo
+- Added connection: Dynamo --> Dynamo self-excitation
+- Added connection: Celsius scale --> Kelvin scale and absolute zero
+- Added connection: Carnot cycle --> Kelvin scale and absolute zero
+- Added connection: Mercury thermometer --> Fahrenheit scale
+- Added connection: Mercury thermometer --> Celsius scale
+- Added connection: Alcohol thermometer --> Mercury thermometer
+- Added connection: Blown glass --> Mercury thermometer
+- Added connection: Blown glass --> Alcohol thermometer
+- Added connection: Thermoscope --> Alcohol thermometer
+
+29 September 2023
+- Added tech: Hypertext Transfer Protocol, 1990
+- Added tech: Quern-stone, 9000 BCE
+- Added tech: Spear-thrower, 20000 BCE
+- Added tech: Hafted axe, 43000 BCE
+- Added tech: Hand axe, 1760000 BCE
+- Added tech: Percussion flake tool, 2600000 BCE
+- Added connection: Bone tool --> Tally stick
+- Added connection: Tally stick --> Quipu
+- Added connection: World Wide Web <--> Hypertext Transfer Protocol
+- Added connection: Internet protocol suite --> Hypertext Transfer Protocol
+- Added connection: Stone tool --> Percussion flake tool
+- Added connection: Percussion flake tool --> Hand axe
+- Added connection: Bone tool --> Flute
+- Added connection: Hafting --> Hafted axe
+- Added connection: Pigments --> Mining
+- Added connection: Rope and twine --> Bullroarer
+- Added connection: Pottery --> Tournette
+- Added connection: Quern-stone --> Rotary quern
+
+28 September 2023
+- Added tech: Neural language model, 2003
+- Added tech: Neocognitron, 1979
+- Added tech: Recurrent neural network, 1972
+- Added tech: Quark, 1968
+- Added tech: Visual receptive field, 1959
+- Added tech: Neuron doctrine, 1888
+- Added tech: Golgi's method, 1873
+- Added tech: Star chart, 1600 BCE
+- Added tech: Boat, 8040 BCE
+- Added tech: Pottery, 16000 BCE
+- Added tech: Bullroarer, 18000 BCE
+- Added tech: Ceramic, 26000 BCE
+- Added tech: Weaving and basketry, 27000 BCE
+- Added tech: Flute, 35000 BCE
+- Added tech: Mortar and pestle, 35000 BCE
+- Added tech: Tally stick, 42000 BCE
+- Added tech: Ground stone tool, 44000 BCE
+- Added tech: Mining, 47000 BCE
+- Added tech: Cave painting, 65000 BCE
+- Added tech: Bow and arrow, 70000 BCE
+- Added tech: Harpoon, 88000 BCE
+- Added tech: Clothing, 100000 BCE
+- Added tech: Rope and twine, 140000 BCE
+- Added tech: Glue, 200000 BCE
+- Added tech: Spear, 400000 BCE
+- Added tech: Pigments, 400000 BCE
+- Added tech: Hafting, 500000 BCE
+- Added tech: Control of fire, 1000000 BCE
+- Added tech: Bone tool, 1500000 BCE
+- Added tech: Stone tool, 3300000 BCE
+- Added connection: Neocognitron --> Convolutional neural network
+- Added connection: Neural language model --> Large language model
+- Added connection: Transformer (machine learning) --> Large language model
+- Added connection: Cell theory --> Golgi's method
+- Added connection: Compound microscope --> Golgi's method
+- Added connection: Golgi's method --> Neuron doctrine
+- Added connection: Neuron doctrine --> Artificial neural network
+- Added connection: Artificial neural network --> Recurrent neural network
+- Added connection: Quark --> Standard Model of particle physics
+
+- Added connection: Visual receptive field --> Neocognitron
+- Added connection: Recurrent neural network --> Transformer (machine learning)
+
+27 September 2023
+- Added tech: Transformer (machine learning), 2017
+- Added tech: Generative adversarial network, 2014
+- Added tech: Convolutional neural network, 1989
+- Added tech: Backpropagation, 1970
+- Added tech: Integrated circuit computer, 1961
+- Added tech: Supercomputer, 1960
+- Added tech: Combined oral contraceptive pill, 1960
+- Added tech: High-level programming language, 1957
+- Added tech: Intercontinental ballistic missile, 1957
+- Added tech: Transistor computer, 1953
+- Added tech: Microcode, 1951
+- Added tech: Stored-program computer and CPU, 1949
+- Added tech: Williams tube memory, 1946
+- Added tech: Acetylsalicylic acid, 1853
+- Added tech: Computer program, 1843
+- Added tech: Chain rule, 1676
+- Added tech: Tyrian purple, 1200 BCE
+- Added tech: Quipu, 2500 BCE
+- Added tech: Abacus, 2700 BCE
+- Added tech: Domestication of llamas and alpacas, 3000 BCE
+- Added connection: Communications satellite --> Satellite television
+- Added connection: Cotton (New World) --> Quipu
+- Added connection: Domestication of llamas and alpacas --> Quipu
+- Added connection: Newcomen atmospheric engine --> Self-propelled steam car
+- Added connection: Analytical engine --> Computer program
+- Added connection: Acetylsalicylic acid --> Aspirin
+- Added connection: Airplane --> Aircraft dope
+- Added connection: Newton's laws of motion and gravitation --> General relativity
+- Added connection: Cathode-ray tube --> Williams tube memory
+- Added connection: Williams tube memory --> Stored-program computer and CPU
+- Added connection: Electronic general purpose computer --> Stored-program computer and CPU
+- Added connection: Bipolar junction transistor --> Transistor computer
+- Added connection: Stored-program computer and CPU --> Transistor computer
+- Added connection: Stored-program computer and CPU --> High-level programming language
+- Added connection: Ballistic missile --> Intercontinental ballistic missile
+- Added connection: Intercontinental ballistic missile --> Artificial satellite
+- Added connection: Monolithic integrated circuit --> Integrated circuit computer
+- Added connection: Intercontinental ballistic missile --> Space capsule and crewed spaceflight
+- Added connection: Chain rule --> Backpropagation
+
+25 September 2023
+- Added tech: Large language model, 2018
+- Added tech: Higgs boson, 2012
+- Added tech: E-reader, 2004
+- Added tech: Digital video recorder, 1999
+- Added tech: MP3 player, 1998
+- Added tech: Digital audio player, 1979
+- Added tech: LaserDisc, 1978
+- Added tech: Standard Model of particle physics
+, 1975
+- Added tech: Rectified linear unit, 1969
+- Added tech: Liquid-crystal display, 1968
+- Added tech: Moog synthesizer, 1964
+- Added tech: Analog optical disc, 1958
+- Added tech: Artificial neural network, 1958
+- Added tech: Programmable synthesizer, 1957
+- Added tech: Tape recorder, 1935
+- Added tech: Theremin, 1920
+- Added tech: General relativity, 1915
+- Added tech: Aspirin, 1899
+- Added tech: Contact lens, 1888
+- Added tech: Universal Standard Time, 1876
+- Added tech: Margarine, 1869
+- Added tech: Natural selection, 1859
+- Added tech: Adhesive postage stamp, 1840
+- Added tech: Cell theory, 1839
+- Added tech: Greenhouse effect, 1824
+- Added tech: Calculus, 1675
+- Added tech: Cell, 1665
+- Added tech: Kepler's laws of planetary motion, 1609
+- Added tech: Copernican heliocentrism, 1543
+- Added tech: Ptolemaic geocentrism, 150
+- Added connection: Ptolemaic geocentrism --> Copernican heliocentrism
+- Added connection: Copernican heliocentrism --> Kepler's laws of planetary motion
+- Added connection: Blown glass --> Barometer
+- Added connection: Cell --> Cell theory
+- Added connection: Calculus --> Maxwell's equations
+- Added connection: Calculus --> General relativity
+- Added connection: High-vacuum tube --> Programmable synthesizer
+- Added connection: Theremin --> Moog synthesizer
+- Added connection: Programmable synthesizer --> Moog synthesizer
+- Added connection: Tape recorder --> Moog synthesizer
+- Added connection: Bipolar junction transistor --> Moog synthesizer
+- Added connection: Piano --> Moog synthesizer
+- Added connection: Analog optical disc --> LaserDisc
+- Added connection: Portable audio player --> Digital audio player
+- Added connection: LaserDisc --> Compact disc
+- Added connection: MP3 audio compression --> MP3 player
+- Added connection: Digital audio player --> MP3 player
+- Added connection: Flash memory --> MP3 player
+
+24 September 2023
+- Added tech: Bluetooth, 1998
+- Added tech: Solid-state drive, 1991
+- Added tech: MP3 audio compression, 1989
+- Added tech: Lithium-ion battery, 1985
+- Added tech: Floppy disc, 1971
+
+23 September 2023
+- Added tech: DNA profiling, 1985
+- Added tech: Newton's laws of motion and gravitation, 1687
+- Added tech: Keplerian refracting telescope, 1611
+- Added connection: Telescope --> Keplerian refracting telescope
+
+22 September 2023
+- Added tech: Human genome sequencing, 2003
+- Added tech: Smartphone, 1994
+- Added tech: DNA sequencer, 1986
+- Added tech: Stereolithography, 1984
+- Added tech: Cell phone, 1983
+- Added tech: Laptop computer, 1982
+- Added tech: Reusable spacecraft, 1981
+- Added tech: Flash memory, 1980
+- Added tech: DNA sequencing, 1977
+- Added tech: Space telescope, 1968
+- Added tech: Satellite television, 1962
+- Added tech: Communications satellite, 1958
+- Added tech: Central dogma of molecular biology, 1957
+- Added tech: Protein sequencing, 1955
+- Added tech: Cable television, 1948
+- Added tech: Parabolic radio telescope, 1937
+- Added tech: Electric guitar, 1932
+- Added tech: Insulin, 1921
+- Added tech: Parabolic antenna, 1888
+- Added tech: Modern guitar, 1850
+- Added tech: Clarinet, 1698
+- Added connection: Artificial satellite --> Communications satellite
+- Added connection: Clarinet --> Saxophone
+- Added connection: Parabolic antenna --> Parabolic radio telescope
+- Added connection: Insulin --> Protein sequencing
+- Added connection: Structure of DNA --> Central dogma of molecular biology
+- Added connection: Artificial satellite --> Satellite navigation system
+- Added connection: Artificial satellite --> Space telescope
+- Added connection: Cathode-ray tube --> Capacitive touchscreen
+- Added connection: Nickel–cadmium battery --> Laptop computer
+- Added connection: EEPROM --> Flash memory
+- Added connection: DNA sequencing --> DNA sequencer
+- Added connection: DNA sequencer --> Human genome sequencing
+
+21 September 2023
+- Added tech: Videotex, 1979
+- Added tech: Public-key cryptography, 1976
+- Added tech: Internet protocol suite, 1974
+- Added tech: Graphical user interface, 1973
+- Added tech: Network with end-to-end principle, 1973
+- Added tech: Microcomputer, 1973
+- Added tech: Video game console, 1972
+- Added tech: Pocket calculator, 1971
+- Added tech: Space station, 1971
+- Added tech: Packet switching, 1965
+- Added tech: Capacitive touchscreen, 1965
+- Added tech: High-speed rail, 1964
+- Added tech: Satellite navigation system, 1964
+- Added tech: Infrared LED, 1962
+- Added tech: Space capsule and crewed spaceflight, 1961
+- Added tech: Monolithic integrated circuit, 1960
+- Added tech: Planar process, 1959
+- Added tech: p–n junction isolation, 1959
+- Added tech: Optical fiber, 1957
+- Added tech: Structure of DNA, 1953
+- Added tech: Saxophone, 1846
+- Added connection: Germanium --> Hybrid integrated circuit
+- Added connection: Hybrid integrated circuit <--> Monolithic integrated circuit
+- Added connection: Planar process --> Monolithic integrated circuit
+- Added connection: p–n junction isolation --> Monolithic integrated circuit
+- Added connection: Solar cell --> Space station
+- Added connection: Space capsule and crewed spaceflight --> Space station
+- Added connection: Microprocessor --> Microcomputer
+- Added connection: Network with end-to-end principle --> Internet protocol suite
+
+20 September 2023
+- Added tech: Home computer, 1977
+- Added tech: Microprocessor, 1971
+- Added tech: Hovercraft, 1959
+- Added tech: MOSFET, 1959
+- Added tech: Hybrid integrated circuit, 1958
+- Added tech: Artificial satellite, 1957
+- Added tech: Video tape recorder, 1956
+- Added tech: Hard disk drive, 1956
+- Added tech: Intermodal container, 1955
+- Added tech: Transistor radio, 1954
+- Added tech: Solar cell, 1954
+- Added tech: Conex box, 1952
+- Added tech: Float glass, 1952
+- Added tech: Video game, 1950
+- Added tech: Fracking, 1949
+- Added tech: Bipolar junction transistor, 1948
+- Added tech: Holography, 1947
+- Added tech: Ejector seat, 1946
+- Added tech: Electronic general purpose computer, 1945
+- Added tech: Ballistic missile, 1944
+- Added tech: Nuclear reactor, 1942
+- Added tech: Polyester, 1941
+- Added tech: Neutron, 1932
+- Added tech: Diffusion pump, 1915
+- Added tech: High-vacuum tube, 1915
+- Added tech: Fighter aircraft, 1914
+- Added tech: Photon, 1905
+- Added tech: Germanium, 1886
+- Added tech: Tabulating machine, 1884
+- Added tech: Thermionic emission, 1853
+- Added tech: Zirconium, 1789
+- Added connection: Airplane --> Fighter aircraft
+- Added connection: Jacquard loom --> Tabulating machine
+- Added connection: Thermionic emission --> Thermionic diode
+- Added connection: Geissler tube --> Thermionic diode
+- Added connection: Diffusion pump --> High-vacuum tube
+- Added connection: Triode --> High-vacuum tube
+- Added connection: Uranium --> Nuclear fission
+- Added connection: Neutron --> Nuclear fission
+- Added connection: Uranium --> Neptunium
+- Added connection: Nylon --> Polyester
+- Added connection: Nuclear fission --> Nuclear reactor
+- Added connection: Liquid-propellant rocket --> Ballistic missile
+- Added connection: Nuclear reactor --> Atomic bomb
+- Added connection: High-vacuum tube --> Electronic general purpose computer
+- Added connection: Parachute --> Ejector seat
+- Added connection: Fighter aircraft --> Ejector seat
+- Added connection: Electron microscope --> Holography
+- Added connection: Germanium --> Transistor
+- Added connection: High-vacuum tube --> Video game
+- Added connection: Nuclear reactor --> Nuclear power
+- Added connection: Corrugated iron --> Conex box
+- Added connection: Bipolar junction transistor --> Transistor radio
+- Added connection: Photovoltaic effect --> Solar cell
+- Added connection: Conex box --> Intermodal container
+- Added connection: Stored-program computer and CPU --> Hard disk drive
+
+19 September 2023
+- Added tech: Scramjet, 1991
+- Added tech: World Wide Web, 1990
+- Added tech: Tokamak, 1958
+- Added tech: Atomic clock, 1955
+- Added tech: Maser, 1953
+- Added tech: Ramjet, 1949
+- Added tech: Basic oxygen steelmaking, 1948
+- Added tech: Microwave oven, 1947
+- Added tech: Synchrotron, 1945
+- Added tech: Cavity magnetron, 1940
+- Added tech: Plutonium, 1940
+- Added tech: Neptunium, 1940
+- Added tech: Electromechanical programmable computer, 1938
+- Added tech: Nuclear fission, 1938
+- Added tech: Nylon, 1935
+- Added tech: Radar, 1934
+- Added tech: Electron microscope, 1933
+- Added tech: FM radio, 1933
+- Added tech: Cyclotron, 1931
+- Added tech: Phase-contrast microscope, 1930
+- Added tech: Radioluminescent paint, 1902
+- Added tech: Rayon, 1892
+- Added tech: Uranium, 1789
+- Added tech: Variolation, 1549
+- Added connection: Radium --> Radioluminescent paint
+- Added connection: Cellulose --> Rayon
+- Added connection: Rayon --> Cellophane
+- Added connection: Rayon --> Nylon
+- Added connection: Radar --> Cavity magnetron
+- Added connection: Cyclotron --> Plutonium
+- Added connection: Cyclotron --> Neptunium
+- Added connection: Nuclear fission --> Plutonium
+- Added connection: Nuclear fission --> Neptunium
+- Added connection: Uranium --> Plutonium
+- Added connection: Radar --> Microwave oven
+- Added connection: Cavity magnetron --> Microwave oven
+- Added connection: Plutonium --> Atomic bomb
+- Added connection: Cyclotron --> Synchrotron
+- Added connection: Maser --> Laser
+
+18 September 2023
+- Added tech: Kevlar, 1965
+- Added tech: Laser, 1960
+- Added tech: Turbojet, 1937
+- Added tech: Penicillin, 1928
+- Added tech: Electronic television, 1928
+- Added tech: Quartz clock, 1927
+- Added tech: Video camera tube, 1927
+- Added tech: Yagi–Uda antenna, 1926
+- Added tech: Liquid-propellant rocket, 1926
+- Added tech: Three-point hitch, 1926
+- Added tech: Mechanical television, 1926
+- Added tech: Fischer–Tropsch process, 1925
+- Added tech: Crystal oscillator, 1917
+- Added tech: Tank, 1915
+- Added tech: Czochralski method, 1915
+- Added tech: Bergius process, 1913
+- Added tech: Kaplan turbine, 1913
+- Added tech: Continuous track snow vehicle, 1911
+- Added tech: Armored car, 1902
+- Added tech: Armed car, 1898
+- Added tech: Ignition magneto, 1898
+- Added tech: Radium, 1898
+- Added tech: Polonium, 1898
+- Added tech: Shukhov cracking process, 1891
+- Added tech: Nipkow disk, 1884
+- Added tech: Liquid nitrogen, 1883
+- Added tech: Piezoelectricity, 1880
+- Added tech: Liquid oxygen, 1877
+- Added tech: Gelignite, 1875
+- Added tech: Submarine communication cable, 1850
+- Added tech: Gutta-percha (modern use), 1843
+- Added tech: Oxygen, 1773
+- Added tech: Pyroelectricity, 1707
+- Added tech: Rochelle salt, 1675
+- Added tech: Fractional distillation, 800
+- Added connection: Logarithm --> Slide rule
+- Added connection: Gutta-percha (modern use) --> Submarine communication cable
+- Added connection: Telegraph network --> Submarine communication cable
+- Added connection: Collodion --> Gelignite
+- Added connection: Nitroglycerin --> Gelignite
+- Added connection: Saltpeter --> Gelignite
+- Added connection: Mechanical wood pulping --> Gelignite
+- Added connection: Oxygen --> Liquid oxygen
+- Added connection: Rochelle salt --> Piezoelectricity
+- Added connection: Pyroelectricity --> Piezoelectricity
+- Added connection: Ignition magneto --> Armed car
+- Added connection: Automobile --> Armed car
+- Added connection: Automatic machine gun --> Armed car
+- Added connection: Ignition magneto --> Zeppelin
+- Added connection: Armed car --> Armored car
+- Added connection: Soluble cellulose acetate --> Aircraft dope
+- Added connection: Electric tram --> Articulated tram
+- Added connection: Francis turbine --> Kaplan turbine
+- Added connection: Continuous track vehicle --> Tank
+- Added connection: Armored car --> Tank
+- Added connection: Continuous track snow vehicle --> Tank
+- Added connection: Rochelle salt --> Crystal oscillator
+- Added connection: Piezoelectricity --> Crystal oscillator
+- Added connection: Nipkow disk --> Mechanical television
+- Added connection: Liquid oxygen --> Liquid-propellant rocket
+- Added connection: Hampson–Linde air liquefaction --> Liquid-propellant rocket
+- Added connection: Crystal oscillator --> Quartz clock
+- Added connection: Pendulum clock --> Quartz clock
+- Added connection: Cathode-ray tube --> Video camera tube
+- Added connection: Video camera tube --> Electronic television
+
+17 September 2023
+- Added tech: Articulated tram, 1912
+- Added tech: Cloud chamber, 1911
+- Added tech: Cellophane, 1908
+- Added tech: Synthetic plastic, 1907
+- Added tech: Triode, 1906
+- Added tech: V8 engine, 1904
+- Added tech: Thermionic diode, 1904
+- Added tech: Gas turbine, 1903
+- Added tech: Laminated glass, 1903
+- Added tech: Airplane, 1903
+- Added tech: Powered vacuum cleaner, 1901
+- Added tech: Normalsegelapparat, 1893
+- Added tech: Steam-powered aircraft, 1890
+- Added tech: Pantelegraph, 1861
+- Added tech: Glider, 1853
+- Added tech: Corliss steam engine, 1849
+- Added tech: Recording telegraph, 1843
+- Added tech: Cellulose, 1838
+- Added tech: Domestication of the camel, 2500 BCE
+- Added connection: High-pressure steam engine --> Corliss steam engine
+- Added connection: Cellulose --> Parkesine
+- Added connection: Recording telegraph --> Pantelegraph
+- Added connection: High-pressure steam engine --> Steam-powered aircraft
+- Added connection: Four-stroke engine --> Powered vacuum cleaner
+- Added connection: Cellulose --> Soluble cellulose acetate
+- Added connection: Nitrocellulose film --> Laminated glass
+- Added connection: Glider --> Airplane
+- Added connection: Normalsegelapparat --> Airplane
+- Added connection: Four-stroke engine --> V8 engine
+- Added connection: Wireless telegraphy --> Thermionic diode
+- Added connection: Light bulb --> Thermionic diode
+- Added connection: Thermionic diode --> Triode
+- Added connection: Cellulose --> Cellophane
+
+16 September 2023
+- Added tech: Ballpoint pen, 1943
+- Added tech: Special relativity, 1905
+- Added tech: Zeppelin, 1900
+- Added tech: Nickel–cadmium battery, 1899
+- Added tech: Polyethylene, 1898
+- Added tech: Nickel–iron battery, 1896
+- Added tech: Kinetophone, 1895
+- Added tech: Lumière cinematograph, 1895
+- Added tech: Wireless telegraphy, 1895
+- Added tech: Diesel engine, 1893
+- Added tech: Cinematograph, 1892
+- Added tech: Electric stove, 1892
+- Added tech: Kinetoscope, 1891
+- Added tech: Zipper, 1891
+- Added tech: Movie camera, 1891
+- Added tech: Chlorofluorocarbons, 1890
+- Added tech: Pre-cut cardboard box, 1890
+- Added tech: Radio detector, 1890
+- Added tech: Wind turbine, 1887
+- Added tech: Gold cyanidation, 1887
+- Added tech: Radio waves and spark-gap transmitter, 1887
+- Added tech: Maxwell's equations, 1873
+- Added tech: Internal combustion engine, 1859
+- Added tech: Induction coil, 1836
+- Added tech: Carnot cycle, 1824
+- Added tech: Post windmill, 1185
+- Added tech: Fountain pen, 953
+- Added tech: Domestication of the dog, 23000 BCE
+- Added connection: Domestication of the dog --> Dog sled
+- Added connection: Panemone windmill <--> Post windmill
+- Added connection: Water clock --> Elephant clock
+- Added connection: Rocket --> Multistage rocket
+- Added connection: Cannon --> Arquebus and matchlock
+- Added connection: Steam-powered water pump --> Newcomen atmospheric engine
+- Added connection: Watt steam engine <--> Horsepower
+- Added connection: Newcomen atmospheric engine --> Watt steam engine
+- Added connection: Newcomen atmospheric engine --> Steamboat
+- Added connection: Induction coil --> Internal combustion engine
+- Added connection: Induction coil --> Telephone
+- Added connection: Internal combustion engine --> Four-stroke engine
+- Added connection: Radio waves and spark-gap transmitter --> Wireless telegraphy
+- Added connection: Radio detector --> Wireless telegraphy
+- Added connection: Morse code --> Wireless telegraphy
+- Added connection: Rechargeable battery --> Wind turbine
+- Added connection: Post windmill --> Wind turbine
+- Added connection: Maxwell's equations --> Radio waves and spark-gap transmitter
+- Added connection: Celluloid --> Kinetoscope
+- Added connection: Movie camera --> Cinematograph
+- Added connection: Fire piston --> Diesel engine
+- Added connection: Carnot cycle --> Diesel engine
+- Added connection: Four-stroke engine --> Diesel engine
+- Added connection: Kinetoscope --> Kinetophone
+- Added connection: Cinematograph --> Lumière cinematograph
+- Added connection: Hydrogen balloon --> Zeppelin
+- Added connection: Maxwell's equations --> Special relativity
+- Added connection: Modern fountain pen --> Ballpoint pen
+
+15 September 2023
+- Added tech: Electric arc steel furnace, 1900
+- Added tech: Bayer process, 1888
+- Added tech: Dry cell, 1886
+- Added tech: Hall–Héroult process, 1886
+- Added tech: Automobile, 1885
+- Added tech: Closed-core transformer, 1884
+- Added tech: Leclanché cell, 1866
+- Added connection: Leclanché cell --> Dry cell
+- Added connection: Electric arc --> Electric arc furnace
+
+14 September 2023
+- Added tech: Penny-farthing, 1869
+- Added tech: Wire wheel, 1808
+- Added tech: Spirit level, 1661
+- Added tech: Lead pipes, 200 BCE
+- Added tech: Magnifying glass, 750 BCE
+- Added connection: Mudbricks --> Fired bricks
+- Added connection: Kiln --> Fired bricks
+- Added connection: Plumbing --> Copper pipes
+- Added connection: Copper smelting --> Copper pipes
+- Added connection: Plumbing --> Lead pipes
+- Added connection: Lead --> Lead pipes
+- Added connection: Flying cash --> Paper money
+- Added connection: Archipendulum --> Mariner's astrolabe
+- Added connection: Telescope --> Compound microscope
+- Added connection: Vacuum pump --> Magdeburg hemispheres
+- Added connection: Archipendulum --> Spirit level
+- Added connection: Telescope --> Reflecting telescope
+- Added connection: Rømer scale --> Fahrenheit scale
+- Added connection: Pressure cooker --> Watt steam engine
+- Added connection: High-pressure steam engine --> Steam locomotive
+- Added connection: Paper machine --> Fourdrinier machine
+- Added connection: Printing press --> Powered printing press
+- Added connection: Roberts loom --> Lancashire loom
+- Added connection: Jacquard loom --> Analytical engine
+- Added connection: Compound microscope --> Binocular microscope
+- Added connection: Wire wheel --> Penny-farthing
+- Added connection: Endless chain drive --> Safety bicycle
+- Added connection: Penny-farthing --> Safety bicycle
+
+13 September 2023
+- Added tech: Tungsten filament, 1904
+- Added tech: Nernst lamp, 1897
+- Added tech: Argon, 1894
+- Added tech: Automatic machine gun, 1884
+- Added tech: Steam turbine, 1884
+- Added tech: Carbon arc welding, 1881
+- Added tech: Sprengel pump, 1865
+- Added tech: Gatling gun, 1861
+- Added tech: Electric arc, 1800
+- Added tech: Tungsten, 1783
+- Added tech: Boyle's air pump, 1658
+- Added tech: Trompe and Catalan forge, 1600
+- Added connection: Vacuum pump --> Boyle's air pump
+- Added connection: Voltaic pile --> Electric arc
+- Added connection: Electric arc --> Arc lamp
+- Added connection: Trompe and Catalan forge --> Sprengel pump
+- Added connection: Carbon fibers --> Light bulb
+- Added connection: Sprengel pump --> Light bulb
+- Added connection: Electric arc --> Carbon arc welding
+- Added connection: Gatling gun --> Automatic machine gun
+- Added connection: Light bulb --> Nernst lamp
+- Added connection: Light bulb --> Tungsten filament
+- Added connection: Tungsten --> Tungsten filament
+
+12 September 2023
+- Added tech: Guncotton, 1846
+- Added tech: Ozone, 1839
+- Added connection: Saltpeter --> Gunpowder
+- Added connection: Harpsichord --> Piano
+- Added connection: Voltaic pile --> Electrolysis
+- Added connection: Voltaic pile --> Sodium
+- Added connection: Voltaic pile --> Potassium
+- Added connection: Voltaic pile --> Boron
+- Added connection: Voltaic pile --> Calcium
+- Added connection: Voltaic pile --> Barium
+- Added connection: Voltaic pile --> Strontium
+- Added connection: Voltaic pile --> Magnesium
+- Added connection: Electrolysis --> Ozone
+- Added connection: Guncotton --> Smokeless gunpowder
+
+11 September 2023
+- Added tech: Phonograph cylinder, 1888
+- Added tech: Phonograph record, 1887
+- Added tech: Graphophone, 1885
+- Added tech: Smokeless gunpowder, 1884
+- Added tech: Light bulb, 1879
+- Added tech: Rebreather, 1878
+- Added tech: Pelton wheel, 1878
+- Added tech: Phonograph, 1877
+- Added tech: Telephone, 1876
+- Added tech: Phonautograph, 1857
+- Added tech: Fierce-fire oil cabinet, 919
+- Added connection: Greek fire --> Fierce-fire oil cabinet
+- Added connection: Telephone --> Phonograph
+- Added connection: Electric telegraph --> Phonograph
+- Added connection: Reverse overshot water wheel --> Pelton wheel
+- Added connection: Phonograph --> Graphophone
+- Added connection: Phonautograph --> Phonograph record
+- Added connection: Phonograph record <--> Phonograph cylinder
+- Added connection: Electrotyping --> Phonograph record
+- Added connection: Graphophone --> Phonograph cylinder
+
+10 September 2023
+- Added tech: Stainless steel, 1913
+- Added tech: Electric car, 1881
+- Added tech: Electric tram, 1880
+- Added tech: Four-stroke engine, 1876
+- Added tech: Rotary kiln, 1873
+- Added tech: Crookes radiometer, 1873
+- Added tech: Electric generator, 1871
+- Added tech: Differential gear, 1827
+- Added tech: Burr mill, 1799
+- Added tech: Beryllium, 1798
+- Added tech: Chromium, 1797
+- Added tech: Coffee, 1450
+- Added tech: South-pointing chariot, 235
+- Added tech: Odometer (China), 100
+- Added tech: Odometer (Western), 27 BCE
+- Added tech: War wagon, 119 BCE
+- Added connection: Chariot --> War wagon
+- Added connection: War wagon --> South-pointing chariot
+- Added connection: Gears --> South-pointing chariot
+- Added connection: Coffee --> Burr mill
+- Added connection: Chromium --> Stainless steel
+- Added connection: Burr mill --> Modern barbed wire
+- Added connection: Rechargeable battery --> Electric car
+
+9 September 2023
+- Added tech: Ocean thermal energy conversion plant, 1930
+- Added tech: Miniature neon lamp, 1917
+- Added tech: X-ray tube, 1913
+- Added tech: Neon lighting, 1910
+- Added tech: Oxy-fuel welding and cutting, 1903
+- Added tech: Claude air liquefaction, 1902
+- Added tech: Neon, 1898
+- Added tech: Krypton, 1898
+- Added tech: Xenon, 1898
+- Added tech: Electron, 1897
+- Added tech: Cathode-ray tube, 1897
+- Added tech: Oscilloscope, 1897
+- Added tech: Moore tube, 1896
+- Added tech: X-ray, 1895
+- Added tech: Moving-coil oscillograph, 1890
+- Added tech: Ocean thermal energy conversion, 1881
+- Added tech: Liquefied gas refrigerants, 1876
+- Added tech: Crookes tube, 1875
+- Added tech: Modern barbed wire, 1874
+- Added tech: Barbed wire, 1867
+- Added tech: Siemens–Martin process, 1865
+- Added tech: Pasteurization, 1864
+- Added tech: Carbon fibers, 1860
+- Added tech: Rechargeable battery, 1859
+- Added tech: Geissler tube, 1857
+- Added tech: Open hearth furnace, 1857
+- Added tech: Atmospheric railway, 1843
+- Added connection: Glass --> Blown glass
+- Added connection: Air compressor --> Atmospheric railway
+- Added connection: Blown glass --> Geissler tube
+- Added connection: Bessemer steel --> Siemens–Martin process
+- Added connection: Open hearth furnace --> Siemens–Martin process
+- Added connection: Barbed wire --> Modern barbed wire
+- Added connection: Geissler tube --> Crookes tube
+- Added connection: Crookes tube --> X-ray
+- Added connection: Geissler tube --> Moore tube
+- Added connection: Crookes tube --> Electron
+- Added connection: Crookes tube --> Cathode-ray tube
+- Added connection: Cathode-ray tube --> Oscilloscope
+- Added connection: Moving-coil oscillograph --> Oscilloscope
+- Added connection: Hampson–Linde air liquefaction --> Oxy-fuel welding and cutting
+- Added connection: Claude air liquefaction --> Neon lighting
+- Added connection: Geissler tube --> Neon lighting
+- Added connection: Neon --> Neon lighting
+- Added connection: X-ray --> X-ray tube
+- Added connection: Crookes tube --> X-ray tube
+- Added connection: Neon lighting --> Miniature neon lamp
+- Added connection: Ocean thermal energy conversion --> Ocean thermal energy conversion plant
+
+8 September 2023
+- Added tech: Domestic refrigerator, 1913
+- Added tech: Aircraft dope, 1910
+- Added tech: Cellulose acetate film, 1909
+- Added tech: Soluble cellulose acetate, 1901
+- Added tech: Hampson–Linde air liquefaction, 1895
+- Added tech: Nitrocellulose film, 1889
+- Added tech: Celluloid, 1868
+- Added tech: Absorption refrigerator, 1858
+- Added tech: Synthetic dye, 1856
+- Added tech: Parkesine, 1855
+- Added tech: Ice-making machine, 1851
+- Added tech: Collodion wet-plate photography, 1848
+- Added tech: Collodion, 1846
+- Added tech: Vapor-compression refrigeration system, 1834
+- Added connection: Collodion --> Collodion wet-plate photography
+- Added connection: Collodion --> Parkesine
+- Added connection: Parkesine --> Celluloid
+- Added connection: Celluloid --> Nitrocellulose film
+- Added connection: Soluble cellulose acetate --> Cellulose acetate film
+
+7 September 2023
+- Added tech: Color photography, 1861
+- Added tech: Dirigible, 1852
+- Added tech: Steam injector, 1852
+- Added tech: Reinforced concrete, 1849
+- Added tech: Calotype, 1841
+- Added tech: Self-acting hydraulic ram, 1796
+- Added tech: Airship with manual propulsion, 1784
+- Added tech: Hydrogen balloon, 1783
+- Added connection: Manned hot air balloon --> Hydrogen balloon
+- Added connection: Hydrogen balloon --> Airship with manual propulsion
+- Added connection: Daguerreotype <--> Calotype
+- Added connection: Hydrogen balloon --> Dirigible
+- Added connection: Watt steam engine --> Dirigible
+- Added connection: Calotype --> Color photography
+
+6 September 2023
+- Added tech: Blu-ray, 2003
+- Added tech: DVD, 1996
+- Added tech: Compact disc, 1982
+- Added tech: Haber process, 1909
+- Added tech: Safety elevator, 1852
+- Added connection: Screw press --> Printing press
+- Added connection: Compact disc --> DVD
+- Added connection: DVD --> Blu-ray
+
+5 September 2023
+- Added tech: Extreme ultraviolet lithography, 2019
+- Added tech: Quantum computer, 2019
+- Added tech: CRISPR gene editing, 2012
+- Added tech: Solar sail, 2010
+- Added tech: Nuclear power plant, 1954
+- Added tech: Hydrogen bomb, 1951
+- Added tech: Nuclear power, 1951
+- Added tech: Atomic bomb, 1945
+- Added tech: Built-up gun, 1855
+- Added tech: Public flush toilet, 1851
+- Added tech: Hydraulic accumulator, 1850
+- Added tech: Safety pin, 1849
+- Added tech: Pneumatic drill, 1848
+- Added tech: Yale pin-tumbler lock, 1848
+- Added tech: Francis turbine, 1848
+- Added tech: Boyden turbine, 1844
+- Added tech: Fourneyron turbine, 1826
+- Added tech: Double-acting pin tumbler lock, 1805
+- Added tech: Bramah lock, 1784
+- Added tech: Egyptian wooden pin tumbler lock, 2000 BCE
+- Added connection: Egyptian wooden pin tumbler lock --> Double-acting pin tumbler lock
+- Added connection: Bramah lock --> Double-acting pin tumbler lock
+- Added connection: Watermill --> Fourneyron turbine
+- Added connection: Fourneyron turbine --> Boyden turbine
+- Added connection: Double-acting pin tumbler lock --> Yale pin-tumbler lock
+- Added connection: Boyden turbine --> Francis turbine
+- Added connection: Atomic bomb --> Hydrogen bomb
+
+4 September 2023
+- Added tech: Diesel power shovel, 1930
+- Added tech: Impulse generator, 1868
+- Added tech: Dynamite, 1867
+- Added tech: Dynamo self-excitation, 1861
+- Added tech: Tunnel boring machine, 1846
+- Added tech: Nitroglycerin, 1846
+- Added tech: Blueprint, 1842
+- Added tech: Fuel cell, 1842
+- Added tech: Superphosphate, 1842
+- Added tech: Electric clock, 1840
+- Added tech: Steam shovel, 1839
+- Added tech: Steam hammer, 1839
+- Added tech: Photovoltaic effect, 1839
+- Added tech: Vulcanized rubber, 1839
+- Added tech: Daguerreotype, 1839
+- Added tech: Morse code, 1838
+- Added tech: Electrotyping, 1838
+- Added tech: Bolt-action rifle, 1836
+- Added tech: Combine harvester, 1835
+- Added tech: Electromechanical relay, 1835
+- Added tech: Physautotype, 1832
+- Added tech: Electromagnetic induction, 1831
+- Added tech: Lawn mower, 1830
+- Added tech: Braille, 1829
+- Added tech: Corrugated iron, 1829
+- Added tech: Hot blast, 1828
+- Added tech: Reaping machine, 1828
+- Added tech: Friction match, 1826
+- Added tech: Gas stove, 1826
+- Added tech: Electromagnet, 1824
+- Added tech: Portland cement, 1824
+- Added tech: Döbereiner's lamp and platinum catalysis, 1823
+- Added tech: Pattern-tracing lathe, 1822
+- Added tech: Photoengraving, 1822
+- Added tech: Grain cradle, 1800
+- Added tech: Roman cement, 1796
+- Added tech: Copying lathe, 1721
+- Added tech: Prussian blue, 1706
+- Added tech: Silver nitrate, 1250
+- Added tech: Scythe, 5000 BCE
+- Added tech: Lead, 6500 BCE
+- Added connection: Scythe --> Scythed chariot
+- Added connection: Lathe --> Copying lathe
+- Added connection: Scythe --> Grain cradle
+- Added connection: Copying lathe <--> Pattern-tracing lathe
+- Added connection: Lathe --> Pattern-tracing lathe
+- Added connection: Camera obscura --> Photography
+- Added connection: Blast furnace --> Hot blast
+- Added connection: Scythe --> Lawn mower
+- Added connection: Photography --> Physautotype
+- Added connection: Scythe --> Combine harvester
+- Added connection: Reaping machine --> Combine harvester
+- Added connection: Physautotype --> Daguerreotype
+- Added connection: Silver nitrate --> Daguerreotype
+- Added connection: Prussian blue --> Blueprint
+- Added connection: Roman cement --> Portland cement
+- Added connection: Nitroglycerin --> Dynamite
+- Added connection: Steam shovel --> Diesel power shovel
+
+3 September 2023
+- Added tech: Corn tortilla, 500 BCE
+- Added tech: Nixtamalization, 1500 BCE
+- Added connection: Domestication of maize --> Nixtamalization
+- Added connection: Nixtamalization --> Corn tortilla
+
+2 September 2023
+- Added tech: Writing (Mesoamerica), 650 BCE
+- Added tech: Writing (China), 1200 BCE
+- Added tech: Paved road, 2600 BCE
+- Added tech: Sericulture, 3000 BCE
+- Added tech: Tin bronze, 3000 BCE
+- Added tech: Dry latrines, 3200 BCE
+- Added tech: Writing (Egypt), 3250 BCE
+- Added tech: Writing (Mesopotamia), 3300 BCE
+- Added tech: Cylinder seal, 3500 BCE
+- Added tech: Domestication of the horse, 3500 BCE
+- Added tech: Fast potter's wheel, 3500 BCE
+- Added tech: Wheel, 3500 BCE
+- Added tech: Plumbing, 4000 BCE
+- Added tech: Lacquer, 4000 BCE
+- Added tech: Arsenical bronze, 4200 BCE
+- Added tech: Fired bricks, 4500 BCE
+- Added tech: Lost-wax casting, 4500 BCE
+- Added tech: Tournette, 4500 BCE
+- Added tech: Copper smelting, 5000 BCE
+- Added tech: Rowing oars, 5000 BCE
+- Added tech: Sail (Mediterranean), 5500 BCE
+- Added tech: Cotton (Old World), 5500 BCE
+- Added tech: Cotton (New World), 5800 BCE
+- Added tech: Ard plow, 6000 BCE
+- Added tech: Irrigation, 6000 BCE
+- Added tech: Kiln, 6000 BCE
+- Added tech: Tanned leather, 7000 BCE
+- Added tech: Dog sled, 7000 BCE
+- Added tech: Domestication of rice, 7000 BCE
+- Added tech: Domestication of maize, 7000 BCE
+- Added tech: Mudbricks, 9000 BCE
+- Added tech: Domestication of sheep, 10000 BCE
+- Added tech: Alcohol, 11000 BCE
+- Added connection: Tournette --> Fast potter's wheel
+- Added connection: Writing (Mesopotamia) --> Writing (Egypt)
+- Added connection: Writing (Egypt) --> Abjad
+- Added connection: Writing (Mesopotamia) <--> Writing (China)
+- Added connection: Writing (Mesopotamia) <--> Writing (Mesoamerica)
+- Added connection: Wheel --> Wheelbarrow
+
+31 August 2023
+- Added tech: Rock-cut stepwell, 300
+- Added tech: Pivoted scissors, 100
+- Added tech: Roman concrete, 150 BCE
+- Added tech: Multi-tube seed drill, 200 BCE
+- Added tech: Alphabet with vowels, 800 BCE
+- Added tech: Seed drill, 1400 BCE
+- Added tech: Sundial, 1500 BCE
+- Added tech: Spring scissors, 1500 BCE
+- Added tech: Glass, 1600 BCE
+- Added tech: Abjad, 1850 BCE
+- Added tech: Chariot, 1900 BCE
+- Added tech: Touchstone, 2400 BCE
+- Added tech: Copper pipes, 2400 BCE
+- Added tech: Dock, 2580 BCE
+- Added tech: Balance scale, 2600 BCE
+- Added tech: Public bath, 2600 BCE
+- Added tech: Measuring rod, 2650 BCE
+- Added tech: Papyrus, 2900 BCE
+- Added tech: Tin, 3000 BCE
+- Added tech: Reservoir, 3500 BCE
+- Added connection: Abjad --> Alphabet with vowels
+
+30 August 2023
+- Added tech: mRNA vaccine, 2020
+- Added tech: Blockchain, 2008
+- Added tech: Panemone windmill, 800
+- Added tech: Crossbow (Greece), 421 BCE
+- Added tech: Rotary quern, 500 BCE
+- Added tech: Crucible steel, 600 BCE
+- Added tech: Wagonway, 600 BCE
+- Added tech: Coins, 600 BCE
+- Added tech: Crossbow (China), 650 BCE
+- Added tech: Saddle, 700 BCE
+- Added tech: Distillation, 1200 BCE
+- Added tech: Concrete, 1300 BCE
+- Added tech: Rubber, 1600 BCE
+- Added tech: Bloomery and wrought iron, 2000 BCE
+- Added connection: Crossbow (China) <--> Crossbow (Greece)
+- Added connection: Rotary quern --> Crank
+- Added connection: Crank --> Crank with connecting rod
+
+29 August 2023
+- Added tech: Zinc smelting, 1200
+- Added tech: Dry dock, 1070
+- Added tech: Pound lock, 984
+- Added tech: Nailed horseshoe, 500
+- Added tech: Stirrup, 300
+- Added tech: Wheelbarrow, 118
+- Added tech: Treadwheel crane, 30 BCE
+- Added tech: Hipposandal, 50 BCE
+- Added tech: Toe stirrup, 100 BCE
+- Added tech: Crank, 100 BCE
+- Added tech: Analog computer, 150 BCE
+- Added tech: Precession of the equinoxes, 150 BCE
+- Added tech: Gimbal, 250 BCE
+- Added tech: Watermill, 250 BCE
+- Added tech: Saltpeter, 300 BCE
+- Added tech: Animal-driven rotary mill, 375 BCE
+- Added tech: Reed pen, 400 BCE
+- Added tech: Gears, 400 BCE
+- Added tech: Traction trebuchet, 400 BCE
+- Added tech: Camera obscura, 400 BCE
+- Added tech: Spiral stairs, 480 BCE
+- Added tech: Scythed chariot, 485 BCE
+- Added tech: Cast iron, 500 BCE
+- Added tech: Lighthouse, 500 BCE
+- Added tech: Crane, 515 BCE
+- Added tech: Cam, 600 BCE
+- Added tech: Lathe, 600 BCE
+- Added tech: Shaduf, 1800 BCE
+- Added connection: Watermill --> Reverse overshot water wheel
+- Added connection: Blast furnace --> Water-powered blast furnace
+- Added connection: Toe stirrup --> Stirrup
+- Added connection: Hipposandal --> Nailed horseshoe
+
+27 August 2023
+- Added tech: Mechanical wood pulping, 1844
+- Added tech: Theodolite, 1725
+- Added tech: Water-powered blast furnace, 31
+- Added tech: Trip hammer, 20
+- Added tech: Arch dam, 40 BCE
+- Added tech: Segmental arched bridge, 47 BCE
+- Added tech: Paper, 179 BCE
+- Added tech: Astrolabe, 200 BCE
+- Added tech: Blast furnace, 200 BCE
+- Added tech: Dioptra, 300 BCE
+- Added connection: Dioptra --> Astrolabe
+- Added connection: Telescope --> Theodolite
+
+23 August 2023
+- Added tech: Maya numerals and zero, 36 BCE
+- Added tech: Placeholder zero, 700 BCE
+
+22 August 2023
+- Added tech: Borehole drilling, 1041
+- Added tech: Dichroic glass, 400
+- Added tech: Paddle wheel boat, 370
+- Added tech: Crystallized sugar, 350
+- Added tech: Water turbine, 300
+- Added tech: Crank with connecting rod, 275
+- Added tech: Woodblock printing, 220
+- Added tech: Fishing reel, 150
+- Added tech: Carding, 150
+- Added tech: Seismoscope, 132
+- Added tech: Vending machine, 60
+- Added tech: Aeolipile, 60
+- Added tech: Reverse overshot water wheel, 25 BCE
+- Added tech: Blown glass, 27 BCE
+- Added tech: Archimedes' screw, 250 BCE
+- Added tech: Simple suspension bridge, 285 BCE
+- Added connection: Placeholder zero <--> Maya numerals and zero
+
+21 August 2023
+- Added tech: Banknote seal, 1000
+- Added tech: Gunpowder, 808
+- Added tech: Flying cash, 804
+- Added tech: Greek fire, 672
+- Added tech: Porcelain, 600
+- Added tech: Toilet paper, 589
+- Added tech: Sulfur match, 577
+- Added tech: Pendentive dome, 537
+- Added tech: Incense clock, 500
+- Added tech: Pointed arch bridge, 500
+- Added tech: Horse collar, 477
+- Added tech: Rust-resistant iron, 400
+
+20 August 2023
+- Added tech: Bessemer steel, 1856
+- Added tech: Mariner's astrolabe, 1480
+- Added tech: Arquebus and matchlock, 1465
+- Added tech: Mainspring, 1430
+- Added tech: Brace, 1420
+- Added tech: Bidriware, 1400
+- Added tech: Naval mine, 1360
+- Added tech: Multistage rocket, 1360
+- Added tech: Eyeglasses, 1286
+- Added tech: Verge escapement and foliot, 1283
+- Added tech: Land mine, 1277
+- Added tech: Rocket, 1245
+- Added tech: Cannon, 1227
+- Added tech: Elephant clock, 1206
+- Added tech: Endless chain drive, 1092
+- Added tech: Movable type (China), 1040
+- Added tech: Paper money, 1000
+- Added tech: Fireworks, 1000
+- Added tech: Fire lance, 950
+- Added tech: Co-fusion steelmaking, 543
+- Added tech: Archipendulum, 2500 BCE
+
+19 August 2023
+- Added tech: Safety bicycle, 1885
+- Added tech: Analytical engine, 1837
+- Added tech: Difference engine, 1822
+- Added tech: Stirling engine, 1818
+- Added tech: Tunnelling shield, 1818
+- Added tech: Dandy horse, 1817
+- Added tech: Stethoscope, 1816
+- Added tech: Davy lamp, 1815
+- Added tech: Planer, 1814
+- Added tech: Safety lamp, 1812
+- Added tech: Powered printing press, 1811
+- Added tech: Wristwatch, 1810
+- Added tech: Canning, 1809
+- Added tech: Electric telegraph, 1809
+- Added tech: Calcium, 1808
+- Added tech: Boron, 1808
+- Added tech: Barium, 1808
+- Added tech: Strontium, 1808
+- Added tech: Magnesium, 1808
+- Added tech: Sodium, 1807
+- Added tech: Potassium, 1807
+- Added tech: Motorboat, 1807
+- Added tech: De Rivaz engine, 1807
+- Added tech: Morphine, 1804
+- Added tech: Steam locomotive, 1804
+- Added tech: Surgery under anesthesia, 1804
+- Added tech: Arc lamp, 1802
+- Added tech: Jacquard loom, 1801
+- Added tech: Electrolysis, 1800
+- Added tech: Submarine, 1800
+- Added tech: Voltaic pile, 1799
+- Added tech: High-pressure steam engine, 1799
+- Added tech: Chintz, 1600
+- Added tech: Xun lei chong, 1598
+- Added tech: Revolver, 1597
+- Added tech: Backstaff, 1594
+- Added tech: Stocking frame, 1589
+- Added tech: Mercator projection, 1569
+- Added tech: Floating dry dock, 1560
+
+18 August 2023
+- Added tech: Binocular microscope, 1852
+- Added tech: Lancashire loom, 1834
+- Added tech: Fourdrinier machine, 1806
+- Added tech: Screw-cutting lathe, 1800
+- Added tech: Paper machine, 1799
+- Added tech: Plywood, 1797
+- Added tech: Lithography, 1796
+- Added tech: Hydraulic press, 1795
+- Added tech: Cotton gin, 1793
+- Added tech: Semaphore telegraph, 1792
+- Added tech: Sewing machine, 1790
+- Added tech: Threshing machine, 1786
+- Added tech: Power loom, 1785
+- Added tech: Steamboat, 1783
+- Added tech: Manned hot air balloon, 1783
+- Added tech: Parachute, 1783
+- Added tech: Mysorean rocket, 1780
+- Added tech: Lever tumbler lock, 1778
+- Added tech: Watt steam engine, 1776
+- Added tech: Horsepower, 1776
+- Added tech: Boring machine, 1774
+- Added tech: Spring scale, 1770
+- Added tech: Self-propelled steam car, 1769
+- Added tech: Carbonated water, 1767
+- Added tech: Spinning jenny, 1764
+- Added tech: Air compressor, 1764
+- Added tech: Marine chronometer, 1761
+- Added tech: Roller skates, 1760
+- Added tech: Artificial refrigeration, 1755
+- Added tech: Lightning rod, 1752
+- Added tech: Lead chamber process, 1746
+- Added tech: Leyden jar, 1745
+- Added tech: Franklin stove, 1742
+- Added tech: Paul-Wyatt cotton mills, 1738
+- Added tech: Flying shuttle, 1733
+- Added tech: Octant, 1730
+- Added tech: Fahrenheit scale, 1724
+- Added tech: Mercury thermometer, 1714
+- Added tech: Newcomen atmospheric engine, 1712
+- Added tech: Rømer scale, 1701
+- Added tech: Piano, 1700
+- Added tech: Steam-powered water pump, 1698
+- Added tech: Gunpowder piston engine, 1680
+- Added tech: Pressure cooker, 1679
+- Added tech: Speed of light, 1676
+- Added tech: Reflecting telescope, 1668
+- Added tech: Electrostatic generator, 1663
+- Added tech: Pendulum clock, 1656
+- Added tech: Magdeburg hemispheres, 1654
+- Added tech: Vacuum pump, 1650
+- Added tech: Barometer, 1643
+- Added tech: Mechanical calculator, 1642
+- Added tech: Slide rule, 1622
+- Added tech: Compound microscope, 1620
+- Added tech: Logarithm, 1614
+- Added tech: Telescope, 1608
+- Added tech: Printing press, 1439
+- Added tech: Harpsichord, 1397
+- Added tech: Worm drive roller gin, 1300
+- Added tech: Screw press, 50
+- Added tech: Hydraulis, 250 BCE
+- Added tech: Water clock, 1600 BCE
 
