@@ -1,3 +1,6 @@
+26 December 2026
+- Added connection: Amplitude modulation --> Coaxial cable
+
 25 December 2026
 - v1.1.6: Backfilling of the changelog
 - Added tech: Coaxial cable, 1929
