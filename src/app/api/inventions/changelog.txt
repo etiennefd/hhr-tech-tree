@@ -1,3 +1,6 @@
+27 December 2026
+- Added tech: Railway air brake, 1869
+
 26 December 2026
 - Added connection: Amplitude modulation --> Coaxial cable
 
