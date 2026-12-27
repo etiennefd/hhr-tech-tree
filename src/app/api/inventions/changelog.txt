@@ -7920,7 +7920,7 @@
 - Added tech: Communications satellite, 1958
 - Added tech: Central dogma of molecular biology, 1957
 - Added tech: Protein sequencing, 1955
-- Added tech: Cable television, 1948
+- Added tech: Cable television, 1949
 - Added tech: Parabolic radio telescope, 1937
 - Added tech: Electric guitar, 1932
 - Added tech: Insulin, 1921
