@@ -1,5 +1,9 @@
 27 December 2026
 - Added tech: Railway air brake, 1869
+- Added connection: Air compressor --> Railway air brake
+- Added connection: Steam locomotive --> Railway air brake
+- Added connection: Rail transport --> Railway air brake
+- Added connection: Pneumatic drill --> Railway air brake
 
 26 December 2026
 - Added connection: Amplitude modulation --> Coaxial cable
