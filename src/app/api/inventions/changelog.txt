@@ -1,3 +1,10 @@
+28 December 2026
+- Added connection: Silicone --> Artificial heart valve
+- Added connection: Teflon --> Artificial heart valve
+- Added connection: Heart-lung machine --> Artificial heart valve
+- Added connection: Artificial heart valve --> Artificial heart
+- Added connection: Acrylic glass --> Artificial heart valve
+
 27 December 2026
 - Added tech: Artificial heart valve, 1960
 - Added tech: Railway air brake, 1869
