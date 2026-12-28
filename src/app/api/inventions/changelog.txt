@@ -8,6 +8,7 @@
 - Added connection: High-level programming language --> Object-oriented programming
 - Added connection: Monte Carlo method --> Object-oriented programming
 - Added connection: Object-oriented programming --> Graphical user interface
+- Added connection: Object-oriented programming --> Web browser
 
 27 December 2026
 - Added tech: Artificial heart valve, 1960
