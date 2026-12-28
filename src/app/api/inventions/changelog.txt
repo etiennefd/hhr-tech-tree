@@ -1,4 +1,5 @@
 27 December 2026
+- Added tech: Artificial heart valve, 1960
 - Added tech: Railway air brake, 1869
 - Added connection: Air compressor --> Railway air brake
 - Added connection: Steam locomotive --> Railway air brake
