@@ -1,4 +1,5 @@
 28 December 2026
+- Added tech: Object-oriented programming, 1967
 - Added connection: Silicone --> Artificial heart valve
 - Added connection: Teflon --> Artificial heart valve
 - Added connection: Heart-lung machine --> Artificial heart valve
