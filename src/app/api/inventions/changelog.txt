@@ -16,6 +16,11 @@
 - Added connection: Minicomputer --> Graphics software
 - Added connection: Minicomputer --> Network with end-to-end principle
 - Added connection: Minicomputer --> Omni-font optical character recognition
+- Added connection: Computer-aided design --> 3D computer graphics
+- Added connection: Transistor computer --> 3D computer graphics
+- Added connection: Linear perspective --> 3D computer graphics
+- Added connection: 3D computer graphics --> Head-mounted display
+- Added connection: 3D computer graphics --> GPU
 
 28 December 2026
 - Added tech: Object-oriented programming, 1967
