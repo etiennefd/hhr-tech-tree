@@ -12,6 +12,10 @@
 - Added connection: Monte Carlo method --> Object-oriented programming
 - Added connection: Object-oriented programming --> Graphical user interface
 - Added connection: Object-oriented programming --> Web browser
+- Added connection: Computer mouse --> Graphical user interface
+- Added connection: Framebuffer --> Graphical user interface
+- Added connection: Computer-aided design --> Graphical user interface
+- Added connection: MOS DRAM --> Graphical user interface
 
 27 December 2026
 - Added tech: Artificial heart valve, 1960
@@ -3679,7 +3683,6 @@
 - Added tech: Light pen, 1952
 - Added connection: High-level programming language --> Spreadsheet
 - Added connection: High-level programming language --> Word processor software
-- Added connection: High-level programming language --> Graphical user interface
 - Added connection: High-level programming language --> Portable operating system
 - Added connection: Light pen --> Computer-aided design
 - Added connection: Stored-program computer and CPU --> Light pen
@@ -7258,7 +7261,6 @@
 - Added connection: Dynamic random-access memory --> MOS DRAM
 - Added connection: MOSFET --> MOS DRAM
 - Added connection: Napier's bones --> Genaille–Lucas rulers
-- Added connection: Microcomputer --> Graphical user interface
 - Added connection: Microcomputer --> Home computer
 - Added connection: Optical fiber --> Photonic-crystal fiber
 - Added connection: Gunpowder --> Land mine
