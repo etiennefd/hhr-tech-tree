@@ -21,6 +21,9 @@
 - Added connection: Linear perspective --> 3D computer graphics
 - Added connection: 3D computer graphics --> Head-mounted display
 - Added connection: 3D computer graphics --> GPU
+- Added connection: Euclidean geometry --> Linear perspective
+- Added connection: Mirror --> Linear perspective
+- Added connection: Linear perspective --> Stereoscope
 
 28 December 2026
 - Added tech: Object-oriented programming, 1967
@@ -3679,7 +3682,6 @@
 - Added connection: Stereoscope --> Head-mounted display
 - Added connection: Tin-mercury amalgam mirror --> Stereoscope
 - Added connection: Dispersive prism and color spectrum --> Stereoscope
-- Added connection: Linear perspective --> Head-mounted display
 
 23 February 2026
 - Added connection: Weather forecasting --> Weather radar
@@ -5305,7 +5307,7 @@
 - Added tech: Autochrome, 1907
 - Added tech: Stereoscope, 1832
 - Added tech: Caffeine, 1819
-- Added tech: Linear perspective, 1420
+- Added tech: Linear perspective, 1413
 - Added connection: Coffee --> Caffeine
 - Added connection: Metalorganic vapour-phase epitaxy --> Blue LED
 - Added connection: Stereoscope --> Stereo slide viewer
