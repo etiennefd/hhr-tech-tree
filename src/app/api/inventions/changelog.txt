@@ -1,5 +1,12 @@
 29 December 2026
 - Added tech: Minicomputer, 1965
+- Added connection: Computer mouse --> Graphical user interface
+- Added connection: Framebuffer --> Graphical user interface
+- Added connection: Computer-aided design --> Graphical user interface
+- Added connection: MOS DRAM --> Graphical user interface
+- Added connection: Graphical user interface --> Web browser
+- Added connection: Graphical user interface --> Smartphone
+- Added connection: Minicomputer --> Graphical user interface
 
 28 December 2026
 - Added tech: Object-oriented programming, 1967
@@ -12,10 +19,6 @@
 - Added connection: Monte Carlo method --> Object-oriented programming
 - Added connection: Object-oriented programming --> Graphical user interface
 - Added connection: Object-oriented programming --> Web browser
-- Added connection: Computer mouse --> Graphical user interface
-- Added connection: Framebuffer --> Graphical user interface
-- Added connection: Computer-aided design --> Graphical user interface
-- Added connection: MOS DRAM --> Graphical user interface
 
 27 December 2026
 - Added tech: Artificial heart valve, 1960
