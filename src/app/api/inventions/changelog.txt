@@ -1,6 +1,6 @@
 29 December 2026
 - Added tech: Minicomputer, 1965
-- Added tech: 3D computer graphics, 1963
+- Added tech: 3D computer graphics, 1961
 - Added connection: Computer mouse --> Graphical user interface
 - Added connection: Framebuffer --> Graphical user interface
 - Added connection: Computer-aided design --> Graphical user interface
@@ -16,14 +16,15 @@
 - Added connection: Minicomputer --> Graphics software
 - Added connection: Minicomputer --> Network with end-to-end principle
 - Added connection: Minicomputer --> Omni-font optical character recognition
-- Added connection: Computer-aided design --> 3D computer graphics
-- Added connection: Transistor computer --> 3D computer graphics
+- Added connection: Oscilloscope --> 3D computer graphics
+- Added connection: Stored-program computer and CPU --> 3D computer graphics
 - Added connection: Linear perspective --> 3D computer graphics
 - Added connection: 3D computer graphics --> Head-mounted display
 - Added connection: 3D computer graphics --> GPU
 - Added connection: Euclidean geometry --> Linear perspective
 - Added connection: Mirror --> Linear perspective
 - Added connection: Linear perspective --> Stereoscope
+- Added connection: Movie camera --> 3D computer graphics
 
 28 December 2026
 - Added tech: Object-oriented programming, 1967
