@@ -2,6 +2,7 @@
 - Added tech: 3D computer animation, 1972
 - Added tech: Keyframe computer animation, 1971
 - Added tech: Motion capture, 1962
+- Added tech: Potentiometer, 1841
 - Added connection: Gyroscope --> Optical image stabilization
 - Added connection: Helicopter --> Optical image stabilization
 - Added connection: Movie camera --> Optical image stabilization
