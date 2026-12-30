@@ -13,6 +13,9 @@
 - Added connection: 3D computer graphics --> 3D computer animation
 - Added connection: Hand-drawn animated film --> 3D computer animation
 - Added connection: Computer-generated imagery --> 3D computer animation
+- Added connection: Electronic analog computer --> Motion capture
+- Added connection: Oscilloscope --> Motion capture
+- Added connection: Hand-drawn animated film --> Motion capture
 
 29 December 2026
 - Added tech: Minicomputer, 1965
