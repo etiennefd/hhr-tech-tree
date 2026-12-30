@@ -1,4 +1,5 @@
 30 December 2026
+- Added tech: Keyframe computer animation, 1971
 - Added connection: Gyroscope --> Optical image stabilization
 - Added connection: Helicopter --> Optical image stabilization
 - Added connection: Movie camera --> Optical image stabilization
