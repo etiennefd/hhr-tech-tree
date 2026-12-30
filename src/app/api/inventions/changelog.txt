@@ -1,3 +1,9 @@
+30 December 2026
+- Added connection: Gyroscope --> Optical image stabilization
+- Added connection: Helicopter --> Optical image stabilization
+- Added connection: Movie camera --> Optical image stabilization
+- Added connection: Telescope --> Optical image stabilization
+
 29 December 2026
 - Added tech: Minicomputer, 1965
 - Added tech: 3D computer graphics, 1961
@@ -1221,8 +1227,8 @@
 - Added connection: Hampson–Linde air liquefaction --> Cryocooler
 
 23 September 2026
-- Added tech: Optical image stabilization, 1988
 - Added tech: Ring laser gyroscope, 1963
+- Added tech: Optical image stabilization, 1962
 - Added tech: Laser diode, 1962
 - Added tech: Gas laser, 1960
 - Added tech: Cooke triplet, 1893
@@ -1236,8 +1242,6 @@
 - Added connection: Xerography --> OLED
 - Added connection: Ziegler–Natta catalyst --> Conductive polymer
 - Added connection: Photographic camera --> Video camera tube
-- Added connection: Vibrating structure gyroscope --> Optical image stabilization
-- Added connection: Camcorder --> Optical image stabilization
 - Added connection: Photographic camera --> Cooke triplet
 - Added connection: Achromatic lens and achromatic telescope --> Cooke triplet
 - Added connection: Gas laser --> Ring laser gyroscope
