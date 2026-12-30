@@ -17,7 +17,7 @@ load_dotenv(dotenv_path='.env.local')
 AIRTABLE_API_KEY = os.getenv("AIRTABLE_API_KEY")
 AIRTABLE_BASE_ID = os.getenv("AIRTABLE_BASE_ID")
 AIRTABLE_TABLE_NAME = "Innovations" # Make sure this matches your table name
-IMAGE_URL_FIELD = "Image URL"       # The field containing Wikimedia image URLs
+IMAGE_URL_FIELD = "Image URL"       # The field containing the image URL (any site)
 CREDITS_FIELD = "Image credits"     # The field to store the text credits
 CREDITS_URL_FIELD = "Image credits URL" # The field to store the credit source URL
 LOCAL_IMAGE_FIELD = "Local image"   # New field to store the local image path
@@ -184,7 +184,7 @@ def download_and_optimize_image(url: str, title: str, rotation: int = 0, crop: U
     try:
         # Always download and process the image, even if it exists
         # This ensures we get the latest version if the URL has changed
-        download_url = normalize_wikimedia_url(url, crop)
+        download_url = normalize_wikimedia_url(url, crop) if 'wikimedia.org' in url else url
         print(f"    Downloading image from: {download_url}")
 
         # Download the image, falling back to the URL exactly as stored in Airtable
@@ -384,6 +384,10 @@ def get_wikimedia_credits(filename: str) -> Union[dict, None]:
     except Exception as e:
         print(f"    Error processing credits for File:{filename}: {e}")
         return None
+
+def has_automatic_credits(url: str) -> bool:
+    """Whether url is from a site get_image_credits() knows how to credit."""
+    return 'wikimedia.org' in url or 'patentimages.storage.googleapis.com' in url
 
 def get_image_credits(filename: str, url: str) -> Union[dict, None]:
     """Fetches image credits based on the source."""
@@ -593,6 +597,7 @@ def main():
     error_count = 0
     image_errors = []  # Track image processing errors
     credits_errors = []  # Track image link/credits errors
+    missing_credits = []  # Images from other sites whose credits need filling in by hand
 
     for record in records:
         processed_count += 1
@@ -612,9 +617,10 @@ def main():
         if current_credits:
             print(f"  Current credits: {current_credits}")
 
-        # Skip if no image URL or if it's not from a supported source
-        if not image_url or ('wikimedia.org' not in image_url and 'patentimages.storage.googleapis.com' not in image_url):
-            print("  Skipping: No valid image URL found (must be from Wikimedia or Google Patents).")
+        # Any site is fine, as long as it's a web URL
+        image_url = (image_url or '').strip()
+        if not image_url.lower().startswith(('http://', 'https://')):
+            print("  Skipping: No valid image URL found (must start with http:// or https://).")
             skipped_count += 1
             continue
 
@@ -630,16 +636,28 @@ def main():
             skipped_count += 1
             continue
 
-        filename = extract_filename_from_url(image_url)
-        if not filename:
-            print("  Skipping: Could not extract filename from URL.")
-            skipped_count += 1
-            continue
+        credits_data = None
+        if has_automatic_credits(image_url):
+            filename = extract_filename_from_url(image_url)
+            if not filename:
+                print("  Skipping: Could not extract filename from URL.")
+                skipped_count += 1
+                continue
 
-        print(f"  Extracted filename: {filename}")
-        credits_data = get_image_credits(filename, image_url)
-        if not credits_data:
-            credits_errors.append({"title": title, "record_id": record_id, "filename": filename})
+            print(f"  Extracted filename: {filename}")
+            credits_data = get_image_credits(filename, image_url)
+            if not credits_data:
+                credits_errors.append({"title": title, "record_id": record_id, "filename": filename})
+        else:
+            # We can't look up credits for other sites, so whatever is in Airtable stays
+            if current_credits:
+                print("  Credits: keeping the existing ones (no automatic credits for this site).")
+            else:
+                print("  Credits: none set, fill them in by hand (no automatic credits for this site).")
+                missing_credits.append({"title": title, "record_id": record_id, "url": image_url})
+            if args.credits_only:
+                skipped_count += 1
+                continue
 
         # Only download and optimize image if not in credits-only mode
         local_image_path = None
@@ -731,6 +749,13 @@ def main():
     print(f"Records Skipped: {skipped_count}")
     print(f"Errors: {error_count}")
     
+    # Not an error, just a reminder
+    if missing_credits:
+        print(f"\nImage credits to fill in by hand ({len(missing_credits)}):")
+        for item in missing_credits:
+            print(f"  - {item['title']} (ID: {item['record_id']})")
+            print(f"    URL: {item['url']}")
+
     # Report image and credits errors
     if image_errors or credits_errors:
         print("\n--- ERROR SUMMARY ---")

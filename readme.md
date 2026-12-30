@@ -20,6 +20,7 @@ To update the images (automatically part of the update script above for new tech
 - run `python src/scripts/update_images.py --new` (if adding image to recently added techs) or `--all` (if updating all images)
 - Then commit the updated images
 - This script automatically updates the image credits as well (which will appear once the fetch-and-save script is re-run)
+- The Image URL can be from any site, but credits are only automatic for Wikimedia and Google Patents. For other sites, fill in the credits by hand; the script leaves them alone and lists the ones that are missing
 - You can only update the credits, not the images, by adding the argument `--credits-only`
 
 To use an image that doesn't come from a URL (a diagram you made, your own photo...):
