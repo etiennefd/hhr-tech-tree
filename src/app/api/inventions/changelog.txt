@@ -992,7 +992,6 @@
 - Added connection: Hypertext --> World Wide Web
 - Added connection: Microform --> Hypertext
 - Added connection: Hypertext --> Hypertext Transfer Protocol
-- Added connection: Hypermedia --> Virtual reality headset
 - Added connection: LaserDisc --> Hypermedia
 - Added connection: Framebuffer --> Hypermedia
 - Added connection: Computer-generated imagery --> Hypermedia
@@ -3705,7 +3704,7 @@
 - Added connection: Barcode --> Universal Product Code
 
 24 February 2026
-- Added tech: Virtual reality headset, 1987
+- Added tech: Virtual reality headset, 1968
 - Added connection: Head-mounted display --> Virtual reality headset
 - Added connection: Stereoscope --> Head-mounted display
 - Added connection: Tin-mercury amalgam mirror --> Stereoscope
@@ -4093,7 +4092,7 @@
 - Added connection: Bloomery and wrought iron --> Slitting mill
 
 28 September 2025
-- Added tech: Head-mounted display, 1968
+- Added tech: Head-mounted display, 1961
 - Added tech: Two-stroke engine and supercharger, 1878
 - Added connection: Two-stroke engine and supercharger --> Turbocharger
 - Added connection: Four-stroke engine --> Two-stroke engine and supercharger
