@@ -6,6 +6,11 @@
 - Added connection: Potentiometer --> Motion capture
 - Added connection: Potentiometer --> Moog synthesizer
 - Added connection: Potentiometer --> Electrolytic detector
+- Added connection: 3D computer graphics --> Virtual reality headset
+- Added connection: Stereoscope --> Virtual reality headset
+- Added connection: Closed-circuit television --> Head-mounted display
+- Added connection: Cathode-ray tube --> Head-mounted display
+- Added connection: Servomechanism --> Head-mounted display
 
 30 December 2026
 - Added tech: 3D computer animation, 1972
@@ -48,7 +53,6 @@
 - Added connection: Oscilloscope --> 3D computer graphics
 - Added connection: Stored-program computer and CPU --> 3D computer graphics
 - Added connection: Linear perspective --> 3D computer graphics
-- Added connection: 3D computer graphics --> Head-mounted display
 - Added connection: 3D computer graphics --> GPU
 - Added connection: Euclidean geometry --> Linear perspective
 - Added connection: Mirror --> Linear perspective
@@ -3706,7 +3710,6 @@
 24 February 2026
 - Added tech: Virtual reality headset, 1968
 - Added connection: Head-mounted display --> Virtual reality headset
-- Added connection: Stereoscope --> Head-mounted display
 - Added connection: Tin-mercury amalgam mirror --> Stereoscope
 - Added connection: Dispersive prism and color spectrum --> Stereoscope
 
@@ -4096,7 +4099,6 @@
 - Added tech: Two-stroke engine and supercharger, 1878
 - Added connection: Two-stroke engine and supercharger --> Turbocharger
 - Added connection: Four-stroke engine --> Two-stroke engine and supercharger
-- Added connection: Integrated circuit computer --> Head-mounted display
 
 27 September 2025
 - Added tech: Tea, 141 BCE
