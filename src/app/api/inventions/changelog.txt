@@ -1,5 +1,6 @@
 31 December 2026
 - Added tech: Head-up display, 1958
+- Added tech: Chroma key, 1940
 - Added connection: Galvanometer --> Potentiometer
 - Added connection: Voltaic pile --> Potentiometer
 - Added connection: Potentiometer --> pH meter
@@ -16,6 +17,7 @@
 - Added connection: Cathode-ray tube --> Head-up display
 - Added connection: Radar --> Head-up display
 - Added connection: Fighter aircraft --> Gyro gunsight
+- Added connection: Three-strip color film --> Chroma key
 
 30 December 2026
 - Added tech: 3D computer animation, 1972
