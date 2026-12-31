@@ -1,3 +1,12 @@
+31 December 2026
+- Added connection: Galvanometer --> Potentiometer
+- Added connection: Voltaic pile --> Potentiometer
+- Added connection: Potentiometer --> pH meter
+- Added connection: Potentiometer --> Ballistic missile
+- Added connection: Potentiometer --> Motion capture
+- Added connection: Potentiometer --> Moog synthesizer
+- Added connection: Potentiometer --> Electrolytic detector
+
 30 December 2026
 - Added tech: 3D computer animation, 1972
 - Added tech: Keyframe computer animation, 1971
