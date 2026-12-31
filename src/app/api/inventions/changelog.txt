@@ -19,6 +19,10 @@
 - Added connection: Radar --> Head-up display
 - Added connection: Fighter aircraft --> Gyro gunsight
 - Added connection: Three-strip color film --> Chroma key
+- Added connection: Home computer --> Video editing software
+- Added connection: Graphical user interface --> Video editing software
+- Added connection: Hard disk drive --> Video editing software
+- Added connection: Video tape recorder --> Video editing software
 
 30 December 2026
 - Added tech: 3D computer animation, 1972
