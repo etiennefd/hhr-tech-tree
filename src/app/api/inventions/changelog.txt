@@ -1,4 +1,5 @@
 31 December 2026
+- Added tech: Video editing software, 1989
 - Added tech: Head-up display, 1958
 - Added tech: Chroma key, 1940
 - Added connection: Galvanometer --> Potentiometer
