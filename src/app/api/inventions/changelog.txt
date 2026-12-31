@@ -15,6 +15,7 @@
 - Added connection: Gyro gunsight --> Head-up display
 - Added connection: Cathode-ray tube --> Head-up display
 - Added connection: Radar --> Head-up display
+- Added connection: Fighter aircraft --> Gyro gunsight
 
 30 December 2026
 - Added tech: 3D computer animation, 1972
