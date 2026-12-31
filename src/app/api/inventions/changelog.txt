@@ -12,6 +12,9 @@
 - Added connection: Closed-circuit television --> Head-mounted display
 - Added connection: Cathode-ray tube --> Head-mounted display
 - Added connection: Servomechanism --> Head-mounted display
+- Added connection: Gyro gunsight --> Head-up display
+- Added connection: Cathode-ray tube --> Head-up display
+- Added connection: Radar --> Head-up display
 
 30 December 2026
 - Added tech: 3D computer animation, 1972
