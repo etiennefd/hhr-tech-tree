@@ -7,6 +7,11 @@
 - Added connection: Hard disk drive --> Digital video recorder
 - Added connection: Hard disk drive --> Solid-state drive
 - Added connection: Hard disk drive --> Portable operating system
+- Added connection: Microcode --> Reduced instruction set computer
+- Added connection: Minicomputer --> Reduced instruction set computer
+- Added connection: High-level programming language --> Reduced instruction set computer
+- Added connection: Automatic telephone exchange --> Reduced instruction set computer
+- Added connection: Reduced instruction set computer --> Multi-touch smartphone
 
 31 December 2026
 - Added tech: Video editing software, 1989
