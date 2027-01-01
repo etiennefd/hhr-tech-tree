@@ -1,5 +1,6 @@
 1 January 2027
 - Added tech: Reduced instruction set computer, 1980
+- Added tech: Digital recording, 1967
 - Added connection: High-level programming language --> Home computer
 - Added connection: Cassette tape --> Home computer
 - Added connection: MOS DRAM --> Home computer
