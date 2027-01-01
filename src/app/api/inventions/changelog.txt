@@ -3,6 +3,9 @@
 - Added connection: Cassette tape --> Home computer
 - Added connection: MOS DRAM --> Home computer
 - Added connection: Arcade video game --> Home computer
+- Added connection: Hard disk drive --> Digital video recorder
+- Added connection: Hard disk drive --> Solid-state drive
+- Added connection: Hard disk drive --> Portable operating system
 
 31 December 2026
 - Added tech: Video editing software, 1989
