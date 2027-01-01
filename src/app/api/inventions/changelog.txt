@@ -1,3 +1,8 @@
+1 January 2027
+- Added connection: High-level programming language --> Home computer
+- Added connection: Cassette tape --> Home computer
+- Added connection: MOS DRAM --> Home computer
+
 31 December 2026
 - Added tech: Video editing software, 1989
 - Added tech: Head-up display, 1958
