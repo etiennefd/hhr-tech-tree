@@ -1,5 +1,6 @@
 2 January 2027
 - Added tech: Global positioning system, 1978
+- Added tech: Doppler effect, 1842
 - Added connection: Satellite navigation system --> Global positioning system
 - Added connection: Atomic clock --> Global positioning system
 - Added connection: General relativity --> Global positioning system
