@@ -3,6 +3,11 @@
 - Added connection: Satellite navigation system --> Global positioning system
 - Added connection: Atomic clock --> Global positioning system
 - Added connection: General relativity --> Global positioning system
+- Added connection: Solar cell --> Satellite navigation system
+- Added connection: Ballistic missile submarine --> Satellite navigation system
+- Added connection: Crystal oscillator --> Satellite navigation system
+- Added connection: Radioisotope generator --> Satellite navigation system
+- Added connection: Inertial navigation system --> Satellite navigation system
 
 1 January 2027
 - Added tech: Reduced instruction set computer, 1980
