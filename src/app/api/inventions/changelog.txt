@@ -21,6 +21,8 @@
 - Added connection: Digital recording --> Digital audio player
 - Added connection: Digital audio player --> Multi-touch smartphone
 - Added connection: Flash memory --> Digital audio player
+- Added connection: Portable audio player --> Digital audio player
+- Added connection: Home computer --> Digital audio player
 
 31 December 2026
 - Added tech: Video editing software, 1989
@@ -7947,8 +7949,7 @@
 - Added tech: Higgs boson, 2012
 - Added tech: E-reader, 2004
 - Added tech: Digital video recorder, 1999
-- Added tech: MP3 player, 1998
-- Added tech: Digital audio player, 1994
+- Added tech: Digital audio player, 1998
 - Added tech: LaserDisc, 1978
 - Added tech: Standard Model of particle physics
 , 1975
@@ -7987,10 +7988,8 @@
 - Added connection: Bipolar junction transistor --> Moog synthesizer
 - Added connection: Piano --> Moog synthesizer
 - Added connection: Analog optical disc --> LaserDisc
-- Added connection: Portable audio player --> Digital audio player
 - Added connection: LaserDisc --> Compact disc
-- Added connection: MP3 audio compression --> MP3 player
-- Added connection: Digital audio player --> MP3 player
+- Added connection: MP3 audio compression --> Digital audio player
 
 24 September 2023
 - Added tech: Bluetooth, 1998
