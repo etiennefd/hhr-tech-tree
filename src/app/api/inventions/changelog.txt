@@ -13,6 +13,12 @@
 - Added connection: High-level programming language --> Reduced instruction set computer
 - Added connection: Automatic telephone exchange --> Reduced instruction set computer
 - Added connection: Reduced instruction set computer --> Multi-touch smartphone
+- Added connection: Pulse-code modulation --> Digital recording
+- Added connection: Video tape recorder --> Digital recording
+- Added connection: Tape recorder --> Digital recording
+- Added connection: Digital recording --> Compact disc
+- Added connection: Digital recording --> Digital video recorder
+- Added connection: Digital recording --> Digital audio player
 
 31 December 2026
 - Added tech: Video editing software, 1989
