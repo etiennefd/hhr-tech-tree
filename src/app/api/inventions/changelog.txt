@@ -1,5 +1,8 @@
 2 January 2027
 - Added tech: Global positioning system, 1978
+- Added connection: Satellite navigation system --> Global positioning system
+- Added connection: Atomic clock --> Global positioning system
+- Added connection: General relativity --> Global positioning system
 
 1 January 2027
 - Added tech: Reduced instruction set computer, 1980
